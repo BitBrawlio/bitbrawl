@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: HeavyUppercut
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Kain/StateBehaviours/HeavyAttacks/HeavyUppercut
+      Guid:
+        Value: 1486183621304339261
+    Behaviours:
+    - Id:
+        Value: 2287106036280282610
+  animatorState: {fileID: -7445458909468456388, guid: 4c35e2c91acf4cd449be9cd0d3693d5e,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: 6ced4bd4e308e724485c06f23a12275d, type: 2}
+  nameList:
+  - HeavyUppercut_AttackSoundTriggerAsset

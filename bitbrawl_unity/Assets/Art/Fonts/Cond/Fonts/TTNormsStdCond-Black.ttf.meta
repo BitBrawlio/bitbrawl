@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: b81464e5a28c2e44aa013812922dcaad
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - TT Norms Std Condensed
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 0d84b402242b96c478a672f7970fe167, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

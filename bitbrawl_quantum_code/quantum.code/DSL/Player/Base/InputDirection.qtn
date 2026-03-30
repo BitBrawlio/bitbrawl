@@ -1,0 +1,4 @@
+component InputDirection
+{
+    FPVector2 Value;
+}

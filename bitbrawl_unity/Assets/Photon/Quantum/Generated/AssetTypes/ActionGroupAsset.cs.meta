@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:bitbrawl_unity/Assets/Photon/Quantum/Generated/AssetTypes/ActionGroupAsset.cs.meta
+guid: 968901c9768b56549a054bc4114961dd
+========
+guid: 95f6049c7f7fd9a43a3caef65b911029
+>>>>>>>> master:bitbrawl_unity/Assets/Photon/Quantum/Generated/AssetTypes/CharactersContainerAsset.cs.meta
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

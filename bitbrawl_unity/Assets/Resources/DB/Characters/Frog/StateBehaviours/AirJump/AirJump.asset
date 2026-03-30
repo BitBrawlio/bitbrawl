@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: AirJump
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Frog/StateBehaviours/AirJump/AirJump
+      Guid:
+        Value: 2316691123552306119
+    Behaviours:
+    - Id:
+        Value: 1554925531979260346
+    - Id:
+        Value: 1446567469695693280
+  animatorState: {fileID: 1978809030981871303, guid: 8c470e6679733de4e8040054fe332a76,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: 7005d56a469f96b4d8ffa162b0f7ad1c, type: 2}
+  - {fileID: 11400000, guid: 07059093f9fd91147ba717d61a6cd6d7, type: 2}
+  nameList:
+  - AirJump_PrefabSpawnTriggerAsset
+  - AirJump_AudioPlayTriggerAsset

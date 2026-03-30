@@ -1,0 +1,5 @@
+﻿component ViewRotation
+{
+	FP currentRotation;
+
+}

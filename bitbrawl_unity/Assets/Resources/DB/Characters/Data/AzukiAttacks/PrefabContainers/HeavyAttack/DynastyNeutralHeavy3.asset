@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af0b4e8611972504fa0c503ed4050990, type: 3}
+  m_Name: DynastyNeutralHeavy3
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/AzukiAttacks/PrefabContainers/HeavyAttack/DynastyNeutralHeavy3
+      Guid:
+        Value: 2187071092616892998
+    Offset:
+      X:
+        RawValue: -16384
+      Y:
+        RawValue: 0
+    Rotation:
+      X:
+        RawValue: 1966080
+      Y:
+        RawValue: 0
+      Z:
+        RawValue: 5898240
+    Delay:
+      RawValue: 45875
+    Lifetime:
+      RawValue: 65536
+  Prefab: {fileID: 1494690074406284, guid: 3fcb9a39a3deab047b5e75fc4a74e0c2, type: 3}

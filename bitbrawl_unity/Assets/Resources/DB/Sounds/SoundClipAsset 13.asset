@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df5bd19915dc00a49b110f1da30114be, type: 3}
+  m_Name: SoundClipAsset 13
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Sounds/SoundClipAsset 13
+      Guid:
+        Value: 1655339972198274556
+    Delay:
+      RawValue: 0
+  Clip: {fileID: 8300000, guid: 1dc7c417692bc3248bc27b34c3da5ece, type: 3}
+  Group: {fileID: -449331942161550994, guid: 5a495e0cd7dcba74793a1283f61e3a12, type: 2}
+  Loop: 0
+  RepeatTimes: 0
+  Tags: []
+  InterruptGroups: []

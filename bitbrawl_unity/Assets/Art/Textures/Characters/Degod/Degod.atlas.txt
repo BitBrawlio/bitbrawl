@@ -1,0 +1,149 @@
+Degod.png
+size:4761,2863
+filter:Linear,Linear
+pma:true
+back/head
+bounds:2329,3,195,250
+rotate:90
+back/trunc
+bounds:4329,403,384,527
+footTop
+bounds:4196,1432,158,69
+fxGrp/slash1/degodSlash_01
+bounds:3564,1459,300,430
+rotate:90
+fxGrp/slash1/degodSlash_03
+bounds:4329,101,300,430
+rotate:90
+fxGrp/slash1/degodSlash_05
+bounds:601,357,300,430
+rotate:90
+fxGrp/slash1/degodSlash_09
+bounds:1033,357,300,430
+rotate:90
+fxGrp/slash1/degodSlash_11
+bounds:1465,357,300,430
+rotate:90
+fxGrp/slash1/degodSlash_13
+bounds:1897,357,300,430
+rotate:90
+fxGrp/slash1/degodSlash_15
+bounds:2329,357,300,430
+rotate:90
+fxGrp/slash1/degodSlash_19
+bounds:601,55,300,430
+rotate:90
+fxGrp/slash1/degodSlash_23
+bounds:1033,55,300,430
+rotate:90
+fxGrp/slash1/degodSlash_25
+bounds:1465,55,300,430
+rotate:90
+fxGrp/slash1/degodSlash_27
+bounds:1897,55,300,430
+rotate:90
+fxGrp/slash_10_2/fx_Slash9_01
+bounds:2,1761,1100,1100
+fxGrp/slash_10_2/fx_Slash9_02
+bounds:1104,1761,1100,1100
+fxGrp/slash_10_2/fx_Slash9_02_02
+bounds:2206,1761,1100,1100
+fxGrp/slash_10_2/fx_Slash9_02_03
+bounds:3308,1761,1100,1100
+fxGrp/slash_10_2/fx_Slash9_02_04
+bounds:2,659,1100,1100
+fxGrp/slash_10_2/fx_Slash9_03
+bounds:1104,659,1100,1100
+fxGrp/slash_10_2/fx_Slash9_04
+bounds:2206,659,1100,1100
+fxGrp/stunFx/txGlow1
+bounds:3564,916,512,512
+fxGrp/stunFx/txLine
+bounds:4150,213,717,177
+rotate:90
+fxGrp/stunFx/txStar0
+bounds:2635,141,200,200
+fxGrp/txMaskCircle
+bounds:2,22,256,256
+hand2
+bounds:2761,550,118,107
+head
+bounds:2837,150,191,246
+rotate:90
+head1
+bounds:3513,67,189,249
+rotate:90
+head2
+bounds:3764,67,189,249
+rotate:90
+head3
+bounds:4015,22,189,249
+rotate:90
+head4
+bounds:3347,308,203,225
+lap
+bounds:4410,1964,320,400
+lef_ hand
+bounds:4317,1538,85,111
+left_ arm
+bounds:3230,174,132,281
+rotate:90
+left_ calf
+bounds:4410,2366,334,495
+left_ foot
+bounds:2581,10,247,129
+left_ foot_front
+bounds:3230,2,277,170
+left_ forearm
+bounds:2329,200,155,304
+rotate:90
+left_ thigh
+bounds:3552,258,216,582
+rotate:90
+neck
+bounds:4578,1180,172,248
+pelvis
+bounds:3996,1503,319,256
+pending_ cloth1
+bounds:2,280,377,597
+rotate:90
+pending_ cloth2
+bounds:4378,951,198,477
+righ_ arm
+bounds:3085,47,143,294
+righ_ forearm
+bounds:260,141,137,306
+rotate:90
+righ_ hand
+bounds:4317,1651,88,108
+right_ calf
+bounds:4078,932,298,497
+right_ foot
+bounds:2830,11,248,128
+right_ thigh
+bounds:2761,343,190,584
+rotate:90
+right_hand3
+bounds:3052,561,168,96
+side/trunc
+bounds:4410,1430,316,532
+sword
+bounds:3308,535,1224,254
+rotate:90
+swordBase
+bounds:3996,1431,198,70
+trunc
+bounds:3564,476,438,584
+rotate:90
+txFootL2
+bounds:2881,555,169,102
+txFootR2
+bounds:430,46,149,93
+txHand2
+bounds:260,5,134,168
+rotate:90
+txKnife
+bounds:3222,537,120,80
+rotate:90
+txNeck
+bounds:4578,1012,157,166

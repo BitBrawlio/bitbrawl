@@ -1,0 +1,676 @@
+{
+	"skeleton": {
+		"hash": "K0Lf3t4D+7c",
+		"spine": "4.0.64",
+		"fps": 60,
+		"images": "",
+		"audio": "E:/Spine/Efe/last_chars/cyberpunk"
+	},
+	"bones": [
+		{
+			"name": "root"
+		},
+		{
+			"name": "AllBone",
+			"parent": "root",
+			"scaleX": -1
+		},
+		{
+			"name": "electrical ball",
+			"parent": "AllBone",
+			"length": 296.6,
+			"rotation": 90,
+			"x": -168.73,
+			"y": 586.56
+		},
+		{
+			"name": "electric",
+			"parent": "electrical ball",
+			"rotation": 90,
+			"x": 4.51,
+			"y": -54.25,
+			"transform": "noRotationOrReflection"
+		},
+		{
+			"name": "electrical ball2",
+			"parent": "electrical ball",
+			"length": 296.6
+		},
+		{
+			"name": "electric2",
+			"parent": "electrical ball",
+			"rotation": 90,
+			"x": 4.51,
+			"y": -54.25,
+			"transform": "noRotationOrReflection"
+		},
+		{
+			"name": "Ballshine",
+			"parent": "electrical ball",
+			"length": 203.85,
+			"rotation": -90.71,
+			"x": 359.93,
+			"y": 565.73
+		}
+	],
+	"slots": [
+		{
+			"name": "Ballshine",
+			"bone": "Ballshine"
+		},
+		{
+			"name": "electrical ball",
+			"bone": "electrical ball2"
+		},
+		{
+			"name": "Fl_01",
+			"bone": "electric"
+		},
+		{
+			"name": "Fl_02",
+			"bone": "electric2"
+		}
+	],
+	"skins": [
+		{
+			"name": "default",
+			"attachments": {
+				"Ballshine": {
+					"Ballshine": {
+						"x": 113.97,
+						"y": -1.12,
+						"rotation": 0.71,
+						"width": 312,
+						"height": 95
+					}
+				},
+				"electrical ball": {
+					"electrical ball": {
+						"x": 8.99,
+						"y": -4.49,
+						"rotation": -90,
+						"width": 300,
+						"height": 300
+					}
+				},
+				"Fl_01": {
+					"Fl_01": {
+						"x": -2.34,
+						"y": -95.79,
+						"width": 54,
+						"height": 149
+					},
+					"Fl_02": {
+						"x": -2.34,
+						"y": -95.79,
+						"width": 54,
+						"height": 149
+					},
+					"Fl_03": {
+						"x": -2.34,
+						"y": -95.79,
+						"width": 54,
+						"height": 149
+					},
+					"Fl_04": {
+						"x": -2.34,
+						"y": -95.79,
+						"width": 54,
+						"height": 149
+					},
+					"Fl_05": {
+						"x": -2.34,
+						"y": -95.79,
+						"width": 54,
+						"height": 149
+					},
+					"Fl_06": {
+						"x": -2.34,
+						"y": -95.79,
+						"width": 54,
+						"height": 149
+					}
+				},
+				"Fl_02": {
+					"Fl_01": {
+						"x": -2.34,
+						"y": -95.79,
+						"width": 54,
+						"height": 149
+					},
+					"Fl_02": {
+						"x": -2.34,
+						"y": -95.79,
+						"width": 54,
+						"height": 149
+					},
+					"Fl_03": {
+						"x": -2.34,
+						"y": -95.79,
+						"width": 54,
+						"height": 149
+					},
+					"Fl_04": {
+						"x": -2.34,
+						"y": -95.79,
+						"width": 54,
+						"height": 149
+					},
+					"Fl_05": {
+						"x": -2.34,
+						"y": -95.79,
+						"width": 54,
+						"height": 149
+					},
+					"Fl_06": {
+						"x": -2.34,
+						"y": -95.79,
+						"width": 54,
+						"height": 149
+					}
+				}
+			}
+		}
+	],
+	"animations": {
+		"dash_loop_air": {
+			"bones": {
+				"root": {
+					"rotate": [
+						{
+							"curve": "stepped"
+						},
+						{
+							"time": 0.0833,
+							"curve": "stepped"
+						},
+						{
+							"time": 0.1667
+						}
+					],
+					"translate": [
+						{
+							"curve": "stepped"
+						},
+						{
+							"time": 0.0833,
+							"curve": "stepped"
+						},
+						{
+							"time": 0.1667
+						}
+					],
+					"scale": [
+						{
+							"curve": "stepped"
+						},
+						{
+							"time": 0.0833,
+							"curve": "stepped"
+						},
+						{
+							"time": 0.1667
+						}
+					],
+					"shear": [
+						{
+							"curve": "stepped"
+						},
+						{
+							"time": 0.0833,
+							"curve": "stepped"
+						},
+						{
+							"time": 0.1667
+						}
+					]
+				},
+				"AllBone": {
+					"rotate": [
+						{
+							"curve": "stepped"
+						},
+						{
+							"time": 0.0833,
+							"curve": "stepped"
+						},
+						{
+							"time": 0.1667
+						}
+					],
+					"translate": [
+						{
+							"x": -295.7,
+							"y": 14.78,
+							"curve": "stepped"
+						},
+						{
+							"time": 0.1667,
+							"x": -295.7,
+							"y": 14.78
+						}
+					],
+					"scale": [
+						{
+							"curve": "stepped"
+						},
+						{
+							"time": 0.0833,
+							"curve": "stepped"
+						},
+						{
+							"time": 0.1667
+						}
+					],
+					"shear": [
+						{
+							"curve": "stepped"
+						},
+						{
+							"time": 0.0833,
+							"curve": "stepped"
+						},
+						{
+							"time": 0.1667
+						}
+					]
+				}
+			}
+		},
+		"special_attack_action": {
+			"slots": {
+				"Ballshine": {
+					"rgba": [
+						{
+							"time": 0.2,
+							"color": "fc76ff86",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.2833,
+							"color": "fc76ff86"
+						},
+						{
+							"time": 0.3167,
+							"color": "fe34ff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0.2,
+							"name": "Ballshine"
+						}
+					]
+				},
+				"electrical ball": {
+					"rgba": [
+						{
+							"time": 0.2667,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.3,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"name": null
+						},
+						{
+							"time": 0.0167,
+							"name": "electrical ball"
+						}
+					]
+				},
+				"Fl_01": {
+					"rgba": [
+						{
+							"time": 0.1667,
+							"color": "e554ff9d"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0.1667,
+							"name": "Fl_01"
+						},
+						{
+							"time": 0.2,
+							"name": "Fl_02"
+						},
+						{
+							"time": 0.2333,
+							"name": "Fl_03"
+						},
+						{
+							"time": 0.2667,
+							"name": "Fl_04"
+						},
+						{
+							"time": 0.2833,
+							"name": "Fl_05"
+						},
+						{
+							"time": 0.3167,
+							"name": "Fl_06"
+						}
+					]
+				},
+				"Fl_02": {
+					"rgba": [
+						{
+							"time": 0.1833,
+							"color": "e554ff9d"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0.1833,
+							"name": "Fl_01"
+						},
+						{
+							"time": 0.2167,
+							"name": "Fl_02"
+						},
+						{
+							"time": 0.25,
+							"name": "Fl_03"
+						},
+						{
+							"time": 0.2833,
+							"name": "Fl_04"
+						},
+						{
+							"time": 0.3,
+							"name": "Fl_05"
+						},
+						{
+							"time": 0.3333,
+							"name": "Fl_06"
+						}
+					]
+				}
+			},
+			"bones": {
+				"Ballshine": {
+					"translate": [
+						{
+							"time": 0.2,
+							"x": -362.14,
+							"y": -623.74
+						}
+					],
+					"scale": [
+						{
+							"time": 0.2,
+							"x": 1.747,
+							"y": 2.425
+						},
+						{
+							"time": 0.25,
+							"x": 5.197,
+							"y": 3.784
+						},
+						{
+							"time": 0.3,
+							"x": 4.453,
+							"y": 3.784
+						},
+						{
+							"time": 0.3167,
+							"x": 1.978,
+							"y": 3.784
+						}
+					]
+				},
+				"electrical ball2": {
+					"rotate": [
+						{
+							"time": 0.0167
+						},
+						{
+							"time": 0.0667,
+							"value": -175.1
+						},
+						{
+							"time": 0.1167,
+							"value": -423.46,
+							"curve": [
+								0.178,
+								198.07,
+								0.239,
+								508.83
+							]
+						},
+						{
+							"time": 0.3,
+							"value": 508.83
+						}
+					],
+					"scale": [
+						{
+							"time": 0.0167,
+							"x": 0.315,
+							"y": 0.315
+						},
+						{
+							"time": 0.0667,
+							"x": 0.783,
+							"y": 0.783
+						}
+					]
+				},
+				"electric": {
+					"rotate": [
+						{
+							"time": 0.1667,
+							"value": -180.15
+						}
+					],
+					"translate": [
+						{
+							"time": 0.1667,
+							"x": 41.68,
+							"y": -8.95
+						}
+					],
+					"scale": [
+						{
+							"time": 0.1667,
+							"x": 4.116,
+							"y": 4.116
+						},
+						{
+							"time": 0.2167,
+							"x": 8.688,
+							"y": 9.057
+						},
+						{
+							"time": 0.2833,
+							"x": 8.688,
+							"y": 9.478
+						}
+					]
+				},
+				"electric2": {
+					"rotate": [
+						{
+							"time": 0.1667,
+							"value": -180.15
+						}
+					],
+					"translate": [
+						{
+							"time": 0.1667,
+							"x": -65.56,
+							"y": -145.74
+						}
+					],
+					"scale": [
+						{
+							"time": 0.1833,
+							"x": 4.116,
+							"y": 4.116,
+							"curve": [
+								0.222,
+								-3.189,
+								0.261,
+								-6.842,
+								0.222,
+								5.822,
+								0.261,
+								6.674
+							]
+						},
+						{
+							"time": 0.3,
+							"x": -6.842,
+							"y": 6.674
+						}
+					]
+				},
+				"AllBone": {
+					"translate": [
+						{
+							"x": -169.88,
+							"y": -533.9
+						}
+					]
+				}
+			},
+			"drawOrder": [
+				{},
+				{
+					"time": 0.0333,
+					"offsets": [
+						{
+							"slot": "Ballshine",
+							"offset": 1
+						}
+					]
+				},
+				{
+					"time": 0.1833
+				},
+				{
+					"time": 0.3333
+				}
+			]
+		},
+		"special_attack_ball_action": {
+			"slots": {
+				"electrical ball": {
+					"rgba": [
+						{
+							"time": 0.2667,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.3,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"name": null
+						},
+						{
+							"time": 0.0167,
+							"name": "electrical ball"
+						}
+					]
+				}
+			},
+			"bones": {
+				"electrical ball2": {
+					"rotate": [
+						{
+							"time": 0.0167
+						},
+						{
+							"time": 0.0667,
+							"value": -175.1
+						},
+						{
+							"time": 0.1167,
+							"value": -423.46,
+							"curve": [
+								0.178,
+								198.07,
+								0.239,
+								508.83
+							]
+						},
+						{
+							"time": 0.3,
+							"value": 508.83
+						}
+					],
+					"scale": [
+						{
+							"time": 0.0167,
+							"x": 0.315,
+							"y": 0.315
+						},
+						{
+							"time": 0.0667,
+							"x": 0.783,
+							"y": 0.783
+						}
+					]
+				},
+				"AllBone": {
+					"translate": [
+						{
+							"x": -169.88,
+							"y": -533.9
+						}
+					]
+				}
+			},
+			"drawOrder": [
+				{}
+			]
+		},
+		"special_attack_ball_rotate": {
+			"slots": {
+				"electrical ball": {
+					"attachment": [
+						{
+							"name": "electrical ball"
+						}
+					]
+				}
+			},
+			"bones": {
+				"electrical ball2": {
+					"rotate": [
+						{},
+						{
+							"time": 0.3,
+							"value": 1079.73
+						}
+					],
+					"scale": [
+						{
+							"x": 0.783,
+							"y": 0.783
+						}
+					]
+				},
+				"AllBone": {
+					"translate": [
+						{
+							"x": -169.88,
+							"y": -533.9
+						}
+					]
+				}
+			},
+			"drawOrder": [
+				{}
+			]
+		}
+	}
+}

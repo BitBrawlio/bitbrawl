@@ -1,0 +1,22 @@
+component Stun
+{
+}
+
+component StunDuration
+{
+    FP Timer;
+}
+
+event StunStart
+{
+    player_ref PlayerIndex;
+}
+
+event StunEnd
+{
+    player_ref PlayerIndex;
+}
+
+signal OnStunRequest(entity_ref entity);
+
+signal OnStunRequestDuration(entity_ref entity, FP duration);

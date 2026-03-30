@@ -1,0 +1,48 @@
+Kraken lair.png
+size:3816,3696
+filter:Linear,Linear
+pma:true
+BG1
+bounds:52,21,3073,703
+rotate:180
+FX
+bounds:3465,798,615,346
+rotate:90
+Sea
+bounds:2,1437,2458,524
+offsets:0,0,2458,1383
+Sea 1
+bounds:3086,1234,2458,377
+rotate:90
+Sky
+bounds:2,1963,3073,1729
+Thunder1
+bounds:2,823,397,208
+offsets:0,0,397,266
+Water FX
+bounds:1387,534,708,122
+fx1
+bounds:1201,1346,83,92
+fx2
+bounds:2,1253,83,122
+fx3
+bounds:1323,1234,167,204
+fx_mayak
+bounds:2,1377,53,64
+kraken body
+bounds:1577,593,1670,1058
+offsets:0,1,1834,1059
+rotate:180
+kraken tentacle
+bounds:3223,2,1230,525
+rotate:270
+kraken tentcle right
+bounds:954,118,959,875
+offsets:0,13,959,888
+lighthouse
+bounds:208,399,945,1040
+thunder2
+bounds:2,953,424,432
+offsets:0,0,424,495
+thunder3
+bounds:900,962,542,389

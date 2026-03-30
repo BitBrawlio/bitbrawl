@@ -1,0 +1,11 @@
+component GhoulBarrel
+{
+    entity_ref Caster;
+    FP ExplosionTimer;
+    FP ExplosionRadius;
+    FP YSphereCastOffset;
+    FPVector2 Damage;
+    FPVector2 KnockbackForce;
+    AssetRefPrefabContainer ExplosionFX;
+    AssetRefSoundClip ExplosionSFX;
+}

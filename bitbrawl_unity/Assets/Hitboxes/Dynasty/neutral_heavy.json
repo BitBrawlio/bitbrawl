@@ -1,0 +1,62 @@
+[
+  {
+    "FromTime": 0.339774549,
+    "ToTime": 0.391637772,
+    "Data": {
+      "Center": {
+        "x": 2.39569163,
+        "y": 1.65654337,
+        "normalized": {
+          "x": 0.8225154,
+          "y": 0.5687429,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.00000012
+        },
+        "magnitude": 2.91264033,
+        "sqrMagnitude": 8.483475
+      },
+      "Size": {
+        "x": 3.4,
+        "y": 3.403495,
+        "normalized": {
+          "x": 0.7067435,
+          "y": 0.70746994,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.00000012
+        },
+        "magnitude": 4.810798,
+        "sqrMagnitude": 23.14378
+      }
+    }
+  },
+  {
+    "FromTime": 0.6320451,
+    "ToTime": 0.6876007,
+    "Data": {
+      "Center": {
+        "x": 1.62799931,
+        "y": 2.77291679,
+        "normalized": {
+          "x": 0.5062972,
+          "y": 0.8623591,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 3.21550131,
+        "sqrMagnitude": 10.3394489
+      },
+      "Size": {
+        "x": 3.3873446,
+        "y": 3.65516543,
+        "normalized": {
+          "x": 0.679724753,
+          "y": 0.7334673,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 4.983406,
+        "sqrMagnitude": 24.8343372
+      }
+    }
+  }
+]

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: dogsta_Atlas
+  m_EditorClassIdentifier: 
+  atlasFile: {fileID: 4900000, guid: da30f1d954631b64e9c56b7490e4261d, type: 3}
+  materials:
+  - {fileID: 2100000, guid: dead5aa086f5b0246b0c75f1253a38d4, type: 2}
+  - {fileID: 2100000, guid: faa6ca7cb95a3114e85060fa599e146f, type: 2}
+  - {fileID: 2100000, guid: 89fa532b9a2749241920443605a03599, type: 2}
+  - {fileID: 2100000, guid: 29974ccfab873554c893f63b943ee906, type: 2}
+  - {fileID: 2100000, guid: c3d1ac22be784b94f884291a7f0f0dc0, type: 2}
+  - {fileID: 2100000, guid: 0b2d2cfc489b14045a3c92b25ea34952, type: 2}
+  - {fileID: 2100000, guid: 08c57b5750174b5438c8c80b601de91c, type: 2}
+  - {fileID: 2100000, guid: 5cfe53274b8c00643a5f523e607310f6, type: 2}
+  - {fileID: 2100000, guid: 1a7fa784c266be34e98e65fe6d3459db, type: 2}
+  - {fileID: 2100000, guid: 635b8c94fe6676a45b91c63203d85824, type: 2}
+  - {fileID: 2100000, guid: b70bfb4ba7d7a21489ae0660ee4ec74d, type: 2}
+  - {fileID: 2100000, guid: 5804b8dca58f7064bbe43fb5e62adea0, type: 2}
+  - {fileID: 2100000, guid: b8048b006a4dbda4789bdc332bc45a65, type: 2}
+  - {fileID: 2100000, guid: 937fbdc91c1a6ae4399847470aa645b8, type: 2}
+  - {fileID: 2100000, guid: f2161a363b00987498ce736c5ae8bf81, type: 2}

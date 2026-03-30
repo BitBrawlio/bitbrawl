@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: AerialDown
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Kain/StateBehaviours/AirAttacks/AerialDown
+      Guid:
+        Value: 1130557041805820908
+    Behaviours:
+    - Id:
+        Value: 1052873009572174651
+  animatorState: {fileID: -2544538547381028407, guid: 8c470e6679733de4e8040054fe332a76,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: e8de0e1784967e640af6ec04df9d15d4, type: 2}
+  nameList:
+  - AerialDown_AttackSoundTriggerAsset

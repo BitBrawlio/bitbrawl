@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:bitbrawl_unity/Assets/Editor/SelectedPlayersGradient.gradients.meta
+guid: 126a34332658f78419e9d657b3539372
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+========
+guid: 95aebfb77c13fdb4da27303a5fda41b0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+>>>>>>>> master:bitbrawl_unity/Assets/Art/Animator/Spine/Characters/Ghoul_Controller.controller.meta
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

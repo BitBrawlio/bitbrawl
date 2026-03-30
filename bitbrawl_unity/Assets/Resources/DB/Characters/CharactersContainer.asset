@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95f6049c7f7fd9a43a3caef65b911029, type: 3}
+  m_Name: CharactersContainer
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/CharactersContainer
+      Guid:
+        Value: 4548071263012239105
+    Characters:
+    - Prefab:
+        Id:
+          Value: 4535448343256966255
+      Data:
+        Id:
+          Value: 2936347995476857584
+    - Prefab:
+        Id:
+          Value: 616688070265025452
+      Data:
+        Id:
+          Value: 1987578139847834926
+    - Prefab:
+        Id:
+          Value: 1800672700682385461
+      Data:
+        Id:
+          Value: 269540964422781612
+    - Prefab:
+        Id:
+          Value: 4114392644533177710
+      Data:
+        Id:
+          Value: 1140940285639681026
+    - Prefab:
+        Id:
+          Value: 1301135968819113479
+      Data:
+        Id:
+          Value: 626483391929454334
+    - Prefab:
+        Id:
+          Value: 1739653463116274003
+      Data:
+        Id:
+          Value: 1048638764666434989
+    - Prefab:
+        Id:
+          Value: 1612224867784483977
+      Data:
+        Id:
+          Value: 3285661127864707652
+    - Prefab:
+        Id:
+          Value: 3684545347834666367
+      Data:
+        Id:
+          Value: 3593879663696837187
+    - Prefab:
+        Id:
+          Value: 1901950026965392163
+      Data:
+        Id:
+          Value: 1134610520417786583
+    - Prefab:
+        Id:
+          Value: 4085768779682188357
+      Data:
+        Id:
+          Value: 414181343893198731
+    - Prefab:
+        Id:
+          Value: 1423160493968083338
+      Data:
+        Id:
+          Value: 3302343179074264680
+    - Prefab:
+        Id:
+          Value: 3389649084693370961
+      Data:
+        Id:
+          Value: 1601069240830349105
+    - Prefab:
+        Id:
+          Value: 2729833889309283607
+      Data:
+        Id:
+          Value: 3905718107952530255
+    - Prefab:
+        Id:
+          Value: 4430625216078562318
+      Data:
+        Id:
+          Value: 11304809467961568
+    - Prefab:
+        Id:
+          Value: 1737933336128660572
+      Data:
+        Id:
+          Value: 1540896232590869174

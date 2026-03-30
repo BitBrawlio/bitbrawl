@@ -1,0 +1,12 @@
+component Grabbing
+{
+    FPVector2 PrevPosition;
+    FP SlideSpeed;
+    FP Time;
+    bool IsRightColliding;
+}
+
+component CanGrabbing
+{
+    bool IsRightCollider;
+}

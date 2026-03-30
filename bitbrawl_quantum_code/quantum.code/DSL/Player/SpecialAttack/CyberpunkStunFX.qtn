@@ -1,0 +1,5 @@
+component CyberpunkStunFX
+{
+    entity_ref TargetEntity;
+    FP Duration;
+}

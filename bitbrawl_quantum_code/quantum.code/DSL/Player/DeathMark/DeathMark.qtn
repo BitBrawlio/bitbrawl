@@ -1,0 +1,8 @@
+// Flag component to ensure a entity will die in "Timer" duration
+component DeathMark
+{
+    Boolean Triggered;
+    FP Timer;
+}
+
+signal OnDeathMarkTriggered(entity_ref entity);

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:bitbrawl_unity/Assets/Photon/Quantum/Generated/AssetTypes/EntityComponentCustomAnimator.cs.meta
+guid: 8b5ae6cc5bf926543a736c294a13b899
+========
+guid: 063dd20993661404d91cb7fc23538165
+>>>>>>>> master:bitbrawl_unity/Assets/Photon/Quantum/Generated/AssetTypes/EntityComponentCollision.cs.meta
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

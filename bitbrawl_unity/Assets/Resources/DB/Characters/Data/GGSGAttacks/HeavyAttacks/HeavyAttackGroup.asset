@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 968901c9768b56549a054bc4114961dd, type: 3}
+  m_Name: HeavyAttackGroup
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/GGSGAttacks/HeavyAttacks/HeavyAttackGroup
+      Guid:
+        Value: 1171176561472297756
+    Actions:
+    - Id:
+        Value: 430464976149493306
+    - Id:
+        Value: 366428664883110300
+    - Id:
+        Value: 1895960419058424689

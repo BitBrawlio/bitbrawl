@@ -1,0 +1,53 @@
+struct PlayerResult
+{
+    int PlayerRef; 
+    CharacterType Type;
+    int DealthDamage;
+    int ReceiveDamage;
+    int Lives;
+    bool IsBot;
+    int TeamID;
+    int TeamMemberID;
+    bool IsWinner;
+}
+
+struct MatchResultData 
+{
+    array<PlayerResult>[4] MatchResult;
+}
+
+signal OnRematchRequest(player_ref player);
+
+signal OnRematchCancelled(player_ref player);
+
+synced event PlayerLeftSession
+{
+    player_ref Player;
+}
+
+component WaitingForRematch
+{
+    player_ref Player;
+    bool IsBot;
+}
+
+synced event MatchResult
+{
+    MatchResultData Result;
+}
+
+synced event PlayerRequestedRematch
+{
+    player_ref Player;
+    RematchRequestType Type;
+}
+
+synced event RematchReady
+{
+}
+
+enum RematchRequestType
+{
+    Requested,
+    Canceled
+}

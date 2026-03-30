@@ -1,0 +1,21 @@
+signal OnSpecialAttackInputPerformed(entity_ref entity);
+
+component SpecialAtkCooldown
+{
+    FP Value;
+}
+
+component SpecialAtkCast
+{
+    FP Timer;
+}
+
+component SpecialAttack
+{
+    asset_ref<SpecialAttackData> Asset;
+    FP Duration;
+}
+
+signal OnSpecialAtkExit(entity_ref entity);
+
+signal OnSpecialAtkExecute(entity_ref entity);

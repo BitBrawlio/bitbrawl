@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af0b4e8611972504fa0c503ed4050990, type: 3}
+  m_Name: DynastySideHeavyAttack
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/AzukiAttacks/PrefabContainers/HeavyAttack/DynastySideHeavyAttack
+      Guid:
+        Value: 4598332652359618053
+    Offset:
+      X:
+        RawValue: 229376
+      Y:
+        RawValue: -39321
+    Rotation:
+      X:
+        RawValue: 0
+      Y:
+        RawValue: -5898240
+      Z:
+        RawValue: 0
+    Delay:
+      RawValue: 16384
+    Lifetime:
+      RawValue: 14417
+  Prefab: {fileID: 8892338251402223984, guid: af670f62cce43e443a4b0b9841ac7dce, type: 3}

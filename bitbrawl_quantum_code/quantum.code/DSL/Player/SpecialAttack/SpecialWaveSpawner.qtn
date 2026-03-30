@@ -1,0 +1,11 @@
+component SpecialWaveSpawner
+{
+    asset_ref<SpecialAttackData> Asset;
+    FPVector2 Position;
+    bool IsFaceRight;
+    FP TotalTime;
+    FP RemainsTime;
+    FP TotalWaves;
+    int CurrentWave;
+    FP OffsetMultipier;
+}

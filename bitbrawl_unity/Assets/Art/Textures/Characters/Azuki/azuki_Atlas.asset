@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: azuki_Atlas
+  m_EditorClassIdentifier: 
+  atlasFile: {fileID: 4900000, guid: 8e8cded4dbdb62b4e86d194d3e075abf, type: 3}
+  materials:
+  - {fileID: 2100000, guid: ca6b133219c6729438b9bc8186cc6289, type: 2}
+  - {fileID: 2100000, guid: 527772457e3819b4bb8585f2c269a263, type: 2}
+  - {fileID: 2100000, guid: 0d19ac40d72816642ac90474069d0395, type: 2}
+  - {fileID: 2100000, guid: 28c55b4fb98f6a0449a942d8e2736efd, type: 2}
+  - {fileID: 2100000, guid: 205f1c9c22f85494ebd0398b78703fcb, type: 2}
+  - {fileID: 2100000, guid: 9ede1a16d20340940a9cc998b2a4b92e, type: 2}

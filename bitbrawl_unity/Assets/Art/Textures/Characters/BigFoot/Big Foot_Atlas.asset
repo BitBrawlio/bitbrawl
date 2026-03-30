@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: Big Foot_Atlas
+  m_EditorClassIdentifier: 
+  atlasFile: {fileID: 4900000, guid: 27f17c9d49cc15b43ae432736202549d, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 9ff2f194fb5095e488dc40b446831429, type: 2}
+  - {fileID: 2100000, guid: e96cd062721ac924db1ea890faf01f01, type: 2}
+  - {fileID: 2100000, guid: 947a582ae5098614b92bd534f7f21c50, type: 2}
+  - {fileID: 2100000, guid: 448d0148a682e544381d39020490469e, type: 2}
+  - {fileID: 2100000, guid: 8897cc72da93a8249a593aae3eb0ebf5, type: 2}
+  - {fileID: 2100000, guid: f6ecfa83c39ec0f4bab6a9ee95a8f970, type: 2}

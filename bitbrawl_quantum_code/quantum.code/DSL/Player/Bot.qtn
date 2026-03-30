@@ -1,0 +1,19 @@
+﻿
+component BotController
+{
+	player_ref botID;
+	entity_ref targetRef;
+	
+	BotInput botInput;
+}
+
+struct BotInput {
+	FPVector2 movement;
+	
+	Boolean jump;
+	Boolean dash;
+	
+	Boolean lightAttack;
+	Boolean heavyAttack;
+	Boolean specialAttack;
+}

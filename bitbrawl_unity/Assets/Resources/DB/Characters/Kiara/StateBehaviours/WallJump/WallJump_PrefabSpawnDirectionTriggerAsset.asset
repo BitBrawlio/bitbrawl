@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97a3ad9dc083b1d44a8fef23c32e9b57, type: 3}
+  m_Name: WallJump_PrefabSpawnDirectionTriggerAsset
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Kiara/StateBehaviours/WallJump/WallJump_PrefabSpawnDirectionTriggerAsset
+      Guid:
+        Value: 144170685611776903
+    AssetRefPrefabContainer:
+      Id:
+        Value: 4301324899337778750

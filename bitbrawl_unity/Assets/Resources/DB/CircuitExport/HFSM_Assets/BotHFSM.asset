@@ -1,0 +1,1365 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8824616025955413918
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82c2bc7d824331d469693c7fec56e677, type: 3}
+  m_Name: HFSMNotDecision_3
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|HFSMNotDecision_3
+      Guid:
+        Value: 2486081939519053120
+    Label: 
+    Decisions:
+    - Id:
+        Value: 2008583599499768356
+--- !u!114 &-8767190151196694197
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7858c0947ba1f46f4848127533fbb801, type: 3}
+  m_Name: InAttackRange_0
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|InAttackRange_0
+      Guid:
+        Value: 1786758871369193571
+    Label: 
+    Range:
+      Source: 1
+      Key: 
+      DefaultValue:
+        RawValue: 131072
+      FunctionRef:
+        Id:
+          Value: 0
+--- !u!114 &-8685932753261655285
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474dedc5f5ff42a44b34f3efdadc143e, type: 3}
+  m_Name: ChooseEnemy__6
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|ChooseEnemy__6
+      Guid:
+        Value: 2114665380777854639
+    Label: ChooseEnemy_
+    Index: 7
+    OnUpdateLinks: []
+    OnEnterLinks:
+    - Id:
+        Value: 354300151789266647
+    OnExitLinks: []
+    Transitions:
+    - Id: 571f37f8-dc73-4c28-83f6-7fe39cf8d6ea
+      EventKey: 0
+      DecisionLink:
+        Id:
+          Value: 1273624049613499690
+      StateLink:
+        Id:
+          Value: 4165854584209043663
+      TransitionSetLink:
+        Id:
+          Value: 0
+    - Id: 3d020d9e-38b4-403a-8526-9d3e5b1295c3
+      EventKey: 3
+      DecisionLink:
+        Id:
+          Value: 0
+      StateLink:
+        Id:
+          Value: 1035763407601220457
+      TransitionSetLink:
+        Id:
+          Value: 0
+    - Id: abe0743c-7232-449b-9ccc-fd5fa2988c34
+      EventKey: 0
+      DecisionLink:
+        Id:
+          Value: 606783190448303136
+      StateLink:
+        Id:
+          Value: 2388746015692673271
+      TransitionSetLink:
+        Id:
+          Value: 0
+    ChildrenLinks: []
+    ParentLink:
+      Id:
+        Value: 2813179570874830411
+    Level: 1
+--- !u!114 &-8541535776985170712
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfd2e9520131b44428cd2d1e9f29e23a, type: 3}
+  m_Name: SetBlackboardFP_RInDwxfwBkmaWQW
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|SetBlackboardFP_RInDwxfwBkmaWQW
+      Guid:
+        Value: 1254800979816707278
+    Label: 
+    Key:
+      Key: WaitTimerTarget
+    Value:
+      Source: 4
+      Key: 
+      DefaultValue:
+        RawValue: 0
+      FunctionRef:
+        Id:
+          Value: 2685665014240282270
+--- !u!114 &-8412584111063965092
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474dedc5f5ff42a44b34f3efdadc143e, type: 3}
+  m_Name: Attack__8
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|Attack__8
+      Guid:
+        Value: 4531436644922953175
+    Label: Attack_
+    Index: 9
+    OnUpdateLinks: []
+    OnEnterLinks:
+    - Id:
+        Value: 1847108516642045902
+    OnExitLinks: []
+    Transitions:
+    - Id: a84675b3-26cc-4565-9c51-828b76bf69b8
+      EventKey: 0
+      DecisionLink:
+        Id:
+          Value: 2865763177582628434
+      StateLink:
+        Id:
+          Value: 4531436644922953175
+      TransitionSetLink:
+        Id:
+          Value: 0
+    - Id: 25986e99-e526-44e3-ab48-8292c0add953
+      EventKey: 0
+      DecisionLink:
+        Id:
+          Value: 2278332717673383542
+      StateLink:
+        Id:
+          Value: 835233416298466394
+      TransitionSetLink:
+        Id:
+          Value: 0
+    ChildrenLinks: []
+    ParentLink:
+      Id:
+        Value: 3063492183934943049
+    Level: 2
+--- !u!114 &-8056791661112803416
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af6fc965c7794455783d1801ae96452c, type: 3}
+  m_Name: BlackboardUpdateTimer_fYR3ovWzIkitjbo
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|BlackboardUpdateTimer_fYR3ovWzIkitjbo
+      Guid:
+        Value: 3560576262050635518
+    Label: 
+    CurrentKey:
+      Key: TimerCurrent
+    TargetKey:
+      Key: TimerTarget
+    EventName:
+      Source: 1
+      Key: 
+      DefaultValue: OnWaitCompleted
+      FunctionRef:
+        Id:
+          Value: 0
+--- !u!114 &-7920446892989313560
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474dedc5f5ff42a44b34f3efdadc143e, type: 3}
+  m_Name: AttackDelay__7
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|AttackDelay__7
+      Guid:
+        Value: 3019504283808799673
+    Label: AttackDelay_
+    Index: 8
+    OnUpdateLinks:
+    - Id:
+        Value: 1427129922531592648
+    - Id:
+        Value: 3560576262050635518
+    OnEnterLinks:
+    - Id:
+        Value: 3057234429031331754
+    OnExitLinks: []
+    Transitions:
+    - Id: 1ea091e3-fe77-42c0-94b3-831f9431f8c6
+      EventKey: 5
+      DecisionLink:
+        Id:
+          Value: 0
+      StateLink:
+        Id:
+          Value: 4531436644922953175
+      TransitionSetLink:
+        Id:
+          Value: 0
+    ChildrenLinks: []
+    ParentLink:
+      Id:
+        Value: 3063492183934943049
+    Level: 2
+--- !u!114 &-7266144206543355565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82c2bc7d824331d469693c7fec56e677, type: 3}
+  m_Name: HFSMNotDecision_ZHefEr39Hkikb1o
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|HFSMNotDecision_ZHefEr39Hkikb1o
+      Guid:
+        Value: 4378709756738887075
+    Label: 
+    Decisions:
+    - Id:
+        Value: 2409831414155031749
+--- !u!114 &-7174763374831257047
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d32db88d486e43bd887405958075dbd, type: 3}
+  m_Name: IsInComboAttack_0
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|IsInComboAttack_0
+      Guid:
+        Value: 2865763177582628434
+    Label: 
+--- !u!114 &-6857175301344768001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b434ffd502c4c43369415c02727a2c46, type: 3}
+  m_Name: HasValidTarget_4
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|HasValidTarget_4
+      Guid:
+        Value: 2008583599499768356
+    Label: 
+--- !u!114 &-6832319332814375063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1780fb53b5f56044781b7715367e89d3, type: 3}
+  m_Name: TimerDecision_5
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|TimerDecision_5
+      Guid:
+        Value: 2278332717673383542
+    Label: 
+    TimeToTrueState:
+      Source: 1
+      Key: 
+      DefaultValue:
+        RawValue: 32768
+      FunctionRef:
+        Id:
+          Value: 0
+--- !u!114 &-6720823681565284757
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474dedc5f5ff42a44b34f3efdadc143e, type: 3}
+  m_Name: Delay__1
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|Delay__1
+      Guid:
+        Value: 3373688193449311848
+    Label: Delay_
+    Index: 1
+    OnUpdateLinks: []
+    OnEnterLinks: []
+    OnExitLinks: []
+    Transitions:
+    - Id: 571f37f8-dc73-4c28-83f6-7fe39cf8d6ea
+      EventKey: 0
+      DecisionLink:
+        Id:
+          Value: 1273624049613499690
+      StateLink:
+        Id:
+          Value: 4165854584209043663
+      TransitionSetLink:
+        Id:
+          Value: 0
+    - Id: 3d020d9e-38b4-403a-8526-9d3e5b1295c3
+      EventKey: 3
+      DecisionLink:
+        Id:
+          Value: 0
+      StateLink:
+        Id:
+          Value: 1035763407601220457
+      TransitionSetLink:
+        Id:
+          Value: 0
+    - Id: 86c109c3-c227-474e-81c6-2104a574cd09
+      EventKey: 0
+      DecisionLink:
+        Id:
+          Value: 1276874778543960820
+      StateLink:
+        Id:
+          Value: 2114665380777854639
+      TransitionSetLink:
+        Id:
+          Value: 0
+    ChildrenLinks: []
+    ParentLink:
+      Id:
+        Value: 2813179570874830411
+    Level: 1
+--- !u!114 &-6519988368855597844
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b434ffd502c4c43369415c02727a2c46, type: 3}
+  m_Name: HasValidTarget_XD6k7_WYVUO-Fmy
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|HasValidTarget_XD6k7_WYVUO-Fmy
+      Guid:
+        Value: 757402295441328077
+    Label: 
+--- !u!114 &-6164283771645865117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474dedc5f5ff42a44b34f3efdadc143e, type: 3}
+  m_Name: Awake__5
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|Awake__5
+      Guid:
+        Value: 4165854584209043663
+    Label: Awake_
+    Index: 6
+    OnUpdateLinks:
+    - Id:
+        Value: 1786326376593934892
+    OnEnterLinks:
+    - Id:
+        Value: 1264163893459360865
+    OnExitLinks: []
+    Transitions:
+    - Id: 571f37f8-dc73-4c28-83f6-7fe39cf8d6ea
+      EventKey: 0
+      DecisionLink:
+        Id:
+          Value: 1273624049613499690
+      StateLink:
+        Id:
+          Value: 4165854584209043663
+      TransitionSetLink:
+        Id:
+          Value: 0
+    - Id: 3d020d9e-38b4-403a-8526-9d3e5b1295c3
+      EventKey: 3
+      DecisionLink:
+        Id:
+          Value: 0
+      StateLink:
+        Id:
+          Value: 1035763407601220457
+      TransitionSetLink:
+        Id:
+          Value: 0
+    - Id: 672c04d4-315b-452c-b190-2e9cf68553a3
+      EventKey: 5
+      DecisionLink:
+        Id:
+          Value: 0
+      StateLink:
+        Id:
+          Value: 2114665380777854639
+      TransitionSetLink:
+        Id:
+          Value: 0
+    ChildrenLinks: []
+    ParentLink:
+      Id:
+        Value: 2813179570874830411
+    Level: 1
+--- !u!114 &-5658087882217554280
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b434ffd502c4c43369415c02727a2c46, type: 3}
+  m_Name: HasValidTarget_VuJht5HaqkWNCop
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|HasValidTarget_VuJht5HaqkWNCop
+      Guid:
+        Value: 2409831414155031749
+    Label: 
+--- !u!114 &-4849253516035887713
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ac3bce0dc8874138ab89a1a7a2cfc58, type: 3}
+  m_Name: Attack_4
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|Attack_4
+      Guid:
+        Value: 1847108516642045902
+    Label: 
+--- !u!114 &-4749858032308257139
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fd94ad9d24bd4197992af68e99f0367, type: 3}
+  m_Name: BlackboardSetRandomFP_tEnr7L6aQEifkWE
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|BlackboardSetRandomFP_tEnr7L6aQEifkWE
+      Guid:
+        Value: 3057234429031331754
+    Label: 
+    CurrentKey:
+      Key: TimerCurrent
+    TargetKey:
+      Key: TimerTarget
+    MinValue:
+      Source: 2
+      Key: AttackDelayMin
+      DefaultValue:
+        RawValue: 0
+      FunctionRef:
+        Id:
+          Value: 0
+    MaxValue:
+      Source: 2
+      Key: AttackDelayMax
+      DefaultValue:
+        RawValue: 32768
+      FunctionRef:
+        Id:
+          Value: 0
+--- !u!114 &-4227908268904287744
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 002a2ee07c59947758df7f3c76e84211, type: 3}
+  m_Name: SelectEnemy_1
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|SelectEnemy_1
+      Guid:
+        Value: 2548253334589348715
+    Label: 
+--- !u!114 &-3951116060313887093
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a969bb00ca5dd4d67b76a2d77bdc02be, type: 3}
+  m_Name: AttackExecute_2
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|AttackExecute_2
+      Guid:
+        Value: 1670216491719080107
+    Label: 
+--- !u!114 &-3942801389582870938
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47fd7bc7acbfe0f42999d1b503132f21, type: 3}
+  m_Name: ChooseEnemy_2
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|ChooseEnemy_2
+      Guid:
+        Value: 354300151789266647
+    Label: 
+--- !u!114 &-3043389504100628798
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1780fb53b5f56044781b7715367e89d3, type: 3}
+  m_Name: TimerDecision_2
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|TimerDecision_2
+      Guid:
+        Value: 1276874778543960820
+    Label: 
+    TimeToTrueState:
+      Source: 1
+      Key: 
+      DefaultValue:
+        RawValue: 32768
+      FunctionRef:
+        Id:
+          Value: 0
+--- !u!114 &-2901238509823478159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af6fc965c7794455783d1801ae96452c, type: 3}
+  m_Name: BlackboardUpdateTimer_5z5823O5K0GpAxT
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|BlackboardUpdateTimer_5z5823O5K0GpAxT
+      Guid:
+        Value: 1786326376593934892
+    Label: 
+    CurrentKey:
+      Key: TimerCurrent
+    TargetKey:
+      Key: TimerTarget
+    EventName:
+      Source: 1
+      Key: 
+      DefaultValue: OnWaitCompleted
+      FunctionRef:
+        Id:
+          Value: 0
+--- !u!114 &-2797011904056713311
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8ef8eef326ea41d9ab244c0020d3401, type: 3}
+  m_Name: Return_9WZmpUbeiUKd40d
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|Return_9WZmpUbeiUKd40d
+      Guid:
+        Value: 4571156177911783543
+    Label: 
+    TimerCurrent:
+      Key: TimerCurrent
+    TimerTarget:
+      Key: TimerTarget
+--- !u!114 &-2287541606585089700
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474dedc5f5ff42a44b34f3efdadc143e, type: 3}
+  m_Name: State_ODcAFzzH0EOUgKb
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|State_ODcAFzzH0EOUgKb
+      Guid:
+        Value: 1035763407601220457
+    Label: Return_
+    Index: 3
+    OnUpdateLinks:
+    - Id:
+        Value: 4571156177911783543
+    OnEnterLinks:
+    - Id:
+        Value: 925242631018792910
+    - Id:
+        Value: 171005145186032280
+    OnExitLinks: []
+    Transitions:
+    - Id: 571f37f8-dc73-4c28-83f6-7fe39cf8d6ea
+      EventKey: 0
+      DecisionLink:
+        Id:
+          Value: 1273624049613499690
+      StateLink:
+        Id:
+          Value: 4165854584209043663
+      TransitionSetLink:
+        Id:
+          Value: 0
+    - Id: 3d020d9e-38b4-403a-8526-9d3e5b1295c3
+      EventKey: 3
+      DecisionLink:
+        Id:
+          Value: 0
+      StateLink:
+        Id:
+          Value: 1035763407601220457
+      TransitionSetLink:
+        Id:
+          Value: 0
+    - Id: da630f7c-0eb1-40a2-93f6-87bac736a9da
+      EventKey: 4
+      DecisionLink:
+        Id:
+          Value: 757402295441328077
+      StateLink:
+        Id:
+          Value: 2388746015692673271
+      TransitionSetLink:
+        Id:
+          Value: 0
+    - Id: 6bc8f214-e119-481f-a89e-da2ce15adb7f
+      EventKey: 4
+      DecisionLink:
+        Id:
+          Value: 4378709756738887075
+      StateLink:
+        Id:
+          Value: 2114665380777854639
+      TransitionSetLink:
+        Id:
+          Value: 0
+    ChildrenLinks: []
+    ParentLink:
+      Id:
+        Value: 2813179570874830411
+    Level: 1
+--- !u!114 &-1942894750808389923
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78e2eadbc15514737aa0846267f999c4, type: 3}
+  m_Name: Main_XheqbWJ9eEGzaXu
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|Main_XheqbWJ9eEGzaXu
+      Guid:
+        Value: 1488444614336219877
+    Label: 
+    OffstageTimer:
+      Key: OffstageTimer
+--- !u!114 &-1741635790440228087
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474dedc5f5ff42a44b34f3efdadc143e, type: 3}
+  m_Name: Approach__4
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|Approach__4
+      Guid:
+        Value: 2388746015692673271
+    Label: Approach_
+    Index: 5
+    OnUpdateLinks:
+    - Id:
+        Value: 4204720088464686246
+    OnEnterLinks: []
+    OnExitLinks: []
+    Transitions:
+    - Id: 571f37f8-dc73-4c28-83f6-7fe39cf8d6ea
+      EventKey: 0
+      DecisionLink:
+        Id:
+          Value: 1273624049613499690
+      StateLink:
+        Id:
+          Value: 4165854584209043663
+      TransitionSetLink:
+        Id:
+          Value: 0
+    - Id: 3d020d9e-38b4-403a-8526-9d3e5b1295c3
+      EventKey: 3
+      DecisionLink:
+        Id:
+          Value: 0
+      StateLink:
+        Id:
+          Value: 1035763407601220457
+      TransitionSetLink:
+        Id:
+          Value: 0
+    - Id: 59ec5cd0-739a-445b-9a1f-d33ddc487f7f
+      EventKey: 0
+      DecisionLink:
+        Id:
+          Value: 2486081939519053120
+      StateLink:
+        Id:
+          Value: 3373688193449311848
+      TransitionSetLink:
+        Id:
+          Value: 0
+    - Id: 194f813e-e927-4f9b-a90d-a87e1a78336b
+      EventKey: 0
+      DecisionLink:
+        Id:
+          Value: 4565209417015610323
+      StateLink:
+        Id:
+          Value: 3063492183934943049
+      TransitionSetLink:
+        Id:
+          Value: 0
+    ChildrenLinks: []
+    ParentLink:
+      Id:
+        Value: 2813179570874830411
+    Level: 1
+--- !u!114 &-1505706353761830450
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b434ffd502c4c43369415c02727a2c46, type: 3}
+  m_Name: HasValidTarget_1
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|HasValidTarget_1
+      Guid:
+        Value: 606783190448303136
+    Label: 
+--- !u!114 &-1345918268963933730
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474dedc5f5ff42a44b34f3efdadc143e, type: 3}
+  m_Name: State_706ZF5Lna0G26Xb
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|State_706ZF5Lna0G26Xb
+      Guid:
+        Value: 3063492183934943049
+    Label: Engage_
+    Index: 0
+    OnUpdateLinks:
+    - Id:
+        Value: 2408397511857805864
+    OnEnterLinks: []
+    OnExitLinks: []
+    Transitions:
+    - Id: 571f37f8-dc73-4c28-83f6-7fe39cf8d6ea
+      EventKey: 0
+      DecisionLink:
+        Id:
+          Value: 1273624049613499690
+      StateLink:
+        Id:
+          Value: 4165854584209043663
+      TransitionSetLink:
+        Id:
+          Value: 0
+    - Id: 3d020d9e-38b4-403a-8526-9d3e5b1295c3
+      EventKey: 3
+      DecisionLink:
+        Id:
+          Value: 0
+      StateLink:
+        Id:
+          Value: 1035763407601220457
+      TransitionSetLink:
+        Id:
+          Value: 0
+    - Id: 60d4cd3a-f599-402a-9c94-08184b889295
+      EventKey: 1
+      DecisionLink:
+        Id:
+          Value: 0
+      StateLink:
+        Id:
+          Value: 2388746015692673271
+      TransitionSetLink:
+        Id:
+          Value: 0
+    ChildrenLinks:
+    - Id:
+        Value: 3019504283808799673
+    - Id:
+        Value: 835233416298466394
+    - Id:
+        Value: 4531436644922953175
+    ParentLink:
+      Id:
+        Value: 2813179570874830411
+    Level: 1
+--- !u!114 &-1345412654423522101
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f791816c08c4145009eeb239840b0e79, type: 3}
+  m_Name: IsInAttackRange_ElPRkLV-k0yj1qo
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|IsInAttackRange_ElPRkLV-k0yj1qo
+      Guid:
+        Value: 4565209417015610323
+    Label: 
+    Range:
+      Source: 1
+      Key: 
+      DefaultValue:
+        RawValue: 327680
+      FunctionRef:
+        Id:
+          Value: 0
+--- !u!114 &-986907398078716519
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fd94ad9d24bd4197992af68e99f0367, type: 3}
+  m_Name: BlackboardSetRandomFP_CSLbxaMtM0G8f_c
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|BlackboardSetRandomFP_CSLbxaMtM0G8f_c
+      Guid:
+        Value: 1264163893459360865
+    Label: 
+    CurrentKey:
+      Key: TimerCurrent
+    TargetKey:
+      Key: TimerTarget
+    MinValue:
+      Source: 2
+      Key: AwakeMin
+      DefaultValue:
+        RawValue: 0
+      FunctionRef:
+        Id:
+          Value: 0
+    MaxValue:
+      Source: 2
+      Key: AwakeMax
+      DefaultValue:
+        RawValue: 32768
+      FunctionRef:
+        Id:
+          Value: 0
+--- !u!114 &-341323833973582877
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fd94ad9d24bd4197992af68e99f0367, type: 3}
+  m_Name: BlackboardSetRandomFP_g9rFbq-mY0qyZ8k
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|BlackboardSetRandomFP_g9rFbq-mY0qyZ8k
+      Guid:
+        Value: 925242631018792910
+    Label: 
+    CurrentKey:
+      Key: TimerCurrent
+    TargetKey:
+      Key: TimerTarget
+    MinValue:
+      Source: 2
+      Key: ReturningMin
+      DefaultValue:
+        RawValue: 98304
+      FunctionRef:
+        Id:
+          Value: 0
+    MaxValue:
+      Source: 2
+      Key: ReturningMax
+      DefaultValue:
+        RawValue: 163840
+      FunctionRef:
+        Id:
+          Value: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ede5693f1ea6ff48ae37c44f7435baa, type: 3}
+  m_Name: BotHFSM
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM
+      Guid:
+        Value: 3038715578827591722
+    Label: BotHFSM
+    StatesLinks:
+    - Id:
+        Value: 2813179570874830411
+    EventsNames:
+    - OnAttackExit
+    - OnRandom
+    - OnReturn
+    - OnReturnCompleted
+    - OnWaitCompleted
+--- !u!114 &156678725782885488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f7478b5479f346378b3e8f4f816a9d6, type: 3}
+  m_Name: Engage_OTvC_c5ckUGe9bP
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|Engage_OTvC_c5ckUGe9bP
+      Guid:
+        Value: 2408397511857805864
+    Label: 
+--- !u!114 &265500280568006906
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1780fb53b5f56044781b7715367e89d3, type: 3}
+  m_Name: TimerDecision_G32lU9BO4kmeI7p
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|TimerDecision_G32lU9BO4kmeI7p
+      Guid:
+        Value: 1142732604220601618
+    Label: 
+    TimeToTrueState:
+      Source: 1
+      Key: 
+      DefaultValue:
+        RawValue: 32768
+      FunctionRef:
+        Id:
+          Value: 0
+--- !u!114 &305387652287921741
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82c2bc7d824331d469693c7fec56e677, type: 3}
+  m_Name: HFSMNotDecision__L0xdsXMdUSyuBc
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|HFSMNotDecision__L0xdsXMdUSyuBc
+      Guid:
+        Value: 1273624049613499690
+    Label: 
+    Decisions:
+    - Id:
+        Value: 2238359343879168555
+--- !u!114 &2735155199756739449
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 845a62a33a9ca4fba9786742c108cdf9, type: 3}
+  m_Name: BlackboardSetReturnPosition_UJguysih8U24fLe
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|BlackboardSetReturnPosition_UJguysih8U24fLe
+      Guid:
+        Value: 171005145186032280
+    Label: 
+--- !u!114 &2866471633843805635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cd680651e2bb44539e4577a814327c1, type: 3}
+  m_Name: IsAlive_7QvhhhKvS0GJByM
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|IsAlive_7QvhhhKvS0GJByM
+      Guid:
+        Value: 2238359343879168555
+    Label: 
+--- !u!114 &3436481672535990490
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474dedc5f5ff42a44b34f3efdadc143e, type: 3}
+  m_Name: AttackExit__2
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|AttackExit__2
+      Guid:
+        Value: 835233416298466394
+    Label: AttackExit_
+    Index: 2
+    OnUpdateLinks: []
+    OnEnterLinks:
+    - Id:
+        Value: 1842016070932582139
+    OnExitLinks: []
+    Transitions: []
+    ChildrenLinks: []
+    ParentLink:
+      Id:
+        Value: 3063492183934943049
+    Level: 2
+--- !u!114 &4154025463600117595
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474dedc5f5ff42a44b34f3efdadc143e, type: 3}
+  m_Name: Main_3
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|Main_3
+      Guid:
+        Value: 2813179570874830411
+    Label: Main
+    Index: 4
+    OnUpdateLinks:
+    - Id:
+        Value: 1488444614336219877
+    OnEnterLinks: []
+    OnExitLinks: []
+    Transitions: []
+    ChildrenLinks:
+    - Id:
+        Value: 4165854584209043663
+    - Id:
+        Value: 3373688193449311848
+    - Id:
+        Value: 1035763407601220457
+    - Id:
+        Value: 2388746015692673271
+    - Id:
+        Value: 3063492183934943049
+    - Id:
+        Value: 2114665380777854639
+    ParentLink:
+      Id:
+        Value: 0
+    Level: 0
+--- !u!114 &4799637720001712548
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39b8d8adde65c499bba732e768cccc0b, type: 3}
+  m_Name: TriggerEventName_0
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|TriggerEventName_0
+      Guid:
+        Value: 1842016070932582139
+    Label: 
+    EventName:
+      Source: 1
+      Key: 
+      DefaultValue: OnAttackExit
+      FunctionRef:
+        Id:
+          Value: 0
+--- !u!114 &6577359906783001458
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 246c381ba664e4201af497bc64ec9631, type: 3}
+  m_Name: UpdateBlackboardTimer_mhEA1MhSTUifD-p
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|UpdateBlackboardTimer_mhEA1MhSTUifD-p
+      Guid:
+        Value: 1220128936358533206
+    Label: 
+    CurrentKey:
+      Key: WaitTimerCurrent
+    TargetKey:
+      Key: WaitTimerTarget
+    EventName:
+      Source: 1
+      Key: 
+      DefaultValue: OnWaitCompleted
+      FunctionRef:
+        Id:
+          Value: 0
+--- !u!114 &9139774087053483121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c9371555d1d54e8d87308f0b1a3d8cf, type: 3}
+  m_Name: Approach_3
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|Approach_3
+      Guid:
+        Value: 1427129922531592648
+    Label: 
+    ApproachTillDistance:
+      Source: 1
+      Key: 
+      DefaultValue:
+        RawValue: 131072
+      FunctionRef:
+        Id:
+          Value: 0
+--- !u!114 &9142278037011621605
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c9371555d1d54e8d87308f0b1a3d8cf, type: 3}
+  m_Name: Approach_1
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/HFSM_Assets/BotHFSM|Approach_1
+      Guid:
+        Value: 4204720088464686246
+    Label: 
+    ApproachTillDistance:
+      Source: 1
+      Key: 
+      DefaultValue:
+        RawValue: 131072
+      FunctionRef:
+        Id:
+          Value: 0

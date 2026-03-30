@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: TakeDamage
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Azuki/StateBehaviours/TakeDamage/TakeDamage
+      Guid:
+        Value: 3398954967610641512
+    Behaviours:
+    - Id:
+        Value: 1113073182804903391
+    - Id:
+        Value: 952114160501277009
+  animatorState: {fileID: -1508987992188241347, guid: 0c667580b078d9944867147a6bd0266d,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: 784c3f57ed29b534e835c97a6473136e, type: 2}
+  - {fileID: 11400000, guid: b6a885b8067f705458d707703979d403, type: 2}
+  nameList:
+  - TakeDamage_AudioPlayTriggerAsset
+  - TakeDamage_AudioPlayTriggerAsset 1

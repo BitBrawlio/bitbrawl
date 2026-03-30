@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7f0d7ba3ef2f42438f1470f0670a817, type: 3}
+  m_Name: UIScreenInstaller
+  m_EditorClassIdentifier: 
+  _greetingMenuPrefab: {fileID: 623911208497916240, guid: 7db52f9b6fffebf419bb8dc9042c9b93,
+    type: 3}
+  _mainMenuPrefab: {fileID: 8908794850197917431, guid: 57c986cd4a2c6034a85e48844eae1a51,
+    type: 3}
+  _selectGameMenuPrefab: {fileID: 2922915690603622592, guid: 894ad8df55bcb0748b1b9c78af760201,
+    type: 3}
+  _casualPlayScreenPrefab: {fileID: 8631434690727129809, guid: 2c1142972e7380f4da2fced2f19b510f,
+    type: 3}
+  _tournamentScreenPrefab: {fileID: 2506312394448696844, guid: fd80fc731faec1f428a739236279becc,
+    type: 3}
+  _roomPrefab: {fileID: 1506656215371667860, guid: f1516be3a0c708d46af888fe35af058e,
+    type: 3}
+  _gameScreenPrefab: {fileID: 4440098088359677402, guid: a54b3fa3ba551c348ad6410ac86c4119,
+    type: 3}
+  _endGameScreenPrefab: {fileID: 5423159730779446530, guid: 966a392f5ec071640b42501243c8b024,
+    type: 3}

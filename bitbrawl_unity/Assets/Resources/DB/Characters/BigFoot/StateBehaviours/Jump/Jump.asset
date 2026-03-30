@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: Jump
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/BigFoot/StateBehaviours/Jump/Jump
+      Guid:
+        Value: 2999583015817673156
+    Behaviours:
+    - Id:
+        Value: 1117213721669138653
+    - Id:
+        Value: 4364554616674974487
+  animatorState: {fileID: -4948925418418764248, guid: 8c470e6679733de4e8040054fe332a76,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: e5b867eb31a2d3e45b8725a391ca275c, type: 2}
+  - {fileID: 11400000, guid: c19dbd73e38ea76458eaa9880a31ccfd, type: 2}
+  nameList:
+  - Jump_PrefabSpawnTriggerAsset
+  - Jump_AudioPlayTriggerAsset

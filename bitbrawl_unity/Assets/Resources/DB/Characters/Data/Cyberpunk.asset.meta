@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:bitbrawl_unity/Assets/Resources/DB/Players/Data/Cyberpunk.asset.meta
+guid: f44660f61bc806f48bf65ed1351f012d
+========
+guid: 0ba9594fafa21ab439309b3b9a47ae1d
+>>>>>>>> master:bitbrawl_unity/Assets/Resources/DB/Players/CharactersAsset.asset.meta
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

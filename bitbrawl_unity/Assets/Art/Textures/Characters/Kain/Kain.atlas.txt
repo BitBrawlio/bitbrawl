@@ -1,0 +1,269 @@
+Kain.png
+size:2044,2017
+filter:Linear,Linear
+pma:true
+scale:0.7
+Neck
+bounds:2,1142,230,239
+rotate:90
+Right Thigh
+bounds:1249,802,255,478
+rotate:90
+cloth
+bounds:2,1752,165,466
+rotate:90
+fxGrp/stunFx/txGlow1
+bounds:1045,442,358,358
+fxGrp/stunFx/txLine
+bounds:2,1919,481,96
+offsets:11,12,502,124
+fxGrp/stunFx/txStar0
+bounds:485,1893,126,122
+offsets:7,9,140,140
+head
+bounds:2,545,329,433
+offsets:28,84,410,517
+rotate:90
+head (back)
+bounds:2,71,405,508
+rotate:90
+knot
+bounds:386,876,243,393
+rotate:90
+left arm
+bounds:1839,1285,203,387
+left calf
+bounds:1638,1674,176,384
+offsets:0,51,176,435
+rotate:90
+left foot
+bounds:225,1570,180,195
+offsets:223,0,403,195
+rotate:90
+left foot2
+bounds:955,1502,341,187
+left forearm
+bounds:755,1868,147,280
+offsets:0,49,147,329
+rotate:90
+left hand
+bounds:470,1704,216,169
+offsets:0,0,226,169
+left hand 2
+bounds:1191,1691,208,171
+left thigh
+bounds:781,818,253,466
+offsets:0,0,253,478
+rotate:90
+pelvis
+bounds:2,885,382,234
+right arm
+bounds:2,1374,194,380
+rotate:90
+right calf
+bounds:1529,1852,163,377
+offsets:0,54,163,431
+rotate:90
+right foot
+bounds:1298,1484,342,188
+right foot2
+bounds:1642,1479,193,195
+offsets:0,0,403,195
+rotate:90
+right forearm
+bounds:688,1701,165,292
+offsets:0,36,165,328
+rotate:90
+right hand
+bounds:2,1571,221,179
+right hand2
+bounds:982,1692,207,170
+slash/Flame_semicircle_02
+bounds:1405,437,402,363
+offsets:0,332,717,717
+slash/Flame_semicircle_03
+bounds:437,478,338,606
+offsets:0,27,717,717
+rotate:90
+slash/Flame_semicircle_04
+bounds:512,2,438,687
+offsets:0,0,717,717
+rotate:90
+specialattack_slam/Elements - Energy 038 Ray Hit Explosion Up noCT noRSZ00
+bounds:613,1875,140,140
+offsets:274,34,700,700
+specialattack_slam/Elements - Energy 038 Ray Hit Explosion Up noCT noRSZ01
+bounds:1401,1677,235,173
+offsets:228,15,700,700
+specialattack_slam/Elements - Energy 038 Ray Hit Explosion Up noCT noRSZ02
+bounds:927,1282,388,200
+offsets:150,1,700,700
+specialattack_slam/Elements - Energy 038 Ray Hit Explosion Up noCT noRSZ03
+bounds:1317,1269,495,208
+offsets:97,0,700,700
+specialattack_slam/Elements - Energy 038 Ray Hit Explosion Up noCT noRSZ04
+bounds:1315,1059,511,208
+offsets:92,0,700,700
+specialattack_slam/Elements - Energy 038 Ray Hit Explosion Up noCT noRSZ05
+bounds:784,1073,529,207
+offsets:81,0,700,700
+specialattack_slam/Elements - Energy 038 Ray Hit Explosion Up noCT noRSZ06
+bounds:243,1121,539,204
+offsets:77,0,700,700
+specialattack_slam/Elements - Energy 038 Ray Hit Explosion Up noCT noRSZ07
+bounds:384,1327,541,191
+offsets:76,0,700,700
+specialattack_slam/Elements - Energy 038 Ray Hit Explosion Up noCT noRSZ08
+bounds:422,1520,531,179
+offsets:80,0,700,700
+specialattack_slam/Elements - Energy 038 Ray Hit Explosion Up noCT noRSZ09
+bounds:1037,1864,490,151
+offsets:111,0,700,700
+
+Kain_2.png
+size:2015,1941
+filter:Linear,Linear
+pma:true
+scale:0.7
+back
+bounds:614,1441,498,594
+rotate:90
+bottom robe
+bounds:672,849,589,622
+rotate:90
+bottom robe back
+bounds:2,852,587,668
+rotate:90
+circle slash/Flame_circle_loop_01
+bounds:1296,721,717,717
+circle slash/Flame_circle_loop_02
+bounds:2,130,717,717
+circle slash/Flame_circle_loop_03
+bounds:721,2,717,717
+slash/Flame_semicircle_05
+bounds:2,1449,490,610
+offsets:9,0,717,717
+rotate:90
+trunc
+bounds:1210,1440,499,596
+rotate:90
+
+Kain_3.png
+size:1440,1440
+filter:Linear,Linear
+pma:true
+scale:0.7
+circle slash/Flame_circle_loop_04
+bounds:2,721,717,717
+circle slash/Flame_circle_loop_05
+bounds:2,2,717,717
+circle slash/Flame_circle_loop_06
+bounds:721,721,717,717
+circle slash/Flame_circle_loop_07
+bounds:721,2,717,717
+
+Kain_4.png
+size:1440,1440
+filter:Linear,Linear
+pma:true
+scale:0.7
+circle slash/Flame_circle_loop_08
+bounds:2,721,717,717
+circle slash/Flame_circle_loop_09
+bounds:2,2,717,717
+circle slash/Flame_circle_loop_10
+bounds:721,721,717,717
+circle slash/Flame_circle_loop_11
+bounds:721,2,717,717
+
+Kain_5.png
+size:1440,1440
+filter:Linear,Linear
+pma:true
+scale:0.7
+circle slash/Flame_circle_loop_12
+bounds:2,721,717,717
+circle slash/Flame_circle_loop_13
+bounds:2,2,717,717
+circle slash/Flame_circle_loop_14
+bounds:721,721,717,717
+circle slash/Flame_circle_loop_15
+bounds:721,2,717,717
+
+Kain_6.png
+size:1440,1440
+filter:Linear,Linear
+pma:true
+scale:0.7
+circle slash/Flame_circle_loop_16
+bounds:2,721,717,717
+flame burst/Flame_sides_01
+bounds:2,2,717,717
+flame burst/Flame_sides_02
+bounds:721,721,717,717
+flame burst/Flame_sides_03
+bounds:721,2,717,717
+
+Kain_7.png
+size:1440,1440
+filter:Linear,Linear
+pma:true
+scale:0.7
+flame burst/Flame_sides_04
+bounds:2,721,717,717
+flame burst/Flame_sides_05
+bounds:2,2,717,717
+flame burst/Flame_sides_06
+bounds:721,721,717,717
+slash/Flame_semicircle_01
+bounds:721,2,717,717
+
+Kain_8.png
+size:1440,1440
+filter:Linear,Linear
+pma:true
+scale:0.7
+slash/Flame_semicircle_06
+bounds:2,721,717,717
+slash/Flame_semicircle_07
+bounds:2,2,717,717
+slash/Flame_semicircle_08
+bounds:721,721,717,717
+vertical slash/Flame_vertical_2_01
+bounds:721,2,717,717
+
+Kain_9.png
+size:1440,1440
+filter:Linear,Linear
+pma:true
+scale:0.7
+vertical slash/Flame_vertical_2_02
+bounds:2,721,717,717
+vertical slash/Flame_vertical_2_03
+bounds:2,2,717,717
+vertical slash/Flame_vertical_2_04
+bounds:721,721,717,717
+vertical slash/Flame_vertical_2_05
+bounds:721,2,717,717
+
+Kain_10.png
+size:1440,1440
+filter:Linear,Linear
+pma:true
+scale:0.7
+vertical slash/Flame_vertical_2_06
+bounds:2,721,717,717
+vertical slash/Flame_vertical_2_07
+bounds:2,2,717,717
+vertical slash/Flame_vertical_2_08
+bounds:721,721,717,717
+vertical slash/Flame_vertical_2_09
+bounds:721,2,717,717
+
+Kain_11.png
+size:721,721
+filter:Linear,Linear
+pma:true
+scale:0.7
+vertical slash/Flame_vertical_2_10
+bounds:2,2,717,717

@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae194978b81d6c942a6bba591ab2af17, type: 3}
+  m_Name: NeduniaRegularAttack
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/NeduniaAttacks/NeduniaRegularAttack
+      Guid:
+        Value: 1599987694986200122
+    Bundles:
+    - Name: Light-> Light
+      Containers:
+      - Actions:
+        - Id:
+            Value: 4156336661020465350
+      - Actions:
+        - Id:
+            Value: 2466168874139359056
+    - Name: Light->Heavy
+      Containers:
+      - Actions:
+        - Id:
+            Value: 4156336661020465350
+      - Actions:
+        - Id:
+            Value: 1732568213614091986
+        - Id:
+            Value: 3643603549186279296
+        - Id:
+            Value: 871293056682497692
+    - Name: Light-> Light-> Heavy
+      Containers:
+      - Actions:
+        - Id:
+            Value: 4156336661020465350
+      - Actions:
+        - Id:
+            Value: 2466168874139359056
+      - Actions:
+        - Id:
+            Value: 1732568213614091986
+        - Id:
+            Value: 3643603549186279296
+        - Id:
+            Value: 871293056682497692
+    - Name: HeavyGroup
+      Containers:
+      - Actions:
+        - Id:
+            Value: 1732568213614091986
+        - Id:
+            Value: 3643603549186279296
+        - Id:
+            Value: 871293056682497692
+    - Name: AirGroup
+      Containers:
+      - Actions:
+        - Id:
+            Value: 2297325121900129335
+        - Id:
+            Value: 2934241415132734305
+        - Id:
+            Value: 2902909363482871839
+    - Name: Light -> Light -> Light
+      Containers:
+      - Actions:
+        - Id:
+            Value: 4156336661020465350
+      - Actions:
+        - Id:
+            Value: 2466168874139359056
+      - Actions:
+        - Id:
+            Value: 3439889280824203877
+    - Name: Light -> Light -> Light -> Heavy
+      Containers:
+      - Actions:
+        - Id:
+            Value: 4156336661020465350
+      - Actions:
+        - Id:
+            Value: 2466168874139359056
+      - Actions:
+        - Id:
+            Value: 3439889280824203877
+      - Actions:
+        - Id:
+            Value: 1732568213614091986
+        - Id:
+            Value: 3643603549186279296
+        - Id:
+            Value: 871293056682497692

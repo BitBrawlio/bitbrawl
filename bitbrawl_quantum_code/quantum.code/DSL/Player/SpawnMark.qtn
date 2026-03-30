@@ -1,0 +1,11 @@
+﻿component SpawnMark
+{
+    FP Timer;
+}
+
+component DeathTag
+{
+
+}
+
+signal OnSpawnMarkTriggered(entity_ref entity);

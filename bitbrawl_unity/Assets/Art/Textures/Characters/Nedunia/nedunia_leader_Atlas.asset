@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: nedunia_leader_Atlas
+  m_EditorClassIdentifier: 
+  atlasFile: {fileID: 4900000, guid: a5639816495179645bb7e7fb17f83c7f, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 78dc25bae151f424e9e2bc8aeaff535b, type: 2}
+  - {fileID: 2100000, guid: 2c0d3f5ac4d0bb24390febec06f0d86c, type: 2}
+  - {fileID: 2100000, guid: 7575d426af5e7ba40b823512a06551c1, type: 2}
+  - {fileID: 2100000, guid: 7347f5052f001364ab6f4a557f983038, type: 2}
+  - {fileID: 2100000, guid: 0edb19780decb38499d43dab2ea9b92a, type: 2}
+  - {fileID: 2100000, guid: d3b305655a801064e8b0126accf21568, type: 2}
+  - {fileID: 2100000, guid: 92bd1cb4d49a23d4584090ea7ac654fc, type: 2}

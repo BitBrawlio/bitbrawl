@@ -1,0 +1,22 @@
+component Invulnerable
+{
+}
+
+component InvulnerableDuration
+{
+    FP Timer;
+}
+
+event InvulnerableStart
+{
+    entity_ref Entity;
+}
+
+event InvulnerableEnd
+{
+    entity_ref Entity;
+}
+
+signal OnInvulnerableRequest(entity_ref entity);
+
+signal OnInvulnerableRequestDuration(entity_ref entity, FP duration);

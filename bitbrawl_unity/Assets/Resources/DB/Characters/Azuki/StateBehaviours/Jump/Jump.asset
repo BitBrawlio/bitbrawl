@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: Jump
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Azuki/StateBehaviours/Jump/Jump
+      Guid:
+        Value: 1073531684773745334
+    Behaviours:
+    - Id:
+        Value: 340755577985613958
+    - Id:
+        Value: 2076281061008900118
+  animatorState: {fileID: -4948925418418764248, guid: 99bab8a08ed7ce2488cbc6759bdd4bfc,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: cda0a07963246b64db4938df41a07dc4, type: 2}
+  - {fileID: 11400000, guid: f0fbf1b1ae44bbd418a679ac19f6a360, type: 2}
+  nameList:
+  - Jump_PrefabSpawnTriggerAsset
+  - Jump_AudioPlayTriggerAsset

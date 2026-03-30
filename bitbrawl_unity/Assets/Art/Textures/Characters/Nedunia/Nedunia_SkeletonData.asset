@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1b3b4b945939a54ea0b23d3396115fb, type: 3}
+  m_Name: Nedunia_SkeletonData
+  m_EditorClassIdentifier: 
+  atlasAssets:
+  - {fileID: 11400000, guid: 252a574a655b8c741a556bacfa71b61a, type: 2}
+  scale: 0.0014
+  skeletonJSON: {fileID: 4900000, guid: 0c6e365a8334ecc43bbbbd3b40a78b95, type: 3}
+  isUpgradingBlendModeMaterials: 0
+  blendModeMaterials:
+    requiresBlendModeMaterials: 1
+    applyAdditiveMaterial: 1
+    additiveMaterials:
+    - pageName: nedunia_leader.png
+      material: {fileID: 2100000, guid: f53f9f649e2fe8d42a8a041d15ced229, type: 2}
+    - pageName: nedunia_leader_2.png
+      material: {fileID: 2100000, guid: 0a7b827fc363cd047a32aa0d74c17aaa, type: 2}
+    - pageName: nedunia_leader_3.png
+      material: {fileID: 2100000, guid: 3c452abab60304042ba1dec78a5ad516, type: 2}
+    - pageName: nedunia_leader_6.png
+      material: {fileID: 2100000, guid: 05a250c7ee00b1a4491bec3064f1d369, type: 2}
+    - pageName: nedunia_leader_5.png
+      material: {fileID: 2100000, guid: 076b7a884d169dd4cab1fc8474741b8b, type: 2}
+    - pageName: nedunia_leader_4.png
+      material: {fileID: 2100000, guid: 713543a917f4edf4fb2beb07d0834560, type: 2}
+    multiplyMaterials: []
+    screenMaterials: []
+  skeletonDataModifiers: []
+  fromAnimation: []
+  toAnimation: []
+  duration: []
+  defaultMix: 0.2
+  controller: {fileID: 9100000, guid: f23cda11c1331f6489193c34cc3eca90, type: 2}

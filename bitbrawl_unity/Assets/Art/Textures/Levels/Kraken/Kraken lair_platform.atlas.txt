@@ -1,0 +1,29 @@
+Kraken lair_platform.png
+size:2480,656
+filter:Linear,Linear
+pma:true
+Platforms 1 light
+bounds:1469,2,651,406
+rotate:90
+platform 2
+bounds:1877,156,497,138
+offsets:24,0,521,138
+rotate:90
+platform 4
+bounds:2228,42,482,124
+rotate:270
+platform 4 light
+bounds:2354,42,288,124
+rotate:90
+platform 5
+bounds:2009,56,516,116
+offsets:0,71,516,187
+rotate:270
+platform 5 light
+bounds:2220,526,238,85
+platfrom 1
+bounds:2,13,1465,640
+platfrom 3
+bounds:2126,56,482,133
+offsets:0,22,482,155
+rotate:90

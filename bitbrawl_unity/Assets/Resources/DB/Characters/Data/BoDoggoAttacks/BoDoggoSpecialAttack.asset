@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 977d662b7120a401a8a49684df555fbf, type: 3}
+  m_Name: BoDoggoSpecialAttack
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/BoDoggoAttacks/BoDoggoSpecialAttack
+      Guid:
+        Value: 4143841616926894310
+    Prefab:
+      Id:
+        Value: 523473911876674259
+    PrefabOffset:
+      X:
+        RawValue: 0
+      Y:
+        RawValue: -82575
+    PrefabRotation:
+      RawValue: 0
+    CastTime:
+      RawValue: 65536
+    CooldownTime:
+      RawValue: 0
+    Duration:
+      RawValue: 92864
+    Waves:
+    - Damage: 42
+      KnockbackForce: 150
+    - Damage: 42
+      KnockbackForce: 150
+    - Damage: 42
+      KnockbackForce: 150
+    - Damage: 42
+      KnockbackForce: 150
+    - Damage: 42
+      KnockbackForce: 150
+    WaveRadius:
+      RawValue: 98304
+    RaycastSphereYPosOffset:
+      RawValue: 98304
+    Lifetime:
+      RawValue: 9830
+    WaveDistanceOffset:
+      RawValue: 131072
+    WaveSpawnDelayOffset:
+      RawValue: 3276
+    Sfx:
+      Cast:
+        Id:
+          Value: 0
+      Wave:
+        Id:
+          Value: 2631751254759379482

@@ -1,0 +1,108 @@
+{
+"skeleton": { "hash": "iyFNQQ5X4mI", "spine": "4.0.64", "fps": 60, "images": "./images/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "orb", "parent": "root" },
+	{ "name": "orb_pos", "parent": "orb" }
+],
+"slots": [
+	{ "name": "fxGrp/orb_1/txOrb_1", "bone": "orb_pos" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"fxGrp/orb_1/txOrb_1": {
+				"fxGrp/orb_1/txOrb_1": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 176, -175, -175, -175, -175, 175, 176, 175 ],
+					"hull": 4,
+					"edges": [ 0, 2, 2, 4, 4, 6, 0, 6 ],
+					"width": 351,
+					"height": 350
+				},
+				"fxGrp/orb_1/txOrb_2": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 176, -175, -175, -175, -175, 175, 176, 175 ],
+					"hull": 4,
+					"edges": [ 0, 2, 2, 4, 4, 6, 0, 6 ],
+					"width": 351,
+					"height": 350
+				},
+				"fxGrp/orb_1/txOrb_3": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 176, -175, -175, -175, -175, 175, 176, 175 ],
+					"hull": 4,
+					"edges": [ 0, 2, 2, 4, 4, 6, 0, 6 ],
+					"width": 351,
+					"height": 350
+				},
+				"fxGrp/orb_1/txOrb_4": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 176, -175, -175, -175, -175, 175, 176, 175 ],
+					"hull": 4,
+					"edges": [ 0, 2, 2, 4, 4, 6, 0, 6 ],
+					"width": 351,
+					"height": 350
+				}
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"fxGrp/orb_1/txOrb_1": {
+				"rgba": [
+					{ "time": 0.5833, "color": "ffffffff" },
+					{ "time": 0.6167, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.35, "name": "fxGrp/orb_1/txOrb_1" },
+					{ "time": 0.3833, "name": "fxGrp/orb_1/txOrb_2" },
+					{ "time": 0.4167, "name": "fxGrp/orb_1/txOrb_3" },
+					{ "time": 0.4333, "name": "fxGrp/orb_1/txOrb_4" },
+					{ "time": 0.4667, "name": "fxGrp/orb_1/txOrb_1" },
+					{ "time": 0.5, "name": "fxGrp/orb_1/txOrb_2" },
+					{ "time": 0.5333, "name": "fxGrp/orb_1/txOrb_3" },
+					{ "time": 0.55, "name": "fxGrp/orb_1/txOrb_4" },
+					{ "time": 0.5833, "name": "fxGrp/orb_1/txOrb_1" },
+					{ "time": 0.6167, "name": "fxGrp/orb_1/txOrb_2" },
+					{ "time": 0.65, "name": "fxGrp/orb_1/txOrb_3" },
+					{ "time": 0.6667, "name": "fxGrp/orb_1/txOrb_4" }
+				]
+			}
+		},
+		"bones": {
+			"orb_pos": {
+				"rotate": [
+					{ "time": 0.35 },
+					{ "time": 0.55, "value": -78.14 }
+				]
+			},
+			"orb": {
+				"translatex": [
+					{ "time": 0.35, "value": 1171.2 },
+					{ "time": 0.5833, "value": 5241.6 }
+				],
+				"translatey": [
+					{
+						"time": 0.35,
+						"value": 1920,
+						"curve": [ 0.371, 2187.93, 0.467, 2661.72 ]
+					},
+					{ "time": 0.5833, "value": 2640 }
+				]
+			}
+		}
+	}
+}
+}

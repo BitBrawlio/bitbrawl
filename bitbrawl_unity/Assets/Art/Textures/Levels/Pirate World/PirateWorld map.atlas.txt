@@ -1,0 +1,22 @@
+PirateWorld map.png
+size:3008,3008
+filter:Linear,Linear
+pma:true
+BG1
+bounds:2,1925,1921,1081
+BG2
+bounds:2167,1056,1277,831
+rotate:90
+BG3
+bounds:2,2,1921,1081
+rotate:90
+PLANTS
+bounds:1731,2,1921,434
+rotate:90
+fog_ambient
+bounds:1085,2,1921,644
+rotate:90
+plant_01
+bounds:2167,678,461,376
+plant_02
+bounds:1925,2335,474,671

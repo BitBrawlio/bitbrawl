@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a05842edd9e38384e862c021ce2c7ef7, type: 3}
+  m_Name: RegionServiceInstaller
+  m_EditorClassIdentifier: 
+  _regionsData:
+  - Name: Asia
+    Code: asia
+  - Name: Australia
+    Code: au
+  - Name: Europe
+    Code: eu
+  - Name: Hong Kong
+    Code: hk
+  - Name: Japan
+    Code: jp
+  - Name: South America
+    Code: sa
+  - Name: South Korea
+    Code: kr
+  - Name: USA, East
+    Code: us
+  - Name: USA, West
+    Code: usw

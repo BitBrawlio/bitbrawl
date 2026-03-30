@@ -1,0 +1,14 @@
+
+// ----- COMPONENTS ------
+
+component HitStop
+{
+    entity_ref entityRef;
+    FP time;
+    FP duration;
+    FPVector2 previousVelocity;
+}
+
+// ----- SIGNALS ------
+
+signal OnHitStop(entity_ref casterEntity, entity_ref targetEntity, FP damage);

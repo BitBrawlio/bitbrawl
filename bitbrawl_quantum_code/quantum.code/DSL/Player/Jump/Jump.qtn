@@ -1,0 +1,21 @@
+component AirJumpsCount
+{
+    int Count;
+}
+
+component JumpCooldown
+{
+    FP Value;
+}
+
+signal OnJumpInputPerformed(entity_ref entity);
+
+signal OnJumpExecuted(entity_ref entity, JumpType jumpType);
+
+enum JumpType
+{
+    Ground,
+    Air,
+    Wall
+}
+

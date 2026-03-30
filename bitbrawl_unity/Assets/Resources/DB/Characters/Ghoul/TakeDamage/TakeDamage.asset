@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: TakeDamage
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Ghoul/TakeDamage/TakeDamage
+      Guid:
+        Value: 1290313725523697948
+    Behaviours:
+    - Id:
+        Value: 1275265011264780928
+    - Id:
+        Value: 1594411145023231607
+  animatorState: {fileID: -1508987992188241347, guid: 5e1a4bc2cf848cc4e983d32be5117eaa,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: a5f551d8127649d409dd1c58c66ccd84, type: 2}
+  - {fileID: 11400000, guid: e518fc6e9efbfbc4886cb1af6fb71ff2, type: 2}
+  nameList:
+  - TakeDamage_AudioPlayTriggerAsset 1
+  - TakeDamage_AudioPlayTriggerAsset

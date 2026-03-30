@@ -1,0 +1,287 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c76f1b5aad88f7449dab2651f2fe6ed, type: 3}
+  m_Name: BotHFSMDefaultConfig
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/CircuitExport/AIConfig_Assets/BotHFSMDefaultConfig
+      Guid:
+        Value: 950475166509782989
+    DefaultConfig:
+      Id:
+        Value: 950475166509782989
+    KeyValuePairs:
+    - Key: ApproachDashChance
+      Type: 1
+      Value:
+        Integer: 3
+        Boolean: 0
+        Byte: 0
+        FP:
+          RawValue: 0
+        FPVector2:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+        FPVector3:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+          Z:
+            RawValue: 0
+        String: 
+        AssetRef:
+          Id:
+            Value: 0
+    - Key: AttackDelayMax
+      Type: 4
+      Value:
+        Integer: 0
+        Boolean: 0
+        Byte: 0
+        FP:
+          RawValue: 32768
+        FPVector2:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+        FPVector3:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+          Z:
+            RawValue: 0
+        String: 
+        AssetRef:
+          Id:
+            Value: 0
+    - Key: AttackDelayMin
+      Type: 4
+      Value:
+        Integer: 0
+        Boolean: 0
+        Byte: 0
+        FP:
+          RawValue: 0
+        FPVector2:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+        FPVector3:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+          Z:
+            RawValue: 0
+        String: 
+        AssetRef:
+          Id:
+            Value: 0
+    - Key: AwakeMax
+      Type: 4
+      Value:
+        Integer: 0
+        Boolean: 0
+        Byte: 0
+        FP:
+          RawValue: 32768
+        FPVector2:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+        FPVector3:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+          Z:
+            RawValue: 0
+        String: 
+        AssetRef:
+          Id:
+            Value: 0
+    - Key: AwakeMin
+      Type: 4
+      Value:
+        Integer: 0
+        Boolean: 0
+        Byte: 0
+        FP:
+          RawValue: 0
+        FPVector2:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+        FPVector3:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+          Z:
+            RawValue: 0
+        String: 
+        AssetRef:
+          Id:
+            Value: 0
+    - Key: MaxBetweenPlatformsTime
+      Type: 4
+      Value:
+        Integer: 0
+        Boolean: 0
+        Byte: 0
+        FP:
+          RawValue: 58982
+        FPVector2:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+        FPVector3:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+          Z:
+            RawValue: 0
+        String: 
+        AssetRef:
+          Id:
+            Value: 0
+    - Key: MaxOffstageTime
+      Type: 4
+      Value:
+        Integer: 0
+        Boolean: 0
+        Byte: 0
+        FP:
+          RawValue: 32768
+        FPVector2:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+        FPVector3:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+          Z:
+            RawValue: 0
+        String: 
+        AssetRef:
+          Id:
+            Value: 0
+    - Key: RandomChance
+      Type: 1
+      Value:
+        Integer: 5
+        Boolean: 0
+        Byte: 0
+        FP:
+          RawValue: 0
+        FPVector2:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+        FPVector3:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+          Z:
+            RawValue: 0
+        String: 
+        AssetRef:
+          Id:
+            Value: 0
+    - Key: ReturnDashChance
+      Type: 1
+      Value:
+        Integer: 2
+        Boolean: 0
+        Byte: 0
+        FP:
+          RawValue: 0
+        FPVector2:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+        FPVector3:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+          Z:
+            RawValue: 0
+        String: 
+        AssetRef:
+          Id:
+            Value: 0
+    - Key: ReturningMax
+      Type: 4
+      Value:
+        Integer: 0
+        Boolean: 0
+        Byte: 0
+        FP:
+          RawValue: 163840
+        FPVector2:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+        FPVector3:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+          Z:
+            RawValue: 0
+        String: 
+        AssetRef:
+          Id:
+            Value: 0
+    - Key: ReturningMin
+      Type: 4
+      Value:
+        Integer: 0
+        Boolean: 0
+        Byte: 0
+        FP:
+          RawValue: 98304
+        FPVector2:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+        FPVector3:
+          X:
+            RawValue: 0
+          Y:
+            RawValue: 0
+          Z:
+            RawValue: 0
+        String: 
+        AssetRef:
+          Id:
+            Value: 0

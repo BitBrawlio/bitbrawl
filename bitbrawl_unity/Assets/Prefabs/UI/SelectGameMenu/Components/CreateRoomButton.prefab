@@ -1,0 +1,237 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &407204798009105921
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1640607806337612437, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_Alpha
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988319840651, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 28993877b146f5b43a7419927fefc0b3,
+        type: 3}
+    - target: {fileID: 1973410988319840651, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988319840651, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988319840651, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988394113977, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237492, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_Name
+      value: CreateRoomButton
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 346
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 519
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410988661237493, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410989213074404, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_text
+      value: Create Room
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410989818066814, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 142.3237
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410989818066814, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -45.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410989818066815, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_text
+      value: Create Room
+      objectReference: {fileID: 0}
+    - target: {fileID: 1973410989818066815, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 38240f633ac23964c8d70ea55fc6f91a,
+        type: 2}
+    - target: {fileID: 1973410989818066815, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2543941851375128821, guid: 38240f633ac23964c8d70ea55fc6f91a,
+        type: 2}
+    - target: {fileID: 1973410989978585014, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_text
+      value: Create Room
+      objectReference: {fileID: 0}
+    - target: {fileID: 2072859351067001467, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: _defaultState
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3988159197577680266, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: _sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 28993877b146f5b43a7419927fefc0b3,
+        type: 3}
+    - target: {fileID: 3992072566547505265, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4237420618923839069, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: _canvasGroup
+      value: 
+      objectReference: {fileID: 2892207233243107138}
+    - target: {fileID: 6644772393843829807, guid: 468385355006cca47b9bd799205e3e99,
+        type: 3}
+      propertyPath: _text
+      value: Create Room
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 879370123894021105, guid: 468385355006cca47b9bd799205e3e99, type: 3}
+  m_SourcePrefab: {fileID: 100100000, guid: 468385355006cca47b9bd799205e3e99, type: 3}
+--- !u!225 &2892207233243107138 stripped
+CanvasGroup:
+  m_CorrespondingSourceObject: {fileID: 3280170550385676611, guid: 468385355006cca47b9bd799205e3e99,
+    type: 3}
+  m_PrefabInstance: {fileID: 407204798009105921}
+  m_PrefabAsset: {fileID: 0}

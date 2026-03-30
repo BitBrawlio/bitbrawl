@@ -1,0 +1,39 @@
+fileFormatVersion: 2
+guid: 6f9e4234339e79145a428843e1eb1ab0
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - TT Norms Std Condensed
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: f1d2c8894ee4e084d8a1f55f30c96bda, type: 3}
+  - {fileID: 12800000, guid: 11d505a0d9a5529458c5f08362978a36, type: 3}
+  - {fileID: 12800000, guid: 6e2b174bd3157d54685a37ff46790ca5, type: 3}
+  - {fileID: 12800000, guid: adcc4db63a039aa4c853c8da0519ecdb, type: 3}
+  - {fileID: 12800000, guid: 97a978ed96e6d5b4da6edc8b919cc513, type: 3}
+  - {fileID: 12800000, guid: 1f4a658351221484ea715a976d93935b, type: 3}
+  - {fileID: 12800000, guid: 0d84b402242b96c478a672f7970fe167, type: 3}
+  - {fileID: 12800000, guid: 1528ec0df7d85864e8b077e58af702e9, type: 3}
+  - {fileID: 12800000, guid: 260987b3ae4a43e4abaaa4784a50b8e3, type: 3}
+  - {fileID: 12800000, guid: dd960064b5cfadd4ba36a7d1b28911f1, type: 3}
+  - {fileID: 12800000, guid: b81464e5a28c2e44aa013812922dcaad, type: 3}
+  - {fileID: 12800000, guid: 711bfe97fc9b75e40b194fdd92616989, type: 3}
+  - {fileID: 12800000, guid: 66d511608b4ba364a96b1f766d2c1c28, type: 3}
+  - {fileID: 12800000, guid: 2e38c4d6671f54b48ae2327fd2a06ee5, type: 3}
+  - {fileID: 12800000, guid: 6a0b95e0f1dbcb144aba0953cfa5dbcd, type: 3}
+  - {fileID: 12800000, guid: 3d8fba2d2812f0241a0e95cf867adb9b, type: 3}
+  - {fileID: 12800000, guid: ddb76658162f52d40b481534121f4ef7, type: 3}
+  - {fileID: 12800000, guid: 40f6995cade5f0643801515099629e87, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,23 @@
+enum CharacterType
+{
+    Ghoul = 0,
+    Dynasty = 1,
+    Nedunia = 2,
+    Cyberpunk = 3,
+    Khamzat = 4,
+    BigFoot = 5,
+    Kain = 6,
+    Kiara = 7,
+    DeadGod = 8,
+    Frog = 9,
+    Taiyo = 10,
+    GGSG = 11,
+    BoDoggo = 12,
+    Mayc = 13,
+    Azuki = 14
+}
+
+component SelectedCharacter
+{
+    CharacterType Value;
+}

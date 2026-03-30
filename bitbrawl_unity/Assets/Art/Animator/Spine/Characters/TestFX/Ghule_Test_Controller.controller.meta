@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Animations/Spine/Characters/TestFX/Ghule_Test_Controller.controller.meta
+guid: 0f7b2f29d651d6e4c82357debf3715c3
+========
+guid: 9fc842c313f95c343aa43e8d399bde1f
+>>>>>>>> master:Assets/Materials/Physics/KnockbackEfficiency/61-90.physicsMaterial2D.meta
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 6200000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

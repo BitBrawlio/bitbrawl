@@ -1,0 +1,19 @@
+﻿// ----- COMPONENTS ------
+
+component InKnockback { 
+  FP Timer;     // How much time we're currently in knockback
+  FP Duration;  // The duration of the knockback
+  FP Gravity;
+  FPVector2 Velocity;
+  Boolean UKnockback;
+}
+
+// Used for animation (a 'flag' component)
+component InFlinchKnockback { }
+component InFlyingKnockback { }
+
+// ----- SIGNALS ------
+
+signal OnKnockbackVerifyExecution(entity_ref hitEntity, FPVector2 knockbackDirection, FP knockbackPower);
+signal OnKnockbackExecution(entity_ref hitEntity, FPVector2 knockbackDirection, FP knockbackPower);
+signal OnKnockbackExit(entity_ref entityRef);

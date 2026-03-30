@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: AirJump
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Khamzat/StateBehaviour/AirJump/AirJump
+      Guid:
+        Value: 1431339241662473074
+    Behaviours:
+    - Id:
+        Value: 3797338939209298897
+    - Id:
+        Value: 2224815672252058745
+  animatorState: {fileID: 1978809030981871303, guid: ce6ec2e46589128419dd66d118dc9429,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: be80fcb10eb087144aecb7f0a3365275, type: 2}
+  - {fileID: 11400000, guid: b6d4d65feeee3b142962580d20358616, type: 2}
+  nameList:
+  - AirJump_AudioPlayTriggerAsset
+  - AirJump_PrefabSpawnTriggerAsset

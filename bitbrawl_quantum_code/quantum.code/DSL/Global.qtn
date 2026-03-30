@@ -1,0 +1,7 @@
+global
+{
+    MatchState CurState;
+    FPBounds2 MapBounds;
+    int LevelIndex;
+}
+

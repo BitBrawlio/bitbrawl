@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: LightAttack3
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Mayc/StateBehaviours/LightAttacks/LightAttack3
+      Guid:
+        Value: 2059350896168877444
+    Behaviours:
+    - Id:
+        Value: 4161122990553384794
+  animatorState: {fileID: 9065448993471671762, guid: 384f2a2c9522e47429358dbe21e14f1f,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: d1b7287002d775349bdc25ff61d6574e, type: 2}
+  nameList:
+  - LightAttack3_AttackSoundTriggerAsset

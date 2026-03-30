@@ -1,0 +1,211 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76fa99e2db00dc8448c7739527b36b73, type: 3}
+  m_Name: Frog
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/Frog
+      Guid:
+        Value: 414181343893198731
+    General:
+      Weight:
+        RawValue: 6684672
+    Move:
+      MaxSpeed:
+        RawValue: 851968
+      MaxAcceleration:
+        RawValue: 32768000
+      MaxAirAcceleration:
+        RawValue: 11796480
+    Dash:
+      Speed:
+        RawValue: 1966080
+      Duration:
+        RawValue: 13107
+      DashCooldown:
+        RawValue: 131072
+    Jump:
+      Force:
+        RawValue: 1114112
+      JumpFromWallForceY:
+        RawValue: 1114112
+      JumpFromWallForceX:
+        RawValue: 1507328
+      MaxAirJumps:
+        RawValue: 131072
+      DelayBetweenJumps:
+        RawValue: 13107
+      Sfx:
+        DescentJump:
+          Id:
+            Value: 4047202963171348043
+    Health:
+      Health: 100
+      Lives: 3
+    Attack:
+      SpecialAttack:
+        Id:
+          Value: 575327167083440210
+      RegularAttack:
+        Id:
+          Value: 1053585755531660206
+    WallSliding:
+      MaxSliddingSpeed:
+        RawValue: 196608
+      AccelerationDuration:
+        RawValue: 65536
+      CoolDown:
+        RawValue: 32768
+      DistanceBetweenFX:
+        RawValue: 32768
+      WallDetectionSize:
+        X:
+          RawValue: 60293
+        Y:
+          RawValue: 93061
+      EasingCurve:
+        Samples:
+        - RawValue: 0
+        - RawValue: 1
+        - RawValue: 8
+        - RawValue: 25
+        - RawValue: 57
+        - RawValue: 108
+        - RawValue: 183
+        - RawValue: 286
+        - RawValue: 421
+        - RawValue: 594
+        - RawValue: 807
+        - RawValue: 1067
+        - RawValue: 1378
+        - RawValue: 1743
+        - RawValue: 2167
+        - RawValue: 2656
+        - RawValue: 3213
+        - RawValue: 3842
+        - RawValue: 4549
+        - RawValue: 5338
+        - RawValue: 6288
+        - RawValue: 8781
+        - RawValue: 12883
+        - RawValue: 17995
+        - RawValue: 23518
+        - RawValue: 28852
+        - RawValue: 33399
+        - RawValue: 37914
+        - RawValue: 43370
+        - RawValue: 49314
+        - RawValue: 55293
+        - RawValue: 60851
+        - RawValue: 65536
+        PreWrapMode: 0
+        PostWrapMode: 0
+        StartTime:
+          RawValue: 0
+        EndTime:
+          RawValue: 65536
+        Resolution: 32
+        OriginalPreWrapMode: 8
+        OriginalPostWrapMode: 8
+        Keys:
+        - Time:
+            RawValue: 0
+          Value:
+            RawValue: 0
+          InTangent:
+            RawValue: 0
+          OutTangent:
+            RawValue: 0
+          TangentMode: 0
+          TangentModeLeft: 0
+          TangentModeRight: 0
+        - Time:
+            RawValue: 40427
+          Value:
+            RawValue: 5977
+          InTangent:
+            RawValue: 28672
+          OutTangent:
+            RawValue: 28672
+          TangentMode: 0
+          TangentModeLeft: 0
+          TangentModeRight: 0
+        - Time:
+            RawValue: 53293
+          Value:
+            RawValue: 33486
+          InTangent:
+            RawValue: 125530
+          OutTangent:
+            RawValue: 125530
+          TangentMode: 0
+          TangentModeLeft: 0
+          TangentModeRight: 0
+        - Time:
+            RawValue: 65536
+          Value:
+            RawValue: 65536
+          InTangent:
+            RawValue: 131072
+          OutTangent:
+            RawValue: 131072
+          TangentMode: 0
+          TangentModeLeft: 0
+          TangentModeRight: 0
+      Vfx:
+        RightLanding:
+          Id:
+            Value: 3330942489480685963
+        LeftLanding:
+          Id:
+            Value: 2490247522099774274
+        RightLoop:
+          Id:
+            Value: 951079397793071132
+        LeftLoop:
+          Id:
+            Value: 4020732774069526851
+      Sfx:
+        Grabbing:
+          Id:
+            Value: 647917839518394703
+        GrabbingExit:
+          Id:
+            Value: 0
+    TakeDamage:
+      FillSpeed:
+        RawValue: 655360
+      Delay:
+        RawValue: 4586
+      MaxValue:
+        RawValue: 32768
+    Invulnerability:
+      FillSpeed:
+        RawValue: 65536
+      Delay:
+        RawValue: 13107
+      DelayBetweenBlinks:
+        RawValue: 32768
+      MaxValue:
+        RawValue: 32768
+    Respawn:
+      InvulnerabilityDuration:
+        RawValue: 196608
+      Vfx:
+        Respawn:
+          Id:
+            Value: 44283183765297358
+      Sfx:
+        Respawn:
+          Id:
+            Value: 4495607710809773918

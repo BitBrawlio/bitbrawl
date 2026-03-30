@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: LightAttack2
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Degod/StateBehaviour/LightAttacks/LightAttack2
+      Guid:
+        Value: 3669340755378320007
+    Behaviours:
+    - Id:
+        Value: 3399079025602336257
+    - Id:
+        Value: 1453502525412620760
+  animatorState: {fileID: 3218546032276804273, guid: 5e1a4bc2cf848cc4e983d32be5117eaa,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: 6c3304432462cd9429cd4ce849191f6f, type: 2}
+  - {fileID: 11400000, guid: e320481741bcacc4ca885456fb50d602, type: 2}
+  nameList:
+  - LightAttack2_AttackFXTriggerAsset
+  - LightAttack2_AttackSoundTriggerAsset

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: Jump
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Mayc/StateBehaviours/Jump/Jump
+      Guid:
+        Value: 1816822619171888555
+    Behaviours:
+    - Id:
+        Value: 51870600784177416
+    - Id:
+        Value: 846032980147783587
+  animatorState: {fileID: -4948925418418764248, guid: 8c470e6679733de4e8040054fe332a76,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: ffddd2d5281a9ec4a8cc06c6aa78d991, type: 2}
+  - {fileID: 11400000, guid: 74501d22ec229e8468edfef2db3b0c4e, type: 2}
+  nameList:
+  - Jump_PrefabSpawnTriggerAsset
+  - Jump_AudioPlayTriggerAsset

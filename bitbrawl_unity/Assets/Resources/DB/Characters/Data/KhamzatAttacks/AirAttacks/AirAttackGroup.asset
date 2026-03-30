@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 968901c9768b56549a054bc4114961dd, type: 3}
+  m_Name: AirAttackGroup
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/KhamzatAttacks/AirAttacks/AirAttackGroup
+      Guid:
+        Value: 4043541257827162638
+    Actions:
+    - Id:
+        Value: 1041914540747952330
+    - Id:
+        Value: 2943854659280775991
+    - Id:
+        Value: 1258790464223190222

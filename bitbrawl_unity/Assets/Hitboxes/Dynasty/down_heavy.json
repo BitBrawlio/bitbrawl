@@ -1,0 +1,68 @@
+[
+  {
+    "FromTime": 0.363929152,
+    "ToTime": 0.429022074,
+    "Data": {
+      "Center": {
+        "x": 2.07883286,
+        "y": 0.38491255,
+        "normalized": {
+          "x": 0.983286738,
+          "y": 0.182063416,
+          "normalized": {
+            "x": 0.9832868,
+            "y": 0.182063431,
+            "magnitude": 1.0,
+            "sqrMagnitude": 1.0
+          },
+          "magnitude": 0.99999994,
+          "sqrMagnitude": 0.9999999
+        },
+        "magnitude": 2.11416745,
+        "sqrMagnitude": 4.46970367
+      },
+      "Size": {
+        "x": 3.33599949,
+        "y": 1.75016046,
+        "normalized": {
+          "x": 0.8855333,
+          "y": 0.464576,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 3.767221,
+        "sqrMagnitude": 14.1919546
+      }
+    }
+  },
+  {
+    "FromTime": 0.495974243,
+    "ToTime": 0.5611916,
+    "Data": {
+      "Center": {
+        "x": -1.84210587,
+        "y": 0.458239853,
+        "normalized": {
+          "x": -0.9704253,
+          "y": 0.241401732,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.00000012
+        },
+        "magnitude": 1.89824593,
+        "sqrMagnitude": 3.60333776
+      },
+      "Size": {
+        "x": 3.203661,
+        "y": 1.98286331,
+        "normalized": {
+          "x": 0.850307345,
+          "y": 0.5262864,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 3.7676506,
+        "sqrMagnitude": 14.19519
+      }
+    }
+  }
+]

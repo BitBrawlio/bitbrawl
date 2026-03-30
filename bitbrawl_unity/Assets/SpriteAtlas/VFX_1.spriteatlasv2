@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!612988286 &1
+SpriteAtlasAsset:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_MasterAtlas: {fileID: 0}
+  m_ImporterData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 4096
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 1
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: 8669e85ec9e87e440942b47261e6eb8b, type: 3}
+    - {fileID: 2800000, guid: 275688a4f7722064a967e3a7ad89e8b0, type: 3}
+    - {fileID: 2800000, guid: 846ee8c329dd9e2428df8ba16b39281b, type: 3}
+    - {fileID: 2800000, guid: a8d05f3317ef2c3408adb6ef2f67fc00, type: 3}
+    - {fileID: 2800000, guid: 00a06290531a35f4eb467dc7f15eb09d, type: 3}
+    - {fileID: 2800000, guid: 13d2cd9bb29a06e4cbb6563e95c6fddc, type: 3}
+    - {fileID: 2800000, guid: 26c0de67ae0558146bccf8ef0289131c, type: 3}
+    - {fileID: 2800000, guid: a9c6f2c0d8d6d9045ae0b732c61116e8, type: 3}
+    - {fileID: 2800000, guid: e1294b5a7c88faa4fb3df013d4c6d456, type: 3}
+    - {fileID: 2800000, guid: 6d1063a2ba88ac84babcd8bdb547e462, type: 3}
+    - {fileID: 2800000, guid: 3f739f6e9f4340041931a9a015da9597, type: 3}
+    - {fileID: 2800000, guid: cf1cc6af148bb444aa5d3863d28a56b8, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 1
+    cachedData: {fileID: 0}
+  m_IsVariant: 0

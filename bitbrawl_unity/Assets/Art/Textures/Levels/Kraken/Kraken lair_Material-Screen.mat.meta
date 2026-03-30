@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:bitbrawl_unity/Assets/Art/Textures/Levels/Kraken/Kraken lair_Material-Screen.mat.meta
+guid: 72182ab35b06efe44aa30c52e2f702b8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+========
+guid: 602c04e9fe25f1f4b88fb741d1eff50d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+>>>>>>>> master:bitbrawl_unity/Assets/Resources/DB/Levels/LevelsAsset.asset.meta
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

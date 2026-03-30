@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af0b4e8611972504fa0c503ed4050990, type: 3}
+  m_Name: DynastySlash_airside
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/BigFootAttacks/PrefabContainers/AirAttack/DynastySlash_airside
+      Guid:
+        Value: 51953280190326708
+    Offset:
+      X:
+        RawValue: 131072
+      Y:
+        RawValue: 0
+    Rotation:
+      X:
+        RawValue: 3932160
+      Y:
+        RawValue: 0
+      Z:
+        RawValue: -5898240
+    Delay:
+      RawValue: 13107
+    Lifetime:
+      RawValue: 65536
+  Prefab: {fileID: 1044676084169334, guid: 0d8e2bf1bb0bbda498625cdbbfc84b16, type: 3}

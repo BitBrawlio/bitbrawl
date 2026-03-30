@@ -1,0 +1,5 @@
+component DamageStats
+{
+    int DealthDamage;
+    int ReceiveDamage;
+}

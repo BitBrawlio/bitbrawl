@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af0b4e8611972504fa0c503ed4050990, type: 3}
+  m_Name: Cyberpunk_SideHeavy
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/CyberpunkAttacks/PrefabContainers/HeavyAttacks/Cyberpunk_SideHeavy
+      Guid:
+        Value: 3287750989965079070
+    Offset:
+      X:
+        RawValue: 196608
+      Y:
+        RawValue: -3276
+    Rotation:
+      X:
+        RawValue: 0
+      Y:
+        RawValue: -5898240
+      Z:
+        RawValue: 0
+    Delay:
+      RawValue: 13107
+    Lifetime:
+      RawValue: 19660
+  Prefab: {fileID: 40017465984617203, guid: 467ac33b71bb45b4d8418ced5318c2ae, type: 3}

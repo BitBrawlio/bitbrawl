@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af0b4e8611972504fa0c503ed4050990, type: 3}
+  m_Name: GhouleSlash_airdown
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/GhoulAttacks/PrefabContainers/AirAttack/GhouleSlash_airdown
+      Guid:
+        Value: 2025941465936868884
+    Offset:
+      X:
+        RawValue: 0
+      Y:
+        RawValue: 0
+    Rotation:
+      X:
+        RawValue: 0
+      Y:
+        RawValue: 0
+      Z:
+        RawValue: -12451840
+    Delay:
+      RawValue: 13107
+    Lifetime:
+      RawValue: 65536
+  Prefab: {fileID: 1044676084169334, guid: 59ba03ca8588ccc47b0e06385eaecb45, type: 3}

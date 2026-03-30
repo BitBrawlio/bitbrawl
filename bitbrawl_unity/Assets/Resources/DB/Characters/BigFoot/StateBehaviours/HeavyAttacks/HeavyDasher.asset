@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: HeavyDasher
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/BigFoot/StateBehaviours/HeavyAttacks/HeavyDasher
+      Guid:
+        Value: 113067454310462657
+    Behaviours:
+    - Id:
+        Value: 3458732653207724540
+  animatorState: {fileID: 9118684688914904841, guid: e049bccdec6b37842922053cb440affd,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: b25041652db1684409412936072e2766, type: 2}
+  nameList:
+  - HeavyDasher_AttackSoundTriggerAsset 1

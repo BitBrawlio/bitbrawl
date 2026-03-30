@@ -1,0 +1,4 @@
+component SourceGravityScale
+{
+    FP Value;
+}

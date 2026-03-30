@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0fe47d01b7cef644a4cb7a562615b20, type: 3}
+  m_Name: HeavyDasher_AttackFXTriggerAsset
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Cyberpunk/StateBehaviour/HeavyAttacks/HeavyDasher_AttackFXTriggerAsset
+      Guid:
+        Value: 1900313139186070591
+    Assets:
+    - Id:
+        Value: 1894847902889779502
+    - Id:
+        Value: 2167045676057245691
+    - Id:
+        Value: 4526613073353097083
+    - Id:
+        Value: 656990346835431809

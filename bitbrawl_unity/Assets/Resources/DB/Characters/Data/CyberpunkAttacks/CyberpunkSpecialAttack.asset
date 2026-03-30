@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af6250ba2c029004cb1c24bd723bb880, type: 3}
+  m_Name: CyberpunkSpecialAttack
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/CyberpunkAttacks/CyberpunkSpecialAttack
+      Guid:
+        Value: 3020501017233826649
+    Prefab:
+      Id:
+        Value: 161553115295441310
+    PrefabOffset:
+      X:
+        RawValue: 24248
+      Y:
+        RawValue: 26214
+    PrefabRotation:
+      RawValue: 0
+    CastTime:
+      RawValue: 13107
+    CooldownTime:
+      RawValue: 655360
+    Duration:
+      RawValue: 19660
+    Speed:
+      RawValue: 26214
+    LifeTime:
+      RawValue: 196608
+    Damage: 0
+    KnockbackForce: 150
+    StunDuration:
+      RawValue: 32768
+    ObstacleMask:
+      BitMask: 128
+    Vfx:
+      StunPrototype:
+        Id:
+          Value: 3088931406637445355
+      Explosion:
+        Id:
+          Value: 201371917773466740
+    Sfx:
+      Ball:
+        Id:
+          Value: 2528871376681421058
+      Explosion:
+        Id:
+          Value: 4220887941171144808

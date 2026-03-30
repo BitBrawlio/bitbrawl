@@ -1,0 +1,592 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a366507de6e4aa44aea490bd69adace, type: 3}
+  m_Name: Kraken
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Levels/Prefabs/Kraken
+      Guid:
+        Value: 2870518930711421092
+    UserAsset:
+      Id:
+        Value: 0
+    Scene: Game
+    ScenePath: Assets/Scenes/Game.unity
+    SceneGuid: a7befeedfcdb8d846aba1609402db32e
+    WorldSize: 48
+    BucketsCount: 16
+    BucketsSubdivisions: 8
+    BucketingAxis: 0
+    SortingAxis: 1
+    TriangleMeshCellSize: 4
+    StaticColliders3DTrianglesData:
+      Id:
+        Value: 549664707995351676
+    OptionalTriangleMetadataSerializationEnabled: 1
+    SerializeTrianglesMetadata: 0
+    StaticColliders3DTrianglesBinaryFile: 
+    GridSizeX: 2
+    GridSizeY: 2
+    GridNodeSize: 2
+    NavMeshLinks: []
+    Regions: []
+    StaticColliders2D:
+    - Rotation:
+        RawValue: 0
+      Position:
+        X:
+          RawValue: -16219
+        Y:
+          RawValue: -406847
+      Height:
+        RawValue: 0
+      VerticalOffset:
+        RawValue: -6553
+      PhysicsMaterial:
+        Id:
+          Value: 0
+      Layer: 9
+      ShapeType: 4
+      CircleRadius:
+        RawValue: 0
+      BoxExtents:
+        X:
+          RawValue: 983695
+        Y:
+          RawValue: 85196
+      EdgeExtent:
+        RawValue: 0
+      PolygonCollider:
+        Identifier:
+          Path: 
+          Guid:
+            Value: 0
+        Vertices: []
+        Normals: []
+      StaticData:
+        Name: Collider
+        Tag: Sliding
+        Layer: 9
+        Asset:
+          Id:
+            Value: 0
+        IsTrigger: 0
+        ColliderIndex: 0
+        MutableMode: 0
+    - Rotation:
+        RawValue: 0
+      Position:
+        X:
+          RawValue: 628881
+        Y:
+          RawValue: 654
+      Height:
+        RawValue: 0
+      VerticalOffset:
+        RawValue: -6553
+      PhysicsMaterial:
+        Id:
+          Value: 0
+      Layer: 7
+      ShapeType: 4
+      CircleRadius:
+        RawValue: 0
+      BoxExtents:
+        X:
+          RawValue: 338821
+        Y:
+          RawValue: 9830
+      EdgeExtent:
+        RawValue: 0
+      PolygonCollider:
+        Identifier:
+          Path: 
+          Guid:
+            Value: 0
+        Vertices: []
+        Normals: []
+      StaticData:
+        Name: Collider
+        Tag: Untagged
+        Layer: 7
+        Asset:
+          Id:
+            Value: 0
+        IsTrigger: 0
+        ColliderIndex: 1
+        MutableMode: 0
+    - Rotation:
+        RawValue: 0
+      Position:
+        X:
+          RawValue: 628881
+        Y:
+          RawValue: 0
+      Height:
+        RawValue: 0
+      VerticalOffset:
+        RawValue: -6553
+      PhysicsMaterial:
+        Id:
+          Value: 0
+      Layer: 0
+      ShapeType: 4
+      CircleRadius:
+        RawValue: 0
+      BoxExtents:
+        X:
+          RawValue: 360448
+        Y:
+          RawValue: 43909
+      EdgeExtent:
+        RawValue: 0
+      PolygonCollider:
+        Identifier:
+          Path: 
+          Guid:
+            Value: 0
+        Vertices: []
+        Normals: []
+      StaticData:
+        Name: LeftBottomOneWayPlatform
+        Tag: DescentPlatformTrigger
+        Layer: 0
+        Asset:
+          Id:
+            Value: 0
+        IsTrigger: 1
+        ColliderIndex: 2
+        MutableMode: 0
+    - Rotation:
+        RawValue: 0
+      Position:
+        X:
+          RawValue: -671352
+        Y:
+          RawValue: 654
+      Height:
+        RawValue: 0
+      VerticalOffset:
+        RawValue: -6553
+      PhysicsMaterial:
+        Id:
+          Value: 0
+      Layer: 7
+      ShapeType: 4
+      CircleRadius:
+        RawValue: 0
+      BoxExtents:
+        X:
+          RawValue: 338821
+        Y:
+          RawValue: 9830
+      EdgeExtent:
+        RawValue: 0
+      PolygonCollider:
+        Identifier:
+          Path: 
+          Guid:
+            Value: 0
+        Vertices: []
+        Normals: []
+      StaticData:
+        Name: Collider
+        Tag: Untagged
+        Layer: 7
+        Asset:
+          Id:
+            Value: 0
+        IsTrigger: 0
+        ColliderIndex: 3
+        MutableMode: 0
+    - Rotation:
+        RawValue: 0
+      Position:
+        X:
+          RawValue: -671352
+        Y:
+          RawValue: 0
+      Height:
+        RawValue: 0
+      VerticalOffset:
+        RawValue: -6553
+      PhysicsMaterial:
+        Id:
+          Value: 0
+      Layer: 0
+      ShapeType: 4
+      CircleRadius:
+        RawValue: 0
+      BoxExtents:
+        X:
+          RawValue: 360448
+        Y:
+          RawValue: 43909
+      EdgeExtent:
+        RawValue: 0
+      PolygonCollider:
+        Identifier:
+          Path: 
+          Guid:
+            Value: 0
+        Vertices: []
+        Normals: []
+      StaticData:
+        Name: LeftBottomOneWayPlatform
+        Tag: DescentPlatformTrigger
+        Layer: 0
+        Asset:
+          Id:
+            Value: 0
+        IsTrigger: 1
+        ColliderIndex: 4
+        MutableMode: 0
+    - Rotation:
+        RawValue: 0
+      Position:
+        X:
+          RawValue: 628881
+        Y:
+          RawValue: 349961
+      Height:
+        RawValue: 0
+      VerticalOffset:
+        RawValue: -6553
+      PhysicsMaterial:
+        Id:
+          Value: 0
+      Layer: 7
+      ShapeType: 4
+      CircleRadius:
+        RawValue: 0
+      BoxExtents:
+        X:
+          RawValue: 338821
+        Y:
+          RawValue: 3276
+      EdgeExtent:
+        RawValue: 0
+      PolygonCollider:
+        Identifier:
+          Path: 
+          Guid:
+            Value: 0
+        Vertices: []
+        Normals: []
+      StaticData:
+        Name: Collider
+        Tag: Untagged
+        Layer: 7
+        Asset:
+          Id:
+            Value: 0
+        IsTrigger: 0
+        ColliderIndex: 5
+        MutableMode: 0
+    - Rotation:
+        RawValue: 0
+      Position:
+        X:
+          RawValue: 628881
+        Y:
+          RawValue: 359792
+      Height:
+        RawValue: 0
+      VerticalOffset:
+        RawValue: -6553
+      PhysicsMaterial:
+        Id:
+          Value: 0
+      Layer: 0
+      ShapeType: 4
+      CircleRadius:
+        RawValue: 0
+      BoxExtents:
+        X:
+          RawValue: 360448
+        Y:
+          RawValue: 43909
+      EdgeExtent:
+        RawValue: 0
+      PolygonCollider:
+        Identifier:
+          Path: 
+          Guid:
+            Value: 0
+        Vertices: []
+        Normals: []
+      StaticData:
+        Name: RightTopOneWayPlatform
+        Tag: DescentPlatformTrigger
+        Layer: 0
+        Asset:
+          Id:
+            Value: 0
+        IsTrigger: 1
+        ColliderIndex: 6
+        MutableMode: 0
+    - Rotation:
+        RawValue: 0
+      Position:
+        X:
+          RawValue: -671352
+        Y:
+          RawValue: 349961
+      Height:
+        RawValue: 0
+      VerticalOffset:
+        RawValue: -6553
+      PhysicsMaterial:
+        Id:
+          Value: 0
+      Layer: 7
+      ShapeType: 4
+      CircleRadius:
+        RawValue: 0
+      BoxExtents:
+        X:
+          RawValue: 338821
+        Y:
+          RawValue: 3276
+      EdgeExtent:
+        RawValue: 0
+      PolygonCollider:
+        Identifier:
+          Path: 
+          Guid:
+            Value: 0
+        Vertices: []
+        Normals: []
+      StaticData:
+        Name: Collider
+        Tag: Untagged
+        Layer: 7
+        Asset:
+          Id:
+            Value: 0
+        IsTrigger: 0
+        ColliderIndex: 7
+        MutableMode: 0
+    - Rotation:
+        RawValue: 0
+      Position:
+        X:
+          RawValue: -671352
+        Y:
+          RawValue: 363724
+      Height:
+        RawValue: 0
+      VerticalOffset:
+        RawValue: -6553
+      PhysicsMaterial:
+        Id:
+          Value: 0
+      Layer: 0
+      ShapeType: 4
+      CircleRadius:
+        RawValue: 0
+      BoxExtents:
+        X:
+          RawValue: 360448
+        Y:
+          RawValue: 43909
+      EdgeExtent:
+        RawValue: 0
+      PolygonCollider:
+        Identifier:
+          Path: 
+          Guid:
+            Value: 0
+        Vertices: []
+        Normals: []
+      StaticData:
+        Name: LeftTopOneWayPlatform
+        Tag: DescentPlatformTrigger
+        Layer: 0
+        Asset:
+          Id:
+            Value: 0
+        IsTrigger: 1
+        ColliderIndex: 8
+        MutableMode: 0
+    - Rotation:
+        RawValue: 0
+      Position:
+        X:
+          RawValue: 0
+        Y:
+          RawValue: -1310720
+      Height:
+        RawValue: 0
+      VerticalOffset:
+        RawValue: -6553
+      PhysicsMaterial:
+        Id:
+          Value: 0
+      Layer: 0
+      ShapeType: 4
+      CircleRadius:
+        RawValue: 0
+      BoxExtents:
+        X:
+          RawValue: 8539341
+        Y:
+          RawValue: 416153
+      EdgeExtent:
+        RawValue: 0
+      PolygonCollider:
+        Identifier:
+          Path: 
+          Guid:
+            Value: 0
+        Vertices: []
+        Normals: []
+      StaticData:
+        Name: Trigger
+        Tag: DeadZone
+        Layer: 0
+        Asset:
+          Id:
+            Value: 0
+        IsTrigger: 1
+        ColliderIndex: 9
+        MutableMode: 0
+    - Rotation:
+        RawValue: 0
+      Position:
+        X:
+          RawValue: 0
+        Y:
+          RawValue: 1463419
+      Height:
+        RawValue: 0
+      VerticalOffset:
+        RawValue: -6553
+      PhysicsMaterial:
+        Id:
+          Value: 0
+      Layer: 0
+      ShapeType: 4
+      CircleRadius:
+        RawValue: 0
+      BoxExtents:
+        X:
+          RawValue: 8539341
+        Y:
+          RawValue: 416153
+      EdgeExtent:
+        RawValue: 0
+      PolygonCollider:
+        Identifier:
+          Path: 
+          Guid:
+            Value: 0
+        Vertices: []
+        Normals: []
+      StaticData:
+        Name: Trigger (1)
+        Tag: DeadZone
+        Layer: 0
+        Asset:
+          Id:
+            Value: 0
+        IsTrigger: 1
+        ColliderIndex: 10
+        MutableMode: 0
+    - Rotation:
+        RawValue: 0
+      Position:
+        X:
+          RawValue: -2674524
+        Y:
+          RawValue: 91750
+      Height:
+        RawValue: 0
+      VerticalOffset:
+        RawValue: -6553
+      PhysicsMaterial:
+        Id:
+          Value: 0
+      Layer: 0
+      ShapeType: 4
+      CircleRadius:
+        RawValue: 0
+      BoxExtents:
+        X:
+          RawValue: 819200
+        Y:
+          RawValue: 1687552
+      EdgeExtent:
+        RawValue: 0
+      PolygonCollider:
+        Identifier:
+          Path: 
+          Guid:
+            Value: 0
+        Vertices: []
+        Normals: []
+      StaticData:
+        Name: Trigger (2)
+        Tag: DeadZone
+        Layer: 0
+        Asset:
+          Id:
+            Value: 0
+        IsTrigger: 1
+        ColliderIndex: 11
+        MutableMode: 0
+    - Rotation:
+        RawValue: 0
+      Position:
+        X:
+          RawValue: 2732851
+        Y:
+          RawValue: 91750
+      Height:
+        RawValue: 0
+      VerticalOffset:
+        RawValue: -6553
+      PhysicsMaterial:
+        Id:
+          Value: 0
+      Layer: 0
+      ShapeType: 4
+      CircleRadius:
+        RawValue: 0
+      BoxExtents:
+        X:
+          RawValue: 819200
+        Y:
+          RawValue: 1687552
+      EdgeExtent:
+        RawValue: 0
+      PolygonCollider:
+        Identifier:
+          Path: 
+          Guid:
+            Value: 0
+        Vertices: []
+        Normals: []
+      StaticData:
+        Name: Trigger (3)
+        Tag: DeadZone
+        Layer: 0
+        Asset:
+          Id:
+            Value: 0
+        IsTrigger: 1
+        ColliderIndex: 12
+        MutableMode: 0
+    StaticColliders3D: []
+    MapEntities: []
+  Prototypes: []

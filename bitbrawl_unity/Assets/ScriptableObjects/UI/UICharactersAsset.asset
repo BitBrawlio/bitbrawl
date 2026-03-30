@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 585ee9a55881f944eaaa5138b6c381a1, type: 3}
+  m_Name: UICharactersAsset
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  _characters:
+  - Name: Ghoul
+    SkeletonData: {fileID: 11400000, guid: c13eddbb2b61f814d98c6b204c0e3797, type: 2}
+    Icon: {fileID: 21300000, guid: 50d6fdeceb001d64f9704393b513c5da, type: 3}
+    IconSmall: {fileID: 21300000, guid: 50d6fdeceb001d64f9704393b513c5da, type: 3}
+  - Name: Dynasty
+    SkeletonData: {fileID: 11400000, guid: 706c1fc918eb3874eb8240b97b441b86, type: 2}
+    Icon: {fileID: 21300000, guid: f8195a53309ae914a82442ce902aa17b, type: 3}
+    IconSmall: {fileID: 21300000, guid: f8195a53309ae914a82442ce902aa17b, type: 3}
+  - Name: Nedunia
+    SkeletonData: {fileID: 11400000, guid: 704800a0d1e47ff46ac94861e128ecce, type: 2}
+    Icon: {fileID: 21300000, guid: 67751ca45ca123a428f7dff0c98a4e4b, type: 3}
+    IconSmall: {fileID: 21300000, guid: 67751ca45ca123a428f7dff0c98a4e4b, type: 3}
+  - Name: Cyberpunk
+    SkeletonData: {fileID: 11400000, guid: f99e17919498d6a46ab04bfb054f4f2f, type: 2}
+    Icon: {fileID: 21300000, guid: e437513bda6d46842ac808dde836c513, type: 3}
+    IconSmall: {fileID: 21300000, guid: e437513bda6d46842ac808dde836c513, type: 3}
+  - Name: Khamzat
+    SkeletonData: {fileID: 11400000, guid: 112c6d76da5fd9f4a8844d979d31c85e, type: 2}
+    Icon: {fileID: 21300000, guid: 5c34f2528b229c046a26cd2bde661b9d, type: 3}
+    IconSmall: {fileID: 21300000, guid: 5c34f2528b229c046a26cd2bde661b9d, type: 3}
+  - Name: BigFoot
+    SkeletonData: {fileID: 11400000, guid: 84521f5d29c3499499f9dbf2ad90db9d, type: 2}
+    Icon: {fileID: 21300000, guid: bc1271d9b28e96746880af3350ea4f00, type: 3}
+    IconSmall: {fileID: 21300000, guid: bc1271d9b28e96746880af3350ea4f00, type: 3}
+  - Name: Kain
+    SkeletonData: {fileID: 11400000, guid: 735cc166ffb16d745ba9b916a0217add, type: 2}
+    Icon: {fileID: 21300000, guid: 836cce86afcf50a45a3b9d7ffc784607, type: 3}
+    IconSmall: {fileID: 21300000, guid: 836cce86afcf50a45a3b9d7ffc784607, type: 3}
+  - Name: Kiara
+    SkeletonData: {fileID: 11400000, guid: 25a8b81e47eb86345a5e24430b8917f2, type: 2}
+    Icon: {fileID: 21300000, guid: e8ddcd1fc7195024098fd3a6833135d4, type: 3}
+    IconSmall: {fileID: 21300000, guid: e8ddcd1fc7195024098fd3a6833135d4, type: 3}
+  - Name: DeadGod
+    SkeletonData: {fileID: 11400000, guid: 625078d3609aefb4a969802a42adaf8a, type: 2}
+    Icon: {fileID: 21300000, guid: 301ee3d2708caac4dba1d739f0323fdc, type: 3}
+    IconSmall: {fileID: 21300000, guid: 301ee3d2708caac4dba1d739f0323fdc, type: 3}
+  - Name: Frog
+    SkeletonData: {fileID: 11400000, guid: 0e6b2b379f83bbc4bbe176dd06e1a5c9, type: 2}
+    Icon: {fileID: 21300000, guid: 75edb4f6ee508a94b887e6e2ab88f4cf, type: 3}
+    IconSmall: {fileID: 21300000, guid: 75edb4f6ee508a94b887e6e2ab88f4cf, type: 3}
+  - Name: Taiyo
+    SkeletonData: {fileID: 11400000, guid: f462f4368b660984788b813d8f0df2f9, type: 2}
+    Icon: {fileID: 21300000, guid: e0154337785218c4daa5d0f2f5a88dec, type: 3}
+    IconSmall: {fileID: 21300000, guid: e0154337785218c4daa5d0f2f5a88dec, type: 3}
+  - Name: GGSG
+    SkeletonData: {fileID: 11400000, guid: c77b137897a60714d94408740be26eef, type: 2}
+    Icon: {fileID: 21300000, guid: 61facf31af42316408d713ea2bc4ca23, type: 3}
+    IconSmall: {fileID: 21300000, guid: 61facf31af42316408d713ea2bc4ca23, type: 3}
+  - Name: BoDoggo
+    SkeletonData: {fileID: 11400000, guid: cc5a111d490ca0944b86bb9b691c49d2, type: 2}
+    Icon: {fileID: 21300000, guid: 2d0a839916c39fb479366f2437a53bc0, type: 3}
+    IconSmall: {fileID: 21300000, guid: 2d0a839916c39fb479366f2437a53bc0, type: 3}
+  - Name: Mayc
+    SkeletonData: {fileID: 11400000, guid: cd2abc95afb89fe4c874640150864a7b, type: 2}
+    Icon: {fileID: 21300000, guid: 58bc86912c4a12947bc19033eb644016, type: 3}
+    IconSmall: {fileID: 21300000, guid: 58bc86912c4a12947bc19033eb644016, type: 3}
+  - Name: Azuki
+    SkeletonData: {fileID: 11400000, guid: 2d7a380f949ed334da6fb6de25e224ec, type: 2}
+    Icon: {fileID: 21300000, guid: 09ce404fc21c2724db5f36f7d87fe8cc, type: 3}
+    IconSmall: {fileID: 21300000, guid: 09ce404fc21c2724db5f36f7d87fe8cc, type: 3}

@@ -1,0 +1,65 @@
+singleton component RoundGameTimer
+{
+    FP Value;
+}
+
+singleton component PrepareGameTimer
+{
+    FP Value;
+}
+
+singleton component EndGameTimer
+{
+    FP Value;
+}
+
+enum GameEndReasonType
+{
+    Death = 0,
+    Timer = 1,
+    Disconnect = 2
+}
+
+struct TeamScore
+{
+    entity_ref TeamEntity;
+    int DealthDamage;
+    int Lives;
+    bool IsWinner;
+}
+
+component GameScoreResult
+{
+    array<TeamScore>[4] TeamsScore;
+}
+
+synced event GameEnd
+{
+    GameEndReasonType Reason;
+}
+
+signal OnGamePrepareTimerExpired();
+
+signal OnGameRoundTimerExpired();
+
+signal OnGameEndTimerExpired();
+
+signal OnGameEnd(GameEndReasonType reason);
+
+event GamePrepareTimerExpired
+{
+}
+
+event GamePrepareTimerStarted
+{
+}
+
+event GamePrepareTimerUpdated
+{
+FP Value;
+}
+
+event GameRoundTimerInitialized
+{
+    FP Time;
+}

@@ -1,0 +1,447 @@
+frog.png
+size:2048,1918
+filter:Linear,Linear
+pma:true
+scale:0.7
+Arm_1_1
+bounds:649,1403,148,279
+rotate:90
+Arm_1_2
+bounds:2,1069,204,258
+rotate:90
+Arm_2_1
+bounds:501,998,222,273
+rotate:90
+Arm_2_2
+bounds:1930,1567,116,244
+Coat_1_1
+bounds:485,1675,99,293
+rotate:90
+Coat_1_2
+bounds:1470,1601,113,454
+rotate:90
+Coat_2_1
+bounds:1345,2,244,529
+rotate:90
+Foot_1
+bounds:1010,1519,281,130
+Foot_2
+bounds:1599,1465,281,134
+Gun
+bounds:2,326,225,429
+rotate:90
+Hand_1
+bounds:1313,1636,124,155
+rotate:90
+Hand_2
+bounds:262,1036,214,237
+rotate:90
+Head_1
+bounds:1352,719,359,219
+Leg_1_1
+bounds:2,1434,131,335
+rotate:90
+Leg_1_2
+bounds:1067,1651,109,244
+rotate:90
+Leg_2_1
+bounds:375,1557,116,328
+rotate:90
+Leg_2_2
+bounds:2,1584,113,237
+rotate:90
+Mouth
+bounds:339,1412,308,143
+Pelvis
+bounds:261,553,321,226
+Thumb_1_1
+bounds:1370,1856,60,87
+rotate:90
+Thumb_1_2
+bounds:1565,1845,71,95
+rotate:90
+Thumb_1_3
+bounds:1459,1856,60,104
+rotate:90
+Tie
+bounds:1614,1716,95,314
+rotate:90
+Tongue
+bounds:1662,1827,89,100
+offsets:0,0,90,100
+rotate:90
+Tongue_2
+bounds:179,1861,1189,55
+fxGrp/laser/Tx_Laser_Line_2_1
+bounds:776,952,200,758
+rotate:90
+fxGrp/laser/Tx_Laser_Line_2_2
+bounds:592,750,200,758
+rotate:90
+fxGrp/laser/Tx_Laser_Line_2_3
+bounds:584,548,200,758
+rotate:90
+fxGrp/shadowFX/Nowy folder/Comp 100
+bounds:930,1369,244,148
+offsets:361,435,700,700
+fxGrp/shadowFX/Nowy folder/Comp 125
+bounds:2,1275,266,157
+offsets:214,270,700,700
+fxGrp/shadowFX/Nowy folder/Comp 126
+bounds:1882,1324,241,148
+offsets:217,275,700,700
+rotate:90
+fxGrp/shadowFX/ae_fx_1/Comp 101
+bounds:1764,1813,205,103
+offsets:23,304,700,700
+fxGrp/shadowFX/ae_fx_1/Comp 102
+bounds:1169,1762,315,92
+offsets:49,283,700,700
+fxGrp/shadowFX/ae_fx_1/Comp 103
+bounds:1176,1328,415,139
+offsets:73,275,700,700
+fxGrp/shadowFX/ae_fx_1/Comp 104
+bounds:1031,1161,415,165
+offsets:81,270,700,700
+fxGrp/shadowFX/ae_fx_1/Comp 105
+bounds:1536,940,413,212
+offsets:95,267,700,700
+fxGrp/shadowFX/ae_fx_1/Comp 106
+bounds:1344,498,417,219
+offsets:92,264,700,700
+fxGrp/shadowFX/ae_fx_1/Comp 107
+bounds:433,320,417,226
+offsets:93,263,700,700
+fxGrp/shadowFX/ae_fx_1/Comp 108
+bounds:594,76,419,242
+offsets:91,251,700,700
+fxGrp/shadowFX/ae_fx_1/Comp 120
+bounds:1015,9,253,328
+offsets:334,191,700,700
+rotate:90
+fxGrp/shadowFX/ae_fx_1/Comp 121
+bounds:264,78,240,328
+offsets:346,193,700,700
+rotate:90
+fxGrp/shadowFX/ae_fx_1/Comp 122
+bounds:1183,264,232,327
+offsets:352,195,700,700
+rotate:90
+fxGrp/shadowFX/ae_fx_1/Comp 123
+bounds:852,320,226,329
+offsets:357,196,700,700
+rotate:90
+fxGrp/shadowFX/ae_fx_1/Comp 124
+bounds:1713,719,219,328
+offsets:362,197,700,700
+rotate:90
+fxGrp/shadowFX/ae_fx_1/Comp 125
+bounds:262,781,215,328
+offsets:366,198,700,700
+rotate:90
+fxGrp/shadowFX/ae_fx_1/Comp 126
+bounds:270,1252,158,327
+offsets:371,200,700,700
+rotate:90
+fxGrp/shadowFX/ae_fx_1/Comp 127
+bounds:25,1903,14,13
+offsets:375,201,700,700
+fxGrp/shadowFX/ae_fx_1/Comp 128
+bounds:13,1907,9,10
+offsets:381,203,700,700
+rotate:90
+fxGrp/shadowFX/ae_fx_1/Comp 129
+bounds:2,1910,6,9
+offsets:384,204,700,700
+rotate:90
+fxGrp/shadowFX/debris dust/2
+bounds:780,1171,249,196
+fxGrp/shadowFX/debris dust/4
+bounds:2,821,246,258
+rotate:90
+fxGrp/shadowFX/debris dust/5
+bounds:2,573,246,257
+rotate:90
+fxGrp/shadowFX/debris dust/6
+bounds:1763,484,233,264
+rotate:90
+fxGrp/shadowFX/debris dust/7
+bounds:2,87,237,260
+rotate:90
+fxGrp/shadowFX/debris dust/8
+bounds:1293,1469,304,130
+fxGrp/shadowFX/debris dust/9
+bounds:705,1553,303,116
+fxGrp/slashEx/txDynastySlashEx_0_1
+bounds:1448,1154,567,158
+fxGrp/slashEx/txDynastySlashEx_2_1
+bounds:1512,248,401,234
+fxGrp/slashRed/ef_9_0002_2
+bounds:1593,1314,149,274
+rotate:90
+fxGrp/stunFx/txLine
+bounds:2,1699,481,96
+offsets:11,12,502,124
+fxGrp/stunFx/txStar0
+bounds:1486,1721,126,122
+offsets:7,9,140,140
+fxGrp/txMaskCircle
+bounds:599,1222,179,179
+fxGrp/wallRule
+bounds:780,1671,103,285
+offsets:117,35,364,320
+rotate:90
+fxGrp/win_fx/FF_
+bounds:41,1879,60,37
+fxGrp/win_fx/GG_
+bounds:103,1879,74,37
+fxGrp/win_fx/ambient
+bounds:241,1567,132,130
+fxGrp/win_fx/laser_01
+bounds:568,1776,599,83
+fxGrp/win_fx/laser_02
+bounds:2,1797,564,62
+
+frog_2.png
+size:1835,2033
+filter:Linear,Linear
+pma:true
+scale:0.7
+Coat_back
+bounds:1391,2,340,442
+rotate:90
+fxGrp/slashEx/txDynastySlashEx_1
+bounds:1207,344,611,298
+fxGrp/slashEx/txSlideEx_1
+bounds:1207,644,1387,297
+rotate:90
+fxGrp/slashEx/txSlideEx_2
+bounds:1506,644,1387,297
+rotate:90
+fxGrp/slashEx/txSlideEx_3
+bounds:2,24,1387,297
+fxGrp/slash_11/txSlash_11_1
+bounds:2,1463,1203,568
+fxGrp/slash_11/txSlash_11_2
+bounds:2,893,1203,568
+fxGrp/slash_11/txSlash_11_3
+bounds:2,323,1203,568
+
+frog_3.png
+size:2019,2048
+filter:Linear,Linear
+pma:true
+scale:0.7
+Body
+bounds:1422,2,271,500
+fxGrp/frogScroll/Tx_Frog_Scroll
+bounds:2,57,911,497
+fxGrp/fxStraight/txPunkSlashStraight_1_1
+bounds:2,1688,1210,358
+fxGrp/fxStraight/txPunkSlashStraight_1_2
+bounds:2,1328,1210,358
+fxGrp/fxStraight/txPunkSlashStraight_2_1
+bounds:1695,11,491,322
+rotate:90
+fxGrp/shadowFX/Nowy folder/Comp 106
+bounds:915,2,500,505
+offsets:91,104,700,700
+rotate:90
+fxGrp/shadowFX/Nowy folder/Comp 120
+bounds:774,710,616,418
+offsets:54,119,700,700
+rotate:90
+fxGrp/slash_10_2/fx_Slash9_01
+bounds:2,556,770,770
+fxGrp/slash_10_2/fx_Slash9_02
+bounds:1214,1276,770,770
+fxGrp/slash_10_2/fx_Slash9_02_02
+bounds:1194,504,770,770
+
+frog_4.png
+size:2013,2013
+filter:Linear,Linear
+pma:true
+scale:0.7
+fxGrp/fxRotate/txRotate_1
+bounds:2,2,935,465
+fxGrp/fxRotate/txRotate_2
+bounds:1546,1076,935,465
+rotate:90
+fxGrp/fxRotate/txRotate_3
+bounds:939,2,935,465
+fxGrp/shadowFX/Nowy folder/Comp 121
+bounds:1546,472,602,384
+offsets:63,153,700,700
+rotate:90
+fxGrp/slash_10_2/fx_Slash9_02_03
+bounds:2,1241,770,770
+fxGrp/slash_10_2/fx_Slash9_02_04
+bounds:2,469,770,770
+fxGrp/slash_10_2/fx_Slash9_03
+bounds:774,1241,770,770
+fxGrp/slash_10_2/fx_Slash9_04
+bounds:774,469,770,770
+
+frog_5.png
+size:1881,2042
+filter:Linear,Linear
+pma:true
+scale:0.7
+fxGrp/backFire/txBallFire_1
+bounds:2,277,715,447
+rotate:90
+fxGrp/backFire/txBallFire_2
+bounds:451,532,715,447
+fxGrp/backFire/txBallFire_3
+bounds:505,83,715,447
+fxGrp/laser/Tx_Laser_Ex_1
+bounds:2,2,501,273
+fxGrp/shadowFX/Nowy folder/Comp 110
+bounds:1246,982,579,529
+offsets:58,88,700,700
+fxGrp/shadowFX/Nowy folder/Comp 112
+bounds:1222,2,596,534
+offsets:53,85,700,700
+fxGrp/shadowFX/Nowy folder/Comp 114
+bounds:631,981,613,532
+offsets:45,89,700,700
+fxGrp/shadowFX/Nowy folder/Comp 115
+bounds:1260,1513,619,527
+offsets:39,90,700,700
+fxGrp/shadowFX/Nowy folder/Comp 116
+bounds:2,1514,627,526
+offsets:39,91,700,700
+fxGrp/shadowFX/Nowy folder/Comp 117
+bounds:631,1515,627,525
+offsets:41,91,700,700
+fxGrp/shadowFX/Nowy folder/Comp 118
+bounds:2,994,623,518
+offsets:45,91,700,700
+fxGrp/shadowFX/Nowy folder/Comp 119
+bounds:1168,538,626,441
+offsets:44,97,700,700
+
+frog_6.png
+size:2041,1853
+filter:Linear,Linear
+pma:true
+scale:0.7
+Coat_2_2
+bounds:1100,87,310,414
+offsets:0,0,310,453
+rotate:90
+fxGrp/fxStraight/txPunkSlashStraight_2_2
+bounds:1516,2,491,322
+fxGrp/laser/Tx_Laser_Ex_2
+bounds:1340,1578,501,273
+fxGrp/laser/Tx_Laser_Ex_3
+bounds:2,1322,501,273
+fxGrp/laser/Tx_Laser_Ex_4
+bounds:505,1315,501,273
+fxGrp/laser/Tx_Laser_Line_0
+bounds:1008,1303,273,445
+rotate:90
+fxGrp/shadowFX/ae_fx_1/Comp 109
+bounds:590,1590,422,261
+offsets:89,235,700,700
+fxGrp/shadowFX/ae_fx_1/Comp 110
+bounds:2,1040,406,280
+offsets:105,217,700,700
+fxGrp/shadowFX/ae_fx_1/Comp 111
+bounds:410,1029,391,284
+offsets:120,214,700,700
+fxGrp/shadowFX/ae_fx_1/Comp 112
+bounds:1166,1001,397,294
+offsets:131,205,700,700
+fxGrp/shadowFX/ae_fx_1/Comp 113
+bounds:314,723,438,304
+offsets:132,195,700,700
+fxGrp/shadowFX/ae_fx_1/Comp 114
+bounds:754,702,345,306
+offsets:231,190,700,700
+fxGrp/shadowFX/ae_fx_1/Comp 115
+bounds:1714,686,325,311
+offsets:257,186,700,700
+fxGrp/shadowFX/ae_fx_1/Comp 116
+bounds:2,736,302,310
+offsets:282,186,700,700
+rotate:90
+fxGrp/shadowFX/ae_fx_1/Comp 117
+bounds:1455,1297,279,323
+offsets:307,188,700,700
+rotate:90
+fxGrp/shadowFX/ae_fx_1/Comp 118
+bounds:1014,1583,268,324
+offsets:318,190,700,700
+rotate:90
+fxGrp/shadowFX/ae_fx_1/Comp 119
+bounds:2,1597,254,328
+offsets:333,190,700,700
+rotate:90
+fxGrp/shadowFX/debris dust/3
+bounds:332,1597,256,254
+fxGrp/slashEx/txDynastySlashEx_1_2
+bounds:1101,699,611,298
+fxGrp/slashRed/ef_9_0000
+bounds:2,423,298,547
+rotate:90
+fxGrp/slashRed/ef_9_0001
+bounds:551,402,298,547
+rotate:90
+fxGrp/slashRed/ef_9_0002
+bounds:1100,399,298,547
+rotate:90
+fxGrp/slashRed/ef_9_0003
+bounds:2,123,298,547
+rotate:90
+fxGrp/slashRed/ef_9_0004
+bounds:551,102,298,547
+rotate:90
+fxGrp/stunFx/txGlow1
+bounds:1649,326,358,358
+head_2
+bounds:803,1010,361,291
+head_3
+bounds:1565,999,395,296
+
+frog_7.png
+size:1905,1521
+filter:Linear,Linear
+pma:true
+scale:0.7
+fxGrp/ex/txExAzuki_0_1
+bounds:1510,106,391,391
+fxGrp/shadowFX/Nowy folder/Comp 101
+bounds:2,13,517,439
+offsets:86,147,700,700
+fxGrp/shadowFX/Nowy folder/Comp 102
+bounds:948,482,514,465
+offsets:88,130,700,700
+rotate:90
+fxGrp/shadowFX/Nowy folder/Comp 103
+bounds:997,2,511,478
+offsets:89,121,700,700
+fxGrp/shadowFX/Nowy folder/Comp 104
+bounds:1415,499,507,488
+offsets:91,114,700,700
+rotate:90
+fxGrp/shadowFX/Nowy folder/Comp 107
+bounds:1128,1008,519,511
+offsets:81,101,700,700
+fxGrp/shadowFX/Nowy folder/Comp 108
+bounds:588,998,538,521
+offsets:73,95,700,700
+fxGrp/shadowFX/Nowy folder/Comp 109
+bounds:2,454,558,530
+offsets:65,87,700,700
+fxGrp/shadowFX/Nowy folder/Comp 111
+bounds:2,986,584,533
+offsets:60,86,700,700
+fxGrp/shadowFX/Nowy folder/Comp 122
+bounds:562,452,532,384
+offsets:128,153,700,700
+rotate:90
+fxGrp/shadowFX/Nowy folder/Comp 123
+bounds:521,80,474,370
+offsets:135,154,700,700

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: GroundKnockback
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Ghoul/TakeDamage/GroundKnockback
+      Guid:
+        Value: 165390571081999457
+    Behaviours: []
+  animatorState: {fileID: 6217606260694654893, guid: 5655228418f268e46ac455b947c3428b,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: 8296cf928dbe071449bda4eb98892494, type: 2}
+  nameList:
+  - GroundKnockback_AudioPlayTriggerAsset

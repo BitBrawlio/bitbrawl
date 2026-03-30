@@ -1,0 +1,29 @@
+cyberpunk_special_attack.png
+	size: 512, 512
+	filter: Linear, Linear
+	pma: true
+Ballshine
+	bounds: 2, 115, 297, 82
+	offsets: 7, 6, 312, 95
+Fl_01
+	bounds: 2, 17, 14, 25
+	offsets: 20, 124, 54, 149
+	rotate: 90
+Fl_02
+	bounds: 29, 2, 15, 63
+	offsets: 20, 86, 54, 149
+Fl_03
+	bounds: 301, 67, 17, 130
+	offsets: 20, 12, 54, 149
+Fl_04
+	bounds: 2, 33, 25, 80
+	offsets: 15, 6, 54, 149
+Fl_05
+	bounds: 46, 11, 17, 54
+	offsets: 18, 10, 54, 149
+Fl_06
+	bounds: 29, 82, 31, 54
+	offsets: 11, 1, 54, 149
+	rotate: 90
+electrical ball
+	bounds: 2, 199, 300, 300

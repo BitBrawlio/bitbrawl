@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af0b4e8611972504fa0c503ed4050990, type: 3}
+  m_Name: DashFx
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/FX/General/DashFx
+      Guid:
+        Value: 4025734629116377039
+    Offset:
+      X:
+        RawValue: 0
+      Y:
+        RawValue: 0
+    Rotation:
+      X:
+        RawValue: 0
+      Y:
+        RawValue: 0
+      Z:
+        RawValue: 0
+    Delay:
+      RawValue: 0
+    Lifetime:
+      RawValue: 983040
+  Prefab: {fileID: 159062, guid: 9eddfa80ed8962e4eb2e05120f717ff1, type: 3}

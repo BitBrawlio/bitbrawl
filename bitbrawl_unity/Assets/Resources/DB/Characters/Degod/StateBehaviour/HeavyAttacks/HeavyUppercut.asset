@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: HeavyUppercut
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Degod/StateBehaviour/HeavyAttacks/HeavyUppercut
+      Guid:
+        Value: 1309042305434353656
+    Behaviours:
+    - Id:
+        Value: 1657179500079834339
+    - Id:
+        Value: 967177461043819676
+  animatorState: {fileID: -7445458909468456388, guid: 5e1a4bc2cf848cc4e983d32be5117eaa,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: f4c8586b254a3204090714ec9461f2d3, type: 2}
+  - {fileID: 11400000, guid: bc64c6e6f4c5803428e68c3b0bf33bd3, type: 2}
+  nameList:
+  - HeavyUppercut_AttackFXTriggerAsset
+  - HeavyUppercut_AttackSoundTriggerAsset

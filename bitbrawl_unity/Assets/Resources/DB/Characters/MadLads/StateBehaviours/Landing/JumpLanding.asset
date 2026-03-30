@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: JumpLanding
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/MadLads/StateBehaviours/Landing/JumpLanding
+      Guid:
+        Value: 1574934554853023171
+    Behaviours:
+    - Id:
+        Value: 738626227201654171
+    - Id:
+        Value: 30371344355558333
+  animatorState: {fileID: -5920166606677091708, guid: 8c470e6679733de4e8040054fe332a76,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: 240dc762946b5bb4ca02654592a96efc, type: 2}
+  - {fileID: 11400000, guid: ff946c16b94c3374ca47016908fd09f1, type: 2}
+  nameList:
+  - JumpLanding_PrefabSpawnTriggerAsset
+  - JumpLanding_AudioPlayTriggerAsset

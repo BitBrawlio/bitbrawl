@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: TakeDamage
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Darknight/StateBehaviours/TakeDamage/TakeDamage
+      Guid:
+        Value: 267327539289675712
+    Behaviours:
+    - Id:
+        Value: 3355370911962628773
+    - Id:
+        Value: 3521240653098764545
+  animatorState: {fileID: -1508987992188241347, guid: 7e65b652cd78bb14690244ebf3ae3a42,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: b90a6440eff824f4784e0a75787757b3, type: 2}
+  - {fileID: 11400000, guid: f5afdb04d15b1854b96acdbd2828949c, type: 2}
+  nameList:
+  - TakeDamage_AudioPlayTriggerAsset
+  - TakeDamage_AudioPlayTriggerAsset 1

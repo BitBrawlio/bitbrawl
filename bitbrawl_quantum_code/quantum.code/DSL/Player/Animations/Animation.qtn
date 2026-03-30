@@ -1,0 +1,1 @@
+signal OnPlayerFinishState(entity_ref entity, bool win);

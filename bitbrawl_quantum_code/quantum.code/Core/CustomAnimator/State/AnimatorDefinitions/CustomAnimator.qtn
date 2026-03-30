@@ -1,0 +1,55 @@
+﻿// Asset used to REPLACE the original Quantum Animator Graph
+// See CustomAnimatorGraph.cs file to see the asset extension and to modify it as you will
+// On UNITY, this is the asset created in order to import Unity's animation info
+asset CustomAnimatorGraph;
+
+// Behaviours that are referenced by states during their update calls
+asset CustomAnimatorBehaviour;
+
+component CustomAnimator{
+	asset_ref<CustomAnimatorGraph> animatorGraph;
+
+	FP time;
+	FP normalized_time;
+	FP last_time;
+	FP real_time;
+	FP length;
+	Int32 current_state_id;
+	Boolean freeze;
+	FP speed;
+
+	Int32 from_state_id;
+	FP from_state_time;
+	FP from_state_last_time;
+	FP from_state_normalized_time;
+	FP from_length;
+
+	Int32 to_state_id;
+	FP to_state_time;
+	FP to_state_last_time;
+	FP to_state_normalized_time;
+	FP to_length;
+
+	Int32 transition_index;
+	FP transition_time;
+	FP transition_duration;
+	Int32 animator_blend_count;
+	
+    [FreeOnComponentRemoved]
+	list<CustomAnimatorRuntimeVariable> AnimatorVariables;
+	
+	// DeLucas:  Added for state behaviours to know which state behaviours have been triggered if they are one time behaviours.
+    list<AssetGuid> TriggeredStateBehaviours;
+}
+
+union CustomAnimatorRuntimeVariable{
+	FP FPValue;
+	Int32 IntegerValue;
+	Boolean BooleanValue;
+}
+
+signal OnAnimatorStateEnter(EntityRef entity, CustomAnimator* animator);
+
+signal OnAnimatorStateUpdate(EntityRef entity, CustomAnimator* animator);
+
+signal OnAnimatorStateExit(EntityRef entity, CustomAnimator* animator);

@@ -1,0 +1,209 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e2b1e06b87fcd04c84d536678639b92, type: 3}
+  m_Name: HeavyAttackSide
+  m_EditorClassIdentifier: 
+  _hitboxAsset: {fileID: 4900000, guid: 381885fdefd583e4ca0923b727aa6197, type: 3}
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/Neo TokyoAttacks/HeavyAttacks/HeavyAttackSide
+      Guid:
+        Value: 4298334712052754870
+    StateName: HeavySide
+    Duration:
+      RawValue: 65536
+    ActionType: 1
+    AttackOrderNumber: 0
+    AdditionalCooldownOnMiss:
+      RawValue: 13107
+    AdditionalTimeToContinueCombo:
+      RawValue: 13107
+    NormalizedTimeToRegisterNextAttackInCombo:
+      RawValue: 65536
+    NormalizedTimeToRecovery:
+      RawValue: 65536
+    HitEffects:
+      Damage: 11
+      StunDuration:
+        RawValue: 0
+    Knockback:
+      Enabled: 1
+      KnockbackDirection:
+        X:
+          RawValue: 26214
+        Y:
+          RawValue: 32768
+      KnockbackBase:
+        RawValue: 4587520
+      KnockbackScale:
+        RawValue: 124518
+    Hitboxes:
+      Hitboxes:
+      - FromTime:
+          RawValue: 21226
+        ToTime:
+          RawValue: 29395
+        Data:
+          Center:
+            X:
+              RawValue: 55237
+            Y:
+              RawValue: 102455
+          Size:
+            X:
+              RawValue: 238551
+            Y:
+              RawValue: 184156
+    Modifiers:
+    - Type: 2
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    - Type: 4
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    - Type: 5
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    - Type: 3
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    - Type: 7
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    RecoveryDisableModifiers: []
+    ConditionEnums: 0300000004000000
+    AttackVelocity:
+      X:
+        Curve:
+          Samples:
+          - RawValue: 717
+          - RawValue: 31361
+          - RawValue: 694
+          PreWrapMode: 0
+          PostWrapMode: 0
+          StartTime:
+            RawValue: 7974
+          EndTime:
+            RawValue: 66801
+          Resolution: 2
+          OriginalPreWrapMode: 8
+          OriginalPostWrapMode: 8
+          Keys:
+          - Time:
+              RawValue: 7974
+            Value:
+              RawValue: 717
+            InTangent:
+              RawValue: -865
+            OutTangent:
+              RawValue: -865
+            TangentMode: 0
+            TangentModeLeft: 0
+            TangentModeRight: 0
+          - Time:
+              RawValue: 12688
+            Value:
+              RawValue: 634
+            InTangent:
+              RawValue: 11
+            OutTangent:
+              RawValue: 11
+            TangentMode: 0
+            TangentModeLeft: 0
+            TangentModeRight: 0
+          - Time:
+              RawValue: 24808
+            Value:
+              RawValue: 38439
+            InTangent:
+              RawValue: 10664
+            OutTangent:
+              RawValue: 10664
+            TangentMode: 0
+            TangentModeLeft: 0
+            TangentModeRight: 0
+          - Time:
+              RawValue: 66801
+            Value:
+              RawValue: 694
+            InTangent:
+              RawValue: -1232
+            OutTangent:
+              RawValue: -1232
+            TangentMode: 0
+            TangentModeLeft: 0
+            TangentModeRight: 0
+        Multiplier:
+          RawValue: 1179648
+      Y:
+        Curve:
+          Samples:
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          - RawValue: 0
+          PreWrapMode: 0
+          PostWrapMode: 0
+          StartTime:
+            RawValue: 0
+          EndTime:
+            RawValue: 65536
+          Resolution: 32
+          OriginalPreWrapMode: 0
+          OriginalPostWrapMode: 0
+          Keys: []
+        Multiplier:
+          RawValue: 65536

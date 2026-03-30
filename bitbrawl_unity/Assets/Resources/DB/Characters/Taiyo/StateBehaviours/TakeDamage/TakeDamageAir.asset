@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: TakeDamageAir
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Taiyo/StateBehaviours/TakeDamage/TakeDamageAir
+      Guid:
+        Value: 1578999930422303848
+    Behaviours:
+    - Id:
+        Value: 4372056198699841686
+    - Id:
+        Value: 2635155899308502404
+  animatorState: {fileID: -3541123562876799494, guid: 99bab8a08ed7ce2488cbc6759bdd4bfc,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: 0a311954c4215e34ca05046405f8e8cb, type: 2}
+  - {fileID: 11400000, guid: d166cd0e2cec5284db753782855262a9, type: 2}
+  nameList:
+  - TakeDamageAir_AudioPlayTriggerAsset
+  - TakeDamageAir_AudioPlayTriggerAsset 1

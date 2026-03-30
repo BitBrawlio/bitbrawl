@@ -1,0 +1,54 @@
+asset SoundClip;
+
+component AttackSoundClips
+{
+    [FreeOnComponentRemoved]
+    list<AssetRefSoundClip> SoundClips;
+}
+
+component PlaySoundClip
+{
+    asset_ref<SoundClip> Asset;
+    bool PlaySynced;
+}
+
+component PlaySoundClipPlayer
+{
+    asset_ref<SoundClip> Asset;
+    player_ref Player;
+}
+
+component ClipPlayDelay
+{
+    FP Value;
+}
+
+signal PerformSoundClip(asset_ref<SoundClip> clipAsset, bool playSynced);
+signal PerformSoundClipPlayer(asset_ref<SoundClip> clipAsset, player_ref player);
+signal PlaySFX(entity_ref entity);
+
+event OnPlaybackSoundClip
+{
+    asset_ref<SoundClip> Asset;
+}
+
+event OnStopSoundClip
+{
+     asset_ref<SoundClip> Asset;
+}
+
+synced event OnPlaybackSoundClipSync
+{
+    asset_ref<SoundClip> Asset;
+}
+
+event OnPlaybackSoundClipPlayer
+{
+    asset_ref<SoundClip> Asset;
+    player_ref Player;
+}
+
+event OnStopAllSoundClipsPlayer
+{
+     player_ref Player;
+}

@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c67d0b6e865a4c48b65e68c0bd3dea7, type: 3}
+  m_Name: GhoulSpecialAttack
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/GhoulAttacks/GhoulSpecialAttack
+      Guid:
+        Value: 248553389813618473
+    Prefab:
+      Id:
+        Value: 1850755586387150617
+    PrefabOffset:
+      X:
+        RawValue: 0
+      Y:
+        RawValue: -32768
+    PrefabRotation:
+      RawValue: 0
+    CastTime:
+      RawValue: 13107
+    CooldownTime:
+      RawValue: 655360
+    Duration:
+      RawValue: 72089
+    DistanceSpawn:
+      RawValue: 524288
+    Radius:
+      RawValue: 393216
+    YSphereCastOffset:
+      RawValue: 65536
+    Damage:
+      X:
+        RawValue: 786432
+      Y:
+        RawValue: 1638400
+    KnockbackForce:
+      X:
+        RawValue: 3276800
+      Y:
+        RawValue: 13107200
+    ExplosionTime:
+      RawValue: 32768
+    ExplosionFx:
+      Id:
+        Value: 2887381267184946104
+    Sfx:
+      Shot:
+        Id:
+          Value: 307931401618538438
+      Explosion:
+        Id:
+          Value: 1066980110288910018

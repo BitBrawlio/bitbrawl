@@ -1,0 +1,15 @@
+
+// A special attack can have multiple 'projectiles' (attacks), these are the so-called "waves"
+component SpecialWave
+{
+    entity_ref Caster;
+    
+    FP LifeTime;
+    
+    int Damage;
+    int KnockbackForce;
+    Boolean KnockbackEnabled;
+    FPVector2 KnockbackDirection;
+    FP KnockbackBase;
+    FP KnockbackScale;
+}

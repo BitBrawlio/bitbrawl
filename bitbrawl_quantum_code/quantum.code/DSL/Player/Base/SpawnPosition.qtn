@@ -1,0 +1,4 @@
+component SpawnPosition
+{
+    FPVector2 Position;
+}

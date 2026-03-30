@@ -1,0 +1,32 @@
+[
+  {
+    "FromTime": 0.32049036,
+    "ToTime": 0.458844125,
+    "Data": {
+      "Center": {
+        "x": 0.0485436022,
+        "y": 5.092742,
+        "normalized": {
+          "x": 0.009531486,
+          "y": 0.9999546,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 5.092973,
+        "sqrMagnitude": 25.9383774
+      },
+      "Size": {
+        "x": 1.57850146,
+        "y": 5.198051,
+        "normalized": {
+          "x": 0.2905695,
+          "y": 0.956853867,
+          "magnitude": 1.0,
+          "sqrMagnitude": 0.99999994
+        },
+        "magnitude": 5.43244,
+        "sqrMagnitude": 29.5114
+      }
+    }
+  }
+]

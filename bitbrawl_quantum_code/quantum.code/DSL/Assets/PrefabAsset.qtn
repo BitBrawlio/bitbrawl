@@ -1,0 +1,19 @@
+asset PrefabContainer;
+
+[Serializable]
+struct PrototypeContainer 
+{
+  AssetRefEntityPrototype Prototype;
+  FPVector2 Offset;
+  FP Rotation;
+  FP Delay;
+}
+
+signal OnSpawnPrototypeAutoDestroy(PrototypeContainer data, FPVector2 position, FP destroyTime);
+
+signal OnSpawnPrototype(PrototypeContainer data, FPVector2 position);
+
+component AutoDestroy
+{
+    FP Timer;
+}

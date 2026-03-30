@@ -1,0 +1,7 @@
+﻿component TeamInfo
+{
+	list<entity_ref> TeamMember;
+	int TeamID;
+	int DieCount;
+	int DisconnectedCount;
+}

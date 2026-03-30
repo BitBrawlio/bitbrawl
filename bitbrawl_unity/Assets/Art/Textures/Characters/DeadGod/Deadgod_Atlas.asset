@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: Deadgod_Atlas
+  m_EditorClassIdentifier: 
+  atlasFile: {fileID: 4900000, guid: 31b99eb21a03019499678292ab143fe1, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 81101a3870e49684ab2daf2989784bbe, type: 2}
+  - {fileID: 2100000, guid: 19ddd43e2de10424bbc5ff0d7f0034da, type: 2}
+  - {fileID: 2100000, guid: 0a3f9ed146c039a468c5f216d178b1ba, type: 2}
+  - {fileID: 2100000, guid: 33b738d72ebe7f54ea2691afb1012547, type: 2}

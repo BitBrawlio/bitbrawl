@@ -1,0 +1,98 @@
+[
+  {
+    "FromTime": 0.384863138,
+    "ToTime": 0.5335222,
+    "Data": {
+      "Center": {
+        "x": 1.92009246,
+        "y": 1.44427228,
+        "normalized": {
+          "x": 0.7991596,
+          "y": 0.601119,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.00000012
+        },
+        "magnitude": 2.40263963,
+        "sqrMagnitude": 5.77267742
+      },
+      "Size": {
+        "x": 5.57175,
+        "y": 2.66,
+        "normalized": {
+          "x": 0.902433455,
+          "y": 0.4308293,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 6.1741395,
+        "sqrMagnitude": 38.12
+      }
+    }
+  },
+  {
+    "FromTime": 0.428706318,
+    "ToTime": 0.5240793,
+    "Data": {
+      "Center": {
+        "x": 1.81750035,
+        "y": 1.34266257,
+        "normalized": {
+          "x": 0.8043257,
+          "y": 0.594188631,
+          "magnitude": 1.0,
+          "sqrMagnitude": 0.99999994
+        },
+        "magnitude": 2.25965714,
+        "sqrMagnitude": 5.10605049
+      },
+      "Size": {
+        "x": 5.45491743,
+        "y": 3.15340638,
+        "normalized": {
+          "x": 0.8657498,
+          "y": 0.500477,
+          "normalized": {
+            "x": 0.865749836,
+            "y": 0.5004771,
+            "magnitude": 1.0,
+            "sqrMagnitude": 1.00000012
+          },
+          "magnitude": 0.99999994,
+          "sqrMagnitude": 0.99999994
+        },
+        "magnitude": 6.30080128,
+        "sqrMagnitude": 39.7000961
+      }
+    }
+  },
+  {
+    "FromTime": 0.491973549,
+    "ToTime": 0.553352237,
+    "Data": {
+      "Center": {
+        "x": -0.660717249,
+        "y": 1.24968719,
+        "normalized": {
+          "x": -0.4674004,
+          "y": 0.8840458,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.00000012
+        },
+        "magnitude": 1.41360009,
+        "sqrMagnitude": 1.99826539
+      },
+      "Size": {
+        "x": 5.25515366,
+        "y": 3.189823,
+        "normalized": {
+          "x": 0.8548457,
+          "y": 0.518882334,
+          "magnitude": 1.0,
+          "sqrMagnitude": 1.0
+        },
+        "magnitude": 6.147488,
+        "sqrMagnitude": 37.79161
+      }
+    }
+  }
+]

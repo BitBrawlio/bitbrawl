@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:bitbrawl_unity/Assets/Resources/DB/Characters/Data/CyberpunkAttacks/PrefabContainers/AirAttacks/Cyberpunk_AirAttackDown.asset.meta
+guid: e5a94a961e0a87444b69878ba20455fe
+========
+guid: 01ea438c6f3a2b6499a37dee09f93e1f
+>>>>>>>> origin/maxim/bit-fix-bugs:bitbrawl_unity/Assets/Resources/DB/FX/General/AirDustFx.asset.meta
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

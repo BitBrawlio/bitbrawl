@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae194978b81d6c942a6bba591ab2af17, type: 3}
+  m_Name: Neo TokyoRegularAttack
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/Neo TokyoAttacks/Neo TokyoRegularAttack
+      Guid:
+        Value: 256743778286044730
+    Bundles:
+    - Name: Light-> Light-> Light
+      Containers:
+      - Actions:
+        - Id:
+            Value: 2965058715859241145
+      - Actions:
+        - Id:
+            Value: 3484681870689961319
+      - Actions:
+        - Id:
+            Value: 3405138336468384387
+    - Name: Light->Heavy
+      Containers:
+      - Actions:
+        - Id:
+            Value: 2965058715859241145
+      - Actions:
+        - Id:
+            Value: 4298334712052754870
+        - Id:
+            Value: 252730617083832780
+        - Id:
+            Value: 1039935011337483864
+    - Name: Light-> Light-> Heavy
+      Containers:
+      - Actions:
+        - Id:
+            Value: 2965058715859241145
+      - Actions:
+        - Id:
+            Value: 3484681870689961319
+      - Actions:
+        - Id:
+            Value: 4298334712052754870
+        - Id:
+            Value: 252730617083832780
+        - Id:
+            Value: 1039935011337483864
+    - Name: Light -> Light -> Light -> Heavy
+      Containers:
+      - Actions:
+        - Id:
+            Value: 2965058715859241145
+      - Actions:
+        - Id:
+            Value: 3484681870689961319
+      - Actions:
+        - Id:
+            Value: 3405138336468384387
+      - Actions:
+        - Id:
+            Value: 4298334712052754870
+        - Id:
+            Value: 252730617083832780
+        - Id:
+            Value: 1039935011337483864
+    - Name: HeavyGroup
+      Containers:
+      - Actions:
+        - Id:
+            Value: 4298334712052754870
+        - Id:
+            Value: 252730617083832780
+        - Id:
+            Value: 1039935011337483864
+    - Name: AirGroup
+      Containers:
+      - Actions:
+        - Id:
+            Value: 913264392691153152
+        - Id:
+            Value: 4023408720431276934
+        - Id:
+            Value: 4141087045525135094

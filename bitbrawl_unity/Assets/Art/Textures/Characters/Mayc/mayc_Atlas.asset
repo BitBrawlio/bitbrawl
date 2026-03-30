@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: mayc_Atlas
+  m_EditorClassIdentifier: 
+  atlasFile: {fileID: 4900000, guid: 7dc25f2643b105945904765c52367c72, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 58bc35ef1e9b949449c1b8deb106bf62, type: 2}
+  - {fileID: 2100000, guid: b1be255151e1c574aa3140d75cba355f, type: 2}
+  - {fileID: 2100000, guid: 7cbd31d7784716645bcdf3222a2a744d, type: 2}
+  - {fileID: 2100000, guid: 789291c0826b67846989aa55b0cdccd4, type: 2}

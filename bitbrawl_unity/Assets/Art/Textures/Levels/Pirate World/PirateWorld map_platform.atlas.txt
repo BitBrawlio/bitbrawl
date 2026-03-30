@@ -1,0 +1,6 @@
+PirateWorld map_platform.png
+size:2032,2032
+filter:Linear,Linear
+pma:true
+platform
+bounds:2,1268,2026,760

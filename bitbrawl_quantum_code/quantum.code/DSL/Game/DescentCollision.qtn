@@ -1,0 +1,19 @@
+component CollideInfo
+{
+    int ColliderId;
+    int LinkedColliderId;
+    bool UpDirection;
+    FPVector2 CollisionPoint;
+    bool WasCollision;
+}
+
+singleton component DescentCollisionContainer
+{
+    [AllocateOnComponentAdded, FreeOnComponentRemoved]
+    dictionary<entity_ref, CollideInfo> Players;
+    
+    [AllocateOnComponentAdded, FreeOnComponentRemoved]
+    list<entity_ref> IgnorePlayers;
+}
+
+signal OnRequestDescentEntity(entity_ref entity);

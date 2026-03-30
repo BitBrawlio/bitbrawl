@@ -1,0 +1,100 @@
+﻿component SpawnPrefab
+{
+    FPVector2 Position;
+    AssetRefPrefabContainer PrefabContainer;
+    FPVector2 Direction;
+    entity_ref PrefabRef;
+}
+
+component SpawnParentedPrefab
+{
+    entity_ref Owner;
+    AssetRefPrefabContainer PrefabContainer;
+    entity_ref PrefabRef;
+}
+
+component SpawnParentedDirectionPrefab
+{
+    entity_ref Owner;
+    AssetRefPrefabContainer PrefabContainer;
+    FPVector2 Direction;
+    entity_ref PrefabRef;
+}
+
+component SpawnedParentedPrefabs
+{
+    [FreeOnComponentRemoved]
+    list<AssetRefPrefabContainer> Prefabs;
+}
+
+component SpawnPrefabInsideBounds
+{
+    FPVector2 Position;
+    AssetRefPrefabContainer PrefabContainer;
+    entity_ref PrefabRef;
+}
+
+component SpawnCastTimer
+{
+    FP Value;
+}
+
+component PrefabLifetime
+{
+    FP Value;
+}
+
+signal OnPerformPrefabSpawn(FPVector2 position, AssetRefPrefabContainer prefab, FPVector2 direction);
+signal OnPerformPrefabSpawnInsideRect(FPVector2 position, AssetRefPrefabContainer prefab);
+signal OnPerformParentedPrefabSpawn(entity_ref targetEntity, AssetRefPrefabContainer prefab);
+signal OnPerformParentedDirectionPrefabSpawn(entity_ref targetEntity, AssetRefPrefabContainer prefab, FPVector2 direction);
+
+
+signal SpawnPrefab(entity_ref entity);
+signal DespawnPrefab(entity_ref entity);
+signal DespawnParentedPrefab(entity_ref owner);
+
+
+event SpawnParentedDirectionPrefab
+{
+    nothashed entity_ref TargetEntity;
+    nothashed AssetRefPrefabContainer Prefab;
+    nothashed FPVector2 direction;
+    entity_ref PrefabRef;
+}
+
+event SpawnParentedPrefab
+{
+    nothashed entity_ref TargetEntity; 
+    nothashed AssetRefPrefabContainer Prefab;
+    entity_ref PrefabRef;
+}
+
+event SpawnPrefab
+{
+    nothashed FPVector2 Position;
+    nothashed AssetRefPrefabContainer Prefab;
+    nothashed FPVector2 direction;
+    entity_ref PrefabRef;
+}
+
+event SpawnPrefabInsideBounds
+{
+    nothashed FPVector2 Position;
+    nothashed AssetRefPrefabContainer Prefab;
+    nothashed FPBounds2 MapBounds;
+    entity_ref PrefabRef;
+}
+
+synced event SpawnPrefabSynced
+{
+     FPVector2 Position;
+     AssetRefPrefabContainer Prefab;
+     FPVector2 Direction;
+     entity_ref PrefabRef;
+}
+
+event DespawnPrefab
+{
+    entity_ref PrefabRef;
+}

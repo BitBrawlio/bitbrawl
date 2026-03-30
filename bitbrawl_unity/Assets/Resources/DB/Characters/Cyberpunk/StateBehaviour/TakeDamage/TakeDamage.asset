@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: TakeDamage
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Cyberpunk/StateBehaviour/TakeDamage/TakeDamage
+      Guid:
+        Value: 724440716078864803
+    Behaviours:
+    - Id:
+        Value: 1797554984816816501
+    - Id:
+        Value: 2730696385928934534
+  animatorState: {fileID: -1508987992188241347, guid: 5e1a4bc2cf848cc4e983d32be5117eaa,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: ca893690fb6830340b5213723cf3b6f0, type: 2}
+  - {fileID: 11400000, guid: 2ced88d34f9909f44816c0c80dcf3a56, type: 2}
+  nameList:
+  - TakeDamage_AudioPlayTriggerAsset
+  - TakeDamage_AudioPlayTriggerAsset 1

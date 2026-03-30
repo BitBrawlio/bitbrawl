@@ -1,0 +1,34 @@
+signal OnLightAttackInputPerformed(entity_ref entity);
+
+signal OnHeavyAttackInputPerformed(entity_ref entity);
+
+signal OnAttackRecovery(entity_ref entity);
+
+component ComboCounter
+{
+    int Count;
+} 
+
+component ComboTimer
+{
+    FP Timer;
+}
+
+component NextRegularAttack
+{
+    AssetRefAttackAction ActionAsset;
+}
+
+component RegularAttack
+{
+    AssetRefAttackAction ActionAsset;
+    FP CurTime;
+    FP TotalDuration;
+    list<entity_ref> OpponentsId;
+    bool Recovery;
+}
+
+component LatestAttackData
+{
+   int LatestHitNumber;
+}

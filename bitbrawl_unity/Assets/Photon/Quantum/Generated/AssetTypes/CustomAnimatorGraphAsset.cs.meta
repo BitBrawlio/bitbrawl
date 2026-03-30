@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:bitbrawl_unity/Assets/Photon/Quantum/Generated/AssetTypes/CustomAnimatorGraphAsset.cs.meta
+guid: b1ee58d1c7d5dcc40a58f5c4a31f8e5a
+========
+guid: f11aeadc926aad14bbf18c7aa81b8e61
+>>>>>>>> master:bitbrawl_unity/Assets/Photon/Quantum/Generated/AssetTypes/EntityComponentCanGrabbing.cs.meta
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

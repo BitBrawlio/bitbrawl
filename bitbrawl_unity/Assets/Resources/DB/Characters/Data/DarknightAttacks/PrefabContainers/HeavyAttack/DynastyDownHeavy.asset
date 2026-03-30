@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af0b4e8611972504fa0c503ed4050990, type: 3}
+  m_Name: DynastyDownHeavy
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/DarknightAttacks/PrefabContainers/HeavyAttack/DynastyDownHeavy
+      Guid:
+        Value: 773086967709617755
+    Offset:
+      X:
+        RawValue: 6553
+      Y:
+        RawValue: -98304
+    Rotation:
+      X:
+        RawValue: 5242880
+      Y:
+        RawValue: 0
+      Z:
+        RawValue: -8519680
+    Delay:
+      RawValue: 19660
+    Lifetime:
+      RawValue: 65536
+  Prefab: {fileID: 1226274352160944, guid: 913a09d8ffd45584297c742ddb8dfb57, type: 3}

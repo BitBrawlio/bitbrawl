@@ -1,0 +1,494 @@
+Big Foot.png
+size:2036,2003
+filter:Linear,Linear
+pma:true
+scale:0.7
+Back_LeftArmSkin
+bounds:1631,557,200,341
+rotate:90
+Back_LeftCalfSkin
+bounds:528,1416,172,400
+rotate:90
+Back_LeftFeetSkin
+bounds:1712,1522,284,169
+Back_LeftForearmSkin
+bounds:1678,1864,137,203
+rotate:90
+Back_LeftForearmsuit
+bounds:230,1249,188,265
+rotate:90
+Back_LeftHandSkin
+bounds:1277,1724,153,173
+rotate:90
+Back_LeftThighSkin
+bounds:309,474,195,416
+rotate:90
+Back_RightArmSkin
+bounds:1119,1366,172,325
+rotate:90
+Back_RightArmsuit
+bounds:1387,133,225,345
+rotate:90
+Back_RightCalfSkin
+bounds:247,1611,153,376
+rotate:90
+Back_RightFeetSkin
+bounds:239,1439,287,170
+Back_RightForearmSkin
+bounds:990,1583,167,247
+rotate:90
+Back_RightForearmsuit
+bounds:1446,1345,193,211
+rotate:90
+Back_RightHandSkin
+bounds:1801,1693,163,171
+rotate:90
+Back_RightThighSkin
+bounds:2,1066,181,475
+rotate:90
+Back_pipe
+bounds:1252,975,510,182
+Side_Left feetskin
+bounds:1260,1162,312,181
+Side_LeftArmSkin
+bounds:2,876,188,349
+rotate:90
+Side_LeftCalfSkin
+bounds:1659,1342,178,375
+rotate:90
+Side_LeftForearmSkin
+bounds:1061,372,215,277
+rotate:90
+Side_LeftForearmsuit
+bounds:1784,332,223,243
+rotate:90
+Side_LeftHandSkin
+bounds:1883,1858,148,143
+Side_LeftThighSkin
+bounds:1340,360,195,442
+rotate:90
+Side_PelvisSkin
+bounds:1734,100,230,239
+rotate:90
+Side_Right armSkin
+bounds:2,681,193,349
+rotate:90
+Side_Right armsuit
+bounds:2,38,228,375
+rotate:90
+Side_RightCalfSkin
+bounds:1574,1159,181,396
+rotate:90
+Side_RightForearmSkin
+bounds:1682,759,192,291
+rotate:90
+Side_RightForearmsuit
+bounds:1397,569,214,232
+rotate:90
+Side_RightThighSkin
+bounds:849,803,191,396
+rotate:90
+Side_RightfeetSkin
+bounds:928,1184,330,180
+Side_jellybean
+bounds:272,1766,137,503
+rotate:90
+Side_pipe
+bounds:353,864,494,183
+Side_right_handskin
+bounds:930,1395,186,187
+rotate:90
+front_HandSkin
+bounds:777,1755,145,172
+rotate:90
+front_Left armSkin
+bounds:774,608,193,286
+rotate:90
+front_Left calfSkin
+bounds:1452,1710,152,347
+rotate:90
+front_Left feetskin
+bounds:1431,1540,279,168
+front_Left forearmSkin
+bounds:2,1643,165,243
+offsets:0,1,165,244
+rotate:90
+front_Left forearmsuit
+bounds:1764,953,204,260
+rotate:90
+front_Right arm_Skin
+bounds:951,1752,148,324
+rotate:90
+front_Right arm_suit
+bounds:881,996,186,369
+rotate:90
+front_Right calf Skin
+bounds:625,1590,160,363
+rotate:90
+front_Right feetskin
+bounds:2,479,305,200
+front_Right forearm_Skin
+bounds:2,1810,137,268
+offsets:0,0,137,269
+rotate:90
+front_Right forearm_suit
+bounds:2,1272,197,226
+rotate:90
+front_Right hand_skin
+bounds:1239,1545,190,177
+front_Right thighSkin
+bounds:497,1235,179,429
+rotate:90
+fxGrp/stunFx/txLine
+bounds:306,1905,481,96
+offsets:11,12,502,124
+fxGrp/stunFx/txStar0
+bounds:1341,1879,126,122
+offsets:7,9,140,140
+granade expl/expl_05_22
+bounds:2,1955,46,166
+offsets:506,179,595,560
+rotate:90
+ground shot/ground_explosion_00
+bounds:379,2,252,287
+offsets:38,8,350,368
+rotate:90
+plasma shot/plazma_0001
+bounds:1469,1869,132,207
+offsets:0,100,229,419
+rotate:90
+plasma shot/plazma_0002
+bounds:2,1471,170,235
+offsets:2,89,229,419
+rotate:90
+plasma shot/plazma_0003
+bounds:384,256,216,293
+offsets:9,55,229,419
+rotate:90
+plasma shot/plazma_0004
+bounds:727,398,208,332
+offsets:21,40,229,419
+rotate:90
+plasma shot/plazma_0005
+bounds:1042,150,208,343
+offsets:21,32,229,419
+rotate:90
+plasma shot/plazma_0006
+bounds:679,189,207,361
+offsets:22,24,229,419
+rotate:90
+plasma shot/plazma_0007
+bounds:2,268,204,380
+offsets:25,16,229,419
+rotate:90
+plasma shot/plazma_0008
+bounds:479,1049,184,400
+offsets:26,8,229,419
+rotate:90
+plasma shot/plazma_0009
+bounds:353,671,191,419
+offsets:25,0,229,419
+rotate:90
+plasma shot/plazma_0010
+bounds:1062,589,194,333
+offsets:28,57,229,419
+rotate:90
+smash/ef_19_0005
+bounds:789,1902,550,99
+offsets:36,179,626,298
+txExFrame
+bounds:170,1949,134,52
+offsets:7,2,147,56
+uzi fx/uzi 2_00006
+bounds:1247,785,433,188
+offsets:359,222,902,682
+
+Big Foot_2.png
+size:2048,2023
+filter:Linear,Linear
+pma:true
+scale:0.7
+Back_TorsoSkin
+bounds:1646,607,400,687
+Back_TorsoSuit
+bounds:703,315,456,732
+Side_TorsoSkin
+bounds:623,2,311,763
+rotate:90
+Side_TorsoSuit
+bounds:1670,1320,370,701
+front_Right thighSuit
+bounds:1388,89,256,426
+granade expl/expl_05_17
+bounds:1646,134,400,471
+offsets:125,8,595,560
+granade_launch_expl
+bounds:2,1049,989,972
+muzzle flash/ef_7_00002
+bounds:2,25,619,295
+offsets:99,68,857,435
+slash/fx_Slash9_02
+bounds:2,322,699,725
+offsets:50,9,770,770
+slash/fx_Slash9_03
+bounds:993,1296,675,725
+offsets:74,9,770,770
+uzi fx/uzi 2_00000
+bounds:1161,517,777,483
+offsets:44,74,902,682
+rotate:90
+
+Big Foot_3.png
+size:2048,1879
+filter:Linear,Linear
+pma:true
+scale:0.7
+Back_LeftArmsuit
+bounds:1673,1401,242,373
+rotate:90
+Back_LeftCalfsuit
+bounds:2,1168,242,323
+rotate:90
+Back_PelvisSkin
+bounds:1586,1139,330,260
+Back_RightCalfsuit
+bounds:1587,1645,232,316
+rotate:90
+Back_RightThighSuit
+bounds:2,918,248,498
+rotate:90
+Side_LeftArmsuit
+bounds:327,1168,242,372
+rotate:90
+Side_LeftThighSuit
+bounds:2,112,275,454
+rotate:90
+Side_RightThighSuit
+bounds:1085,61,275,404
+rotate:90
+front_Left arm Suit
+bounds:1276,1155,245,308
+rotate:90
+front_Left calfsuit
+bounds:2,1412,232,380
+rotate:90
+front_Left thighSkin
+bounds:2,1646,231,465
+rotate:90
+front_Left thighSuit
+bounds:307,648,257,515
+rotate:90
+front_PelvisSkin
+bounds:1760,282,324,283
+rotate:90
+front_Right calf suit
+bounds:1295,1402,241,376
+rotate:90
+front_pipe
+bounds:1074,890,304,263
+granade
+bounds:2,649,267,303
+offsets:0,0,267,304
+rotate:90
+ground shot/ground_explosion_01
+bounds:1474,608,273,301
+offsets:29,24,350,368
+rotate:90
+ground shot/ground_explosion_04
+bounds:384,1412,331,232
+offsets:13,114,350,368
+muzzle flash/ef_7_00000
+bounds:577,364,597,258
+offsets:177,88,857,435
+muzzle flash/ef_7_00003
+bounds:1491,2,491,278
+offsets:94,83,857,435
+slash/fx_Slash9_01
+bounds:824,624,257,648
+offsets:496,95,770,770
+rotate:90
+smash/ef_19_0000
+bounds:469,1646,550,231
+offsets:20,30,626,298
+smash/ef_19_0001
+bounds:2,389,573,257
+offsets:16,20,626,298
+smash/ef_19_0002
+bounds:1176,338,582,268
+offsets:16,14,626,298
+smash/ef_19_0003
+bounds:502,907,570,249
+offsets:36,18,626,298
+smash/ef_19_0004
+bounds:717,1404,576,240
+offsets:33,31,626,298
+uzi fx/uzi 2_00002
+bounds:458,90,625,272
+offsets:175,196,902,682
+uzi fx/uzi 2_00003
+bounds:1021,1646,564,231
+offsets:234,206,902,682
+uzi fx/uzi 2_00004
+bounds:1380,883,584,254
+offsets:212,210,902,682
+uzi fx/uzi 2_00007
+bounds:701,1158,573,244
+offsets:218,215,902,682
+
+Big Foot_4.png
+size:2039,1738
+filter:Linear,Linear
+pma:true
+scale:0.7
+Back_LeftThighSuit
+bounds:1112,1148,305,454
+rotate:90
+Back_Pelvissuit
+bounds:1329,1455,372,281
+Side_LeftCalfSuit
+bounds:361,855,310,371
+rotate:90
+Side_PelvisSuit
+bounds:2,865,357,309
+Side_RightCalfSuit
+bounds:734,846,310,371
+rotate:90
+front_Head
+bounds:362,477,367,407
+rotate:90
+front_Pelvissuit
+bounds:1107,818,369,328
+fxGrp/stunFx/txGlow1
+bounds:2,495,358,358
+granade expl/expl_05_01
+bounds:1703,1451,334,285
+offsets:79,140,595,560
+granade expl/expl_05_02
+bounds:1478,795,366,346
+offsets:67,122,595,560
+granade expl/expl_05_03
+bounds:2,90,401,385
+offsets:56,102,595,560
+granade expl/expl_05_14
+bounds:771,441,375,457
+offsets:136,24,595,560
+rotate:90
+granade expl/expl_05_15
+bounds:1230,411,382,470
+offsets:133,16,595,560
+rotate:90
+granade expl/expl_05_16
+bounds:405,48,391,471
+offsets:128,12,595,560
+rotate:90
+granade expl/expl_05_18
+bounds:1419,2,407,470
+offsets:123,2,595,560
+rotate:90
+granade_launch
+bounds:490,1167,291,298
+rotate:90
+ground shot/ground_explosion_02
+bounds:1568,1143,306,307
+offsets:20,29,350,368
+rotate:90
+ground shot/ground_explosion_03
+bounds:790,1158,320,300
+offsets:13,36,350,368
+muzzle flash/ef_7_00001
+bounds:708,1460,619,276
+offsets:122,76,857,435
+slash/fx_Slash9_02_04
+bounds:878,15,539,394
+offsets:203,10,770,770
+uzi fx/uzi 2_00001
+bounds:2,1463,704,273
+offsets:95,193,902,682
+uzi fx/uzi 2_00005
+bounds:2,1176,486,285
+offsets:304,172,902,682
+
+Big Foot_5.png
+size:1970,1743
+filter:Linear,Linear
+pma:true
+scale:0.7
+Back_Head
+bounds:1435,1332,409,438
+rotate:90
+Side_Head
+bounds:1344,909,425,421
+front_TorsoSkin
+bounds:672,1339,402,761
+offsets:0,0,402,762
+rotate:90
+granade expl/expl_05_00
+bounds:1469,2,499,480
+offsets:46,28,595,560
+granade expl/expl_05_04
+bounds:914,917,428,420
+offsets:46,83,595,560
+granade expl/expl_05_05
+bounds:524,36,452,457
+offsets:35,59,595,560
+rotate:90
+granade expl/expl_05_06
+bounds:983,11,471,484
+offsets:25,45,595,560
+rotate:90
+granade expl/expl_05_10
+bounds:2,46,447,520
+offsets:79,40,595,560
+rotate:90
+granade expl/expl_05_11
+bounds:2,925,417,434
+offsets:79,38,595,560
+rotate:90
+granade expl/expl_05_12
+bounds:884,490,425,435
+offsets:75,35,595,560
+rotate:90
+granade expl/expl_05_13
+bounds:437,495,422,445
+offsets:82,31,595,560
+rotate:90
+granade expl/expl_05_19
+bounds:438,919,418,474
+offsets:119,2,595,560
+rotate:90
+granade expl/expl_05_20
+bounds:1321,484,423,463
+offsets:119,11,595,560
+rotate:90
+granade expl/expl_05_21
+bounds:2,497,426,433
+offsets:120,31,595,560
+rotate:90
+slash/fx_Slash9_04
+bounds:2,1344,668,397
+offsets:74,9,770,770
+
+Big Foot_6.png
+size:2013,1422
+filter:Linear,Linear
+pma:true
+scale:0.7
+front_Torsosuit
+bounds:2,653,481,767
+granade expl/expl_05_07
+bounds:1523,918,488,502
+offsets:17,38,595,560
+granade expl/expl_05_08
+bounds:1205,185,504,511
+offsets:10,38,595,560
+granade expl/expl_05_09
+bounds:689,178,514,518
+offsets:7,39,595,560
+slash/fx_Slash9_02_02
+bounds:1016,698,505,722
+offsets:240,12,770,770
+slash/fx_Slash9_02_03
+bounds:485,698,529,722
+offsets:217,12,770,770
+weapon
+bounds:2,2,685,649

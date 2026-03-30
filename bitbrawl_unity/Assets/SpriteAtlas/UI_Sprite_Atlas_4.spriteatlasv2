@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!612988286 &1
+SpriteAtlasAsset:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_MasterAtlas: {fileID: 0}
+  m_ImporterData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 4096
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 1
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: 04977d6c724cb0c4190b3ea33aa75eda, type: 3}
+    - {fileID: 2800000, guid: 52b832a8ac243d24991493053bd43ba9, type: 3}
+    - {fileID: 2800000, guid: 6e095875dd3f6704a9aa3d26c0d55896, type: 3}
+    - {fileID: 2800000, guid: e10ff892365f0244593d97b32c5adee8, type: 3}
+    - {fileID: 2800000, guid: 24e5828ac99180647acbe7ae13b59af5, type: 3}
+    - {fileID: 2800000, guid: ed8c15298de1535489ff65941a74ee05, type: 3}
+    - {fileID: 2800000, guid: e6e596204b61fa649a92ba6175a6506c, type: 3}
+    - {fileID: 21300000, guid: e6e596204b61fa649a92ba6175a6506c, type: 3}
+    - {fileID: 2800000, guid: 1f4ac378d9a831d47a6b327f48fe3bb7, type: 3}
+    - {fileID: 2800000, guid: 13df20703f4eb4e4890168bdcc46651a, type: 3}
+    - {fileID: 2800000, guid: a14a0076e25a8224d85858d221c72938, type: 3}
+    - {fileID: 2800000, guid: 9839aa414606ca74b9a5eda8dbb81288, type: 3}
+    - {fileID: 2800000, guid: 384b234a088005c438a1e51e5fcb1b2e, type: 3}
+    - {fileID: 2800000, guid: c755dea3c8fe5f1408819f9f6a399e21, type: 3}
+    - {fileID: 2800000, guid: 2dfcad86487db294ca46695c1f4797eb, type: 3}
+    - {fileID: 2800000, guid: 9848a0440372e93449d2c5f74a832ed2, type: 3}
+    - {fileID: 2800000, guid: b96c8fb6e37d09c48ad0b7f4eb46d7a6, type: 3}
+    - {fileID: 2800000, guid: 6ce8c9788a0f9b24882b9cb96b9f41f1, type: 3}
+    - {fileID: 2800000, guid: 194af14be6d5d5e47a89953ad48f6b4c, type: 3}
+    - {fileID: 2800000, guid: cba4fc840fefaef4a8ed289c7fc7d6b3, type: 3}
+    - {fileID: 2800000, guid: eda3216ec4143a3449e1fa1b2c1905e3, type: 3}
+    - {fileID: 2800000, guid: 80cdb7a1a109ef14381fd3892ba4c2b0, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 1
+    cachedData: {fileID: 0}
+  m_IsVariant: 0

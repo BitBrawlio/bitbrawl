@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: AirJump
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/MadLads/StateBehaviours/AirJump/AirJump
+      Guid:
+        Value: 1331037207790863165
+    Behaviours:
+    - Id:
+        Value: 2257020204059648971
+    - Id:
+        Value: 3413079766912688964
+  animatorState: {fileID: 1978809030981871303, guid: 8c470e6679733de4e8040054fe332a76,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: 45574e109b7064c46a349a5d79b3b75a, type: 2}
+  - {fileID: 11400000, guid: 5f0b2df390393d743bbb661a822f7e7a, type: 2}
+  nameList:
+  - AirJump_PrefabSpawnTriggerAsset
+  - AirJump_AudioPlayTriggerAsset

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d03c5dd422e4f04e9559cb9f1129886, type: 3}
+  m_Name: UIPopupInstaller
+  m_EditorClassIdentifier: 
+  _popups:
+  - {fileID: 4240797008037674135, guid: 5d125bccb49c8dc4bbe45976694db23f, type: 3}
+  - {fileID: 8847905176348386696, guid: d7a264ea2ce325d4e9b511bc7663853c, type: 3}
+  - {fileID: 8588602663972897536, guid: c4198cfd5d6fb8244a6789708aed7389, type: 3}
+  - {fileID: 346369768150448634, guid: 514d4b5e2fa89a04ab6e11995ab1e842, type: 3}
+  - {fileID: 8588602663972897536, guid: 7500febb9dafca049a7a0e41906d4ce3, type: 3}
+  - {fileID: 346369768150448634, guid: 185761de48ee1084c849b26233613fd7, type: 3}
+  - {fileID: 8614134912527940354, guid: db210c2fc4bd8ac42a4d739dd03f9150, type: 3}
+  - {fileID: 5327181192417199426, guid: 0a5a88ed1747b014baf214b0b14ccab2, type: 3}
+  - {fileID: 8346793995102269778, guid: ab57c34d409df16418df65d3562775bd, type: 3}

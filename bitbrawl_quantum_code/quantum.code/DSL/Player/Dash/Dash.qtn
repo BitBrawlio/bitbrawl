@@ -1,0 +1,12 @@
+component Dashing
+{
+    FPVector2 Direction;
+    FP Duration;
+}
+
+component DashCooldown
+{
+    FP Value;
+}
+
+signal OnDashInputPerformed(entity_ref entity);

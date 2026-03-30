@@ -1,0 +1,247 @@
+mayc.png
+size:2048,2048
+filter:Linear,Linear
+pma:true
+scale:0.75
+Back_Left upper arm
+bounds:396,1292,195,379
+offsets:1,1,197,381
+rotate:90
+Back_left calf
+bounds:2,1303,186,392
+rotate:90
+front_right calf
+bounds:2,1303,186,392
+rotate:90
+Back_left foot
+bounds:1702,1442,282,190
+offsets:0,0,282,191
+Back_left forearm
+bounds:1680,1813,153,273
+offsets:0,0,154,273
+rotate:90
+Side_left forearm
+bounds:1680,1813,153,273
+offsets:0,0,154,273
+rotate:90
+Back_left hand
+bounds:2,1082,219,300
+offsets:0,1,219,302
+rotate:90
+Back_left thigh
+bounds:1025,1015,232,487
+offsets:0,1,232,488
+rotate:90
+Back_pelvis
+bounds:1454,646,318,326
+offsets:1,0,319,326
+rotate:90
+Back_right arm
+bounds:777,1274,198,401
+offsets:1,1,200,402
+rotate:90
+Side_right arm
+bounds:777,1274,198,401
+offsets:1,1,200,402
+rotate:90
+Back_right foot
+bounds:1360,1449,340,183
+offsets:0,0,341,183
+Back_right forearm
+bounds:2,1517,187,258
+offsets:1,0,188,259
+rotate:90
+Back_right thigh
+bounds:489,730,284,461
+offsets:0,1,284,462
+rotate:90
+Side_Left upper arm
+bounds:883,1835,131,396
+offsets:0,1,131,397
+rotate:90
+Side_Pelvis
+bounds:2,478,305,343
+offsets:0,0,306,343
+rotate:90
+Side_left calf
+bounds:262,1491,181,396
+offsets:0,1,181,398
+rotate:90
+Side_left foot
+bounds:1208,1657,348,176
+offsets:0,1,348,178
+Side_left hand
+bounds:758,1016,256,265
+offsets:1,0,257,266
+rotate:90
+Side_right calf
+bounds:660,1489,181,345
+offsets:0,1,181,347
+rotate:90
+Side_right foot
+bounds:1007,1474,351,181
+offsets:1,1,353,182
+Side_right forearm
+bounds:277,1696,262,155
+offsets:0,1,263,157
+Side_right thigh
+bounds:2,785,259,485
+offsets:1,0,260,485
+rotate:90
+front_Left upper arm
+bounds:1281,1835,131,397
+rotate:90
+front_Pelvis
+bounds:849,412,306,338
+rotate:90
+front_left calf
+bounds:541,1674,159,405
+rotate:90
+front_left foot
+bounds:1558,1634,348,177
+front_left forearm
+bounds:2,1706,154,273
+rotate:90
+front_left hand
+bounds:1514,966,257,266
+rotate:90
+front_left thigh
+bounds:659,76,334,522
+rotate:90
+front_right arm
+bounds:1180,1249,198,399
+rotate:90
+front_right foot
+bounds:1581,1225,305,215
+front_right forearm
+bounds:948,1672,258,161
+front_right hand
+bounds:952,720,500,293
+front_right thigh
+bounds:304,1046,244,452
+rotate:90
+front_rightHand_2
+bounds:347,435,500,293
+fxGrp/slashEx/txDynastySlashEx_1
+bounds:1189,324,655,320
+fxGrp/slashEx/txDynastySlashEx_1_2
+bounds:2,113,655,320
+fxGrp/slash_9/ef_9_0000
+bounds:1183,2,320,587
+rotate:90
+fxGrp/slash_9_2/ef_9_0000
+bounds:1183,2,320,587
+rotate:90
+fxGrp/stunFx/txLine
+bounds:2,1862,515,104
+offsets:12,12,538,133
+fxGrp/stunFx/txStar0
+bounds:745,1836,136,130
+offsets:7,10,150,150
+hat
+bounds:1782,794,429,263
+rotate:90
+whip
+bounds:519,1853,224,113
+offsets:0,0,225,113
+
+mayc_2.png
+size:2048,2048
+filter:Linear,Linear
+pma:true
+scale:0.75
+Side_torso
+bounds:2,2,335,878
+rotate:90
+fxGrp/gunEx/tx_gunEx_mayc_1
+bounds:1491,1557,384,384
+fxGrp/gunEx/tx_gunEx_mayc_2
+bounds:1491,1171,384,384
+fxGrp/gunEx/tx_gunEx_mayc_3
+bounds:1491,785,384,384
+fxGrp/slashEx/txSlideEx_1
+bounds:2,1623,1487,318
+fxGrp/slashEx/txSlideEx_2
+bounds:2,1303,1487,318
+fxGrp/slashEx/txSlideEx_3
+bounds:2,983,1487,318
+fxGrp/slash_9/ef_9_0001
+bounds:2,661,320,587
+rotate:90
+fxGrp/slash_9_2/ef_9_0001
+bounds:2,661,320,587
+rotate:90
+fxGrp/slash_9/ef_9_0002
+bounds:591,661,320,587
+rotate:90
+fxGrp/slash_9/ef_9_0003
+bounds:1180,463,320,587
+rotate:90
+fxGrp/slash_9/ef_9_0004
+bounds:2,339,320,587
+rotate:90
+fxGrp/slash_9_2/ef_9_0004
+bounds:2,339,320,587
+rotate:90
+fxGrp/slash_9_2/ef_9_0002
+bounds:591,339,320,587
+rotate:90
+fxGrp/slash_9_2/ef_9_0003
+bounds:1180,141,320,587
+rotate:90
+
+mayc_3.png
+size:2048,2048
+filter:Linear,Linear
+pma:true
+scale:0.75
+Back_Head
+bounds:855,35,431,547
+offsets:0,0,431,548
+rotate:90
+Back_Torso
+bounds:2,45,421,851
+rotate:90
+front_Head
+bounds:1356,570,432,568
+rotate:90
+front_Head_nohat kopia
+bounds:1404,2,431,566
+front_Torso
+bounds:1387,1004,359,836
+fxGrp/spin/1
+bounds:2,468,675,675
+fxGrp/spin/2
+bounds:710,1165,675,675
+fxGrp/spin/2_1
+bounds:679,468,675,675
+ring
+bounds:2,1145,706,695
+offsets:23,28,750,750
+
+mayc_4.png
+size:2048,2048
+filter:Linear,Linear
+pma:true
+scale:0.75
+Side_Head
+bounds:679,1479,423,552
+offsets:1,0,425,552
+fxGrp/gunEx/tx_gunEx_mayc_4
+bounds:679,1093,384,384
+fxGrp/gunEx/tx_gunEx_mayc_5
+bounds:679,707,384,384
+fxGrp/gunEx/tx_gunEx_mayc_8
+bounds:679,707,384,384
+fxGrp/gunEx/tx_gunEx_mayc_6
+bounds:679,321,384,384
+fxGrp/gunEx/tx_gunEx_mayc_7
+bounds:1065,1093,384,384
+fxGrp/spin/2_2
+bounds:2,1356,675,675
+fxGrp/spin/2_3
+bounds:2,679,675,675
+fxGrp/spin/3
+bounds:2,2,675,675
+fxGrp/stunFx/txGlow1
+bounds:1104,1647,384,384

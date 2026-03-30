@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: kiara_Atlas
+  m_EditorClassIdentifier: 
+  atlasFile: {fileID: 4900000, guid: 7382777feac4b844581229c1f6f25ff2, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 436070e2971da784f8556dc18cb4c094, type: 2}
+  - {fileID: 2100000, guid: 504fbef658064394699c1dd33ac39a8e, type: 2}
+  - {fileID: 2100000, guid: 6b261845769d382489b263d5ccc0ef28, type: 2}
+  - {fileID: 2100000, guid: ac741e87b054c504fbb34763d029482e, type: 2}
+  - {fileID: 2100000, guid: a19da26ddf479974d999fb8758103e39, type: 2}

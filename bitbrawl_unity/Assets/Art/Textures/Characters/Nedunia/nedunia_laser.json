@@ -1,0 +1,189 @@
+{
+"skeleton": { "hash": "aBvDBURJuqw", "spine": "4.0.64", "fps": 60, "images": "F:/Nedunia/nedunia from  semisfot/Nedunia/images/", "audio": "F:/Nedunia/New Nedunia/" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "plasma/Plazma_01", "parent": "root", "x": -65.04, "y": 216.96 },
+	{ "name": "plasma_lenght_control", "parent": "plasma/Plazma_01", "x": 734.93, "y": 14.12, "color": "ce00ffff" },
+	{
+		"name": "electric 01/ef_14_01",
+		"parent": "root",
+		"rotation": 180,
+		"x": 34.67,
+		"y": 1913.76,
+		"scaleX": 4.6853,
+		"scaleY": 4.6853
+	}
+],
+"slots": [
+	{ "name": "plasma/Plazma_01", "bone": "plasma_lenght_control" },
+	{ "name": "electric 01/ef_14_01", "bone": "electric 01/ef_14_01", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"electric 01/ef_14_01": {
+				"electric 01/ef_14_01": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0.66779, 1, 0, 1, 0, 0, 0.70031, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 4, 0, 4, 5, 0, 4, 1, 3 ],
+					"vertices": [ 1, 3, 27.16, -244.49, 1, 1, 3, -142.93, -244.49, 1, 1, 2, 1636.43, 2828.21, 1, 1, 2, 1636.43, 429.33, 1, 1, 3, -126.29, 267.51, 1, 1, 3, 27.16, 267.51, 1 ],
+					"hull": 6,
+					"edges": [ 4, 6, 0, 10, 0, 2, 2, 4, 6, 8, 8, 10 ],
+					"width": 512,
+					"height": 512
+				},
+				"electric 01/ef_14_09": { "type": "linkedmesh", "path": "electric 01/ef_14_02", "parent": "electric 01/ef_14_01", "width": 512, "height": 512 },
+				"electric 01/ef_14_010": { "type": "linkedmesh", "path": "electric 01/ef_14_03", "parent": "electric 01/ef_14_01", "width": 512, "height": 512 },
+				"electric 01/ef_14_011": { "type": "linkedmesh", "path": "electric 01/ef_14_04", "parent": "electric 01/ef_14_01", "width": 512, "height": 512 },
+				"electric 01/ef_14_012": { "type": "linkedmesh", "path": "electric 01/ef_14_05", "parent": "electric 01/ef_14_01", "width": 512, "height": 512 },
+				"electric 01/ef_14_013": { "type": "linkedmesh", "path": "electric 01/ef_14_06", "parent": "electric 01/ef_14_01", "width": 512, "height": 512 },
+				"electric 01/ef_14_014": { "type": "linkedmesh", "path": "electric 01/ef_14_07", "parent": "electric 01/ef_14_01", "width": 512, "height": 512 },
+				"electric 01/ef_14_015": { "type": "linkedmesh", "path": "electric 01/ef_14_08", "parent": "electric 01/ef_14_01", "width": 512, "height": 512 }
+			},
+			"plasma/Plazma_01": {
+				"plasma/Plazma_01": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0.1557, 1, 0, 1, 0, 0, 0.15802, 0, 1, 0 ],
+					"triangles": [ 1, 4, 0, 4, 1, 3, 1, 2, 3, 4, 5, 0 ],
+					"vertices": [ 1, 2, 5.01, -390.12, 1, 1, 1, 64.49, -376, 1, 1, 1, -60.06, -376, 1, 1, 1, -60.06, 424, 1, 1, 1, 66.35, 424, 1, 1, 2, 5.01, 409.88, 1 ],
+					"hull": 6,
+					"edges": [ 4, 6, 0, 10, 6, 8, 8, 10, 0, 2, 2, 4, 8, 2 ],
+					"width": 800,
+					"height": 800
+				},
+				"plasma/Plazma_02": { "type": "linkedmesh", "parent": "plasma/Plazma_01", "width": 800, "height": 800 },
+				"plasma/Plazma_03": { "type": "linkedmesh", "parent": "plasma/Plazma_01", "width": 800, "height": 800 },
+				"plasma/Plazma_04": { "type": "linkedmesh", "parent": "plasma/Plazma_01", "width": 800, "height": 800 },
+				"plasma/Plazma_05": { "type": "linkedmesh", "parent": "plasma/Plazma_01", "width": 800, "height": 800 },
+				"plasma/Plazma_06": { "type": "linkedmesh", "parent": "plasma/Plazma_01", "width": 800, "height": 800 },
+				"plasma/Plazma_07": { "type": "linkedmesh", "parent": "plasma/Plazma_01", "width": 800, "height": 800 },
+				"plasma/Plazma_08": { "type": "linkedmesh", "parent": "plasma/Plazma_01", "width": 800, "height": 800 }
+			}
+		}
+	}
+],
+"animations": {
+	"**IdlePose": {},
+	"special_attack_ground_loop_laser": {
+		"slots": {
+			"electric 01/ef_14_01": {
+				"attachment": [
+					{ "name": "electric 01/ef_14_010" },
+					{ "time": 0.0167, "name": "electric 01/ef_14_013" },
+					{ "time": 0.0333, "name": "electric 01/ef_14_010" },
+					{ "time": 0.05, "name": "electric 01/ef_14_011" },
+					{ "time": 0.0667, "name": "electric 01/ef_14_012" },
+					{ "time": 0.0833, "name": "electric 01/ef_14_013" },
+					{ "time": 0.1, "name": "electric 01/ef_14_014" },
+					{ "time": 0.1167, "name": "electric 01/ef_14_010" },
+					{ "time": 0.1333, "name": "electric 01/ef_14_013" },
+					{ "time": 0.15, "name": "electric 01/ef_14_010" },
+					{ "time": 0.1667, "name": "electric 01/ef_14_011" },
+					{ "time": 0.1833, "name": "electric 01/ef_14_012" },
+					{ "time": 0.2, "name": "electric 01/ef_14_013" },
+					{ "time": 0.2167, "name": "electric 01/ef_14_014" },
+					{ "time": 0.2333, "name": "electric 01/ef_14_010" },
+					{ "time": 0.25, "name": "electric 01/ef_14_013" },
+					{ "time": 0.2667, "name": "electric 01/ef_14_010" },
+					{ "time": 0.2833, "name": "electric 01/ef_14_011" },
+					{ "time": 0.3, "name": "electric 01/ef_14_012" },
+					{ "time": 0.3167, "name": "electric 01/ef_14_013" },
+					{ "time": 0.3333, "name": "electric 01/ef_14_014" },
+					{ "time": 0.35, "name": "electric 01/ef_14_010" },
+					{ "time": 0.3667, "name": "electric 01/ef_14_013" },
+					{ "time": 0.3833, "name": "electric 01/ef_14_010" },
+					{ "time": 0.4, "name": "electric 01/ef_14_011" },
+					{ "time": 0.4167, "name": "electric 01/ef_14_012" },
+					{ "time": 0.4333, "name": "electric 01/ef_14_013" },
+					{ "time": 0.45, "name": "electric 01/ef_14_014" },
+					{ "time": 0.4667, "name": "electric 01/ef_14_010" },
+					{ "time": 0.4833, "name": "electric 01/ef_14_013" },
+					{ "time": 0.5, "name": "electric 01/ef_14_010" },
+					{ "time": 0.5167, "name": "electric 01/ef_14_011" },
+					{ "time": 0.5333, "name": "electric 01/ef_14_012" },
+					{ "time": 0.55, "name": "electric 01/ef_14_013" },
+					{ "time": 0.5667, "name": "electric 01/ef_14_014" },
+					{ "time": 0.5833, "name": "electric 01/ef_14_010" },
+					{ "time": 0.6, "name": "electric 01/ef_14_013" },
+					{ "time": 0.6167, "name": "electric 01/ef_14_010" },
+					{ "time": 0.6333, "name": "electric 01/ef_14_011" },
+					{ "time": 0.65, "name": "electric 01/ef_14_012" },
+					{ "time": 0.6667, "name": "electric 01/ef_14_013" },
+					{ "time": 0.6833, "name": "electric 01/ef_14_014" },
+					{ "time": 0.7, "name": "electric 01/ef_14_010" }
+				]
+			},
+			"plasma/Plazma_01": {
+				"attachment": [
+					{ "name": "plasma/Plazma_01" },
+					{ "time": 0.0167, "name": "plasma/Plazma_02" },
+					{ "time": 0.0333, "name": "plasma/Plazma_03" },
+					{ "time": 0.05, "name": "plasma/Plazma_04" },
+					{ "time": 0.0667, "name": "plasma/Plazma_05" },
+					{ "time": 0.0833, "name": "plasma/Plazma_06" },
+					{ "time": 0.1, "name": "plasma/Plazma_07" },
+					{ "time": 0.1167, "name": "plasma/Plazma_08" },
+					{ "time": 0.1333, "name": "plasma/Plazma_01" },
+					{ "time": 0.1667, "name": "plasma/Plazma_02" },
+					{ "time": 0.1833, "name": "plasma/Plazma_03" },
+					{ "time": 0.2, "name": "plasma/Plazma_04" },
+					{ "time": 0.2167, "name": "plasma/Plazma_05" },
+					{ "time": 0.2333, "name": "plasma/Plazma_06" },
+					{ "time": 0.25, "name": "plasma/Plazma_07" },
+					{ "time": 0.2667, "name": "plasma/Plazma_08" },
+					{ "time": 0.2833, "name": "plasma/Plazma_01" },
+					{ "time": 0.3167, "name": "plasma/Plazma_02" },
+					{ "time": 0.3333, "name": "plasma/Plazma_03" },
+					{ "time": 0.35, "name": "plasma/Plazma_04" },
+					{ "time": 0.3667, "name": "plasma/Plazma_05" },
+					{ "time": 0.3833, "name": "plasma/Plazma_06" },
+					{ "time": 0.4, "name": "plasma/Plazma_07" },
+					{ "time": 0.4167, "name": "plasma/Plazma_08" },
+					{ "time": 0.4333, "name": "plasma/Plazma_01" },
+					{ "time": 0.4667, "name": "plasma/Plazma_02" },
+					{ "time": 0.4833, "name": "plasma/Plazma_03" },
+					{ "time": 0.5, "name": "plasma/Plazma_04" },
+					{ "time": 0.5167, "name": "plasma/Plazma_05" },
+					{ "time": 0.5333, "name": "plasma/Plazma_06" },
+					{ "time": 0.55, "name": "plasma/Plazma_07" },
+					{ "time": 0.5667, "name": "plasma/Plazma_08" },
+					{ "time": 0.5833, "name": "plasma/Plazma_01" },
+					{ "time": 0.6167, "name": "plasma/Plazma_02" },
+					{ "time": 0.6333, "name": "plasma/Plazma_03" },
+					{ "time": 0.65, "name": "plasma/Plazma_04" },
+					{ "time": 0.6667, "name": "plasma/Plazma_05" },
+					{ "time": 0.6833, "name": "plasma/Plazma_06" },
+					{ "time": 0.7, "name": "plasma/Plazma_02" }
+				]
+			}
+		},
+		"bones": {
+			"electric 01/ef_14_01": {
+				"translate": [
+					{ "x": -133.84, "y": -467.77 }
+				]
+			},
+			"plasma/Plazma_01": {
+				"translate": [
+					{ "x": -116.14, "y": 1260.15 }
+				],
+				"scale": [
+					{ "x": 5.826, "y": 2.488 }
+				]
+			}
+		},
+		"deform": {
+			"default": {
+				"electric 01/ef_14_01": {
+					"electric 01/ef_14_01": [
+						{
+							"vertices": [ 11.52507, 3.8399, 113.32448, 22.44016, -1716.6816, -2394.3496, -1733.1603, -969.3144, 74.41486, -32.40906, 18.82536, 10.64395 ]
+						}
+					]
+				}
+			}
+		}
+	}
+}
+}

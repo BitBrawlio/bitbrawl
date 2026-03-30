@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af0b4e8611972504fa0c503ed4050990, type: 3}
+  m_Name: Cyberpunk_DownHeavy
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/CyberpunkAttacks/PrefabContainers/HeavyAttacks/Cyberpunk_DownHeavy
+      Guid:
+        Value: 276865418738314684
+    Offset:
+      X:
+        RawValue: 0
+      Y:
+        RawValue: -98304
+    Rotation:
+      X:
+        RawValue: 4587520
+      Y:
+        RawValue: 0
+      Z:
+        RawValue: -3932160
+    Delay:
+      RawValue: 21626
+    Lifetime:
+      RawValue: 65536
+  Prefab: {fileID: 1226274352160944, guid: 45e080ed0ffa9f645817ed81c57d82be, type: 3}

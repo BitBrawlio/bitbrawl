@@ -1,0 +1,1 @@
+signal OnDashInputPerformed(entity_ref entity);

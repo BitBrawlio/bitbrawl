@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e2b1e06b87fcd04c84d536678639b92, type: 3}
+  m_Name: HeavyAttackUppercute
+  m_EditorClassIdentifier: 
+  _hitboxAsset: {fileID: 4900000, guid: fe2dee5cf7ba2e041a3c8deef8ec5a63, type: 3}
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/MadLadsAttacks/HeavyAttacks/HeavyAttackUppercute
+      Guid:
+        Value: 3971111297853566302
+    StateName: HeavyUppercut
+    Duration:
+      RawValue: 54591
+    ActionType: 1
+    AttackOrderNumber: 0
+    AdditionalTimeToContinueCombo:
+      RawValue: 13107
+    NormalizedTimeToRecovery:
+      RawValue: 16384
+    NormalizedTimeToRegisterNextAttackInCombo:
+      RawValue: 52428
+    HitEffects:
+      Damage: 12
+      StunDuration:
+        RawValue: 0
+    Knockback:
+      Enabled: 1
+      KnockbackDirection:
+        X:
+          RawValue: 19660
+        Y:
+          RawValue: 65536
+      KnockbackBase:
+        RawValue: 2621440
+      KnockbackScale:
+        RawValue: 124518
+    Hitboxes:
+      Hitboxes:
+      - FromTime:
+          RawValue: 23095
+        ToTime:
+          RawValue: 27068
+        Data:
+          Center:
+            X:
+              RawValue: 115833
+            Y:
+              RawValue: 8583
+          Size:
+            X:
+              RawValue: 268042
+            Y:
+              RawValue: 128870
+    Modifiers:
+    - Type: 2
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    - Type: 4
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    - Type: 5
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    - Type: 3
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    - Type: 7
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    RecoveryDisableModifiers: []
+    ConditionEnums: 0300000002000000
+    AttackVelocity:
+      X:
+        Curve:
+          Samples: []
+          PreWrapMode: 0
+          PostWrapMode: 0
+          StartTime:
+            RawValue: 0
+          EndTime:
+            RawValue: 65536
+          Resolution: 32
+          OriginalPreWrapMode: 0
+          OriginalPostWrapMode: 0
+          Keys: []
+        Multiplier:
+          RawValue: 0
+      Y:
+        Curve:
+          Samples: []
+          PreWrapMode: 0
+          PostWrapMode: 0
+          StartTime:
+            RawValue: 0
+          EndTime:
+            RawValue: 65536
+          Resolution: 32
+          OriginalPreWrapMode: 0
+          OriginalPostWrapMode: 0
+          Keys: []
+        Multiplier:
+          RawValue: 0

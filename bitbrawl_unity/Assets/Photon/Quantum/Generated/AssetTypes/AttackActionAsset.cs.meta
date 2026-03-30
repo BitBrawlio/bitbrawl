@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:bitbrawl_unity/Assets/Photon/Quantum/Generated/AssetTypes/AttackActionAsset.cs.meta
+guid: 3e2b1e06b87fcd04c84d536678639b92
+========
+guid: 9ce5c45d13f616648bd0827d7a305838
+>>>>>>>> master:bitbrawl_unity/Assets/Photon/Quantum/Generated/AssetTypes/EntityComponentAirJumpsCount.cs.meta
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

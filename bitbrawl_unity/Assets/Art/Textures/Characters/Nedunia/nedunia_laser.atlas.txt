@@ -1,0 +1,37 @@
+nedunia_laser.png
+size:2048,2048
+filter:Linear,Linear
+pma:true
+scale:0.7
+electric 01/ef_14_01
+bounds:2,2,358,358
+electric 01/ef_14_02
+bounds:1688,1688,358,358
+electric 01/ef_14_03
+bounds:362,2,358,358
+electric 01/ef_14_04
+bounds:1688,1328,358,358
+electric 01/ef_14_05
+bounds:722,2,358,358
+electric 01/ef_14_06
+bounds:1688,968,358,358
+electric 01/ef_14_07
+bounds:1082,2,358,358
+electric 01/ef_14_08
+bounds:1688,608,358,358
+plasma/Plazma_01
+bounds:2,1486,560,560
+plasma/Plazma_02
+bounds:2,924,560,560
+plasma/Plazma_03
+bounds:564,1486,560,560
+plasma/Plazma_04
+bounds:2,362,560,560
+plasma/Plazma_05
+bounds:564,924,560,560
+plasma/Plazma_06
+bounds:1126,1486,560,560
+plasma/Plazma_07
+bounds:564,362,560,560
+plasma/Plazma_08
+bounds:1126,924,560,560

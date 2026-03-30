@@ -1,0 +1,4 @@
+﻿component SelectedCharacter
+{
+    int ID;
+}

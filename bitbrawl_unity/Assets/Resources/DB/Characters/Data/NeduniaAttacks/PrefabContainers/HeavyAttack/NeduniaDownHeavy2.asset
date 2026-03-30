@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af0b4e8611972504fa0c503ed4050990, type: 3}
+  m_Name: NeduniaDownHeavy2
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/NeduniaAttacks/PrefabContainers/HeavyAttack/NeduniaDownHeavy2
+      Guid:
+        Value: 4479253872902279598
+    Offset:
+      X:
+        RawValue: 147456
+      Y:
+        RawValue: -117964
+    Rotation:
+      X:
+        RawValue: 655360
+      Y:
+        RawValue: 0
+      Z:
+        RawValue: 0
+    Delay:
+      RawValue: 32768
+    Lifetime:
+      RawValue: 65536
+  Prefab: {fileID: 1529159316613494, guid: affdb73a7a56e7342a48b535c546e42b, type: 3}

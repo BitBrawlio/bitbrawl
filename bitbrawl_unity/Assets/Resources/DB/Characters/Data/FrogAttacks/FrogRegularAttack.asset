@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae194978b81d6c942a6bba591ab2af17, type: 3}
+  m_Name: FrogRegularAttack
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/FrogAttacks/FrogRegularAttack
+      Guid:
+        Value: 1053585755531660206
+    Bundles:
+    - Name: Light-> Light-> Light
+      Containers:
+      - Actions:
+        - Id:
+            Value: 3799499488492557049
+      - Actions:
+        - Id:
+            Value: 982057366492062276
+      - Actions:
+        - Id:
+            Value: 1866619842056854489
+    - Name: Light->Heavy
+      Containers:
+      - Actions:
+        - Id:
+            Value: 3799499488492557049
+      - Actions:
+        - Id:
+            Value: 3453959267555907618
+        - Id:
+            Value: 4600323483237536482
+        - Id:
+            Value: 1484681317549558265
+    - Name: Light-> Light-> Heavy
+      Containers:
+      - Actions:
+        - Id:
+            Value: 3799499488492557049
+      - Actions:
+        - Id:
+            Value: 982057366492062276
+      - Actions:
+        - Id:
+            Value: 3453959267555907618
+        - Id:
+            Value: 4600323483237536482
+        - Id:
+            Value: 1484681317549558265
+    - Name: Light -> Light -> Light -> Heavy
+      Containers:
+      - Actions:
+        - Id:
+            Value: 3799499488492557049
+      - Actions:
+        - Id:
+            Value: 982057366492062276
+      - Actions:
+        - Id:
+            Value: 1866619842056854489
+      - Actions:
+        - Id:
+            Value: 3453959267555907618
+        - Id:
+            Value: 4600323483237536482
+        - Id:
+            Value: 1484681317549558265
+    - Name: HeavyGroup
+      Containers:
+      - Actions:
+        - Id:
+            Value: 3453959267555907618
+        - Id:
+            Value: 4600323483237536482
+        - Id:
+            Value: 1484681317549558265
+    - Name: AirGroup
+      Containers:
+      - Actions:
+        - Id:
+            Value: 4252547899876277510
+        - Id:
+            Value: 3568470951908162601
+        - Id:
+            Value: 763597952320701759

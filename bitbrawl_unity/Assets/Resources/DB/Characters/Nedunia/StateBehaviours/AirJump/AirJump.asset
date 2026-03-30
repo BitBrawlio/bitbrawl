@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: AirJump
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Nedunia/StateBehaviours/AirJump/AirJump
+      Guid:
+        Value: 4434420862069242416
+    Behaviours:
+    - Id:
+        Value: 4313694637381008621
+    - Id:
+        Value: 944779837472861467
+  animatorState: {fileID: 1978809030981871303, guid: f23cda11c1331f6489193c34cc3eca90,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: ebce125e3021d8f49b501786db7dd55a, type: 2}
+  - {fileID: 11400000, guid: 0080160c5f5409a4dae157073c5a398f, type: 2}
+  nameList:
+  - AirJump_PrefabSpawnTriggerAsset
+  - AirJump_AudioPlayTriggerAsset

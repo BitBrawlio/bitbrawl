@@ -1,0 +1,573 @@
+{
+"skeleton": {
+	"hash": "82Jh39uALOI",
+	"spine": "4.0.64",
+	"x": -940.27,
+	"y": -1028.54,
+	"width": 1904.5,
+	"height": 1629.88,
+	"images": "./images",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "AllBone", "parent": "root", "x": 40.58, "y": 46.89, "scaleX": 0.65, "scaleY": 0.65 },
+	{ "name": "PLATFORMS", "parent": "AllBone", "x": -59.41, "y": -480.81 },
+	{ "name": "platform 5 light", "parent": "PLATFORMS", "length": 210.43, "rotation": 90, "x": -951.16, "y": 1248.66 },
+	{ "name": "platform 4", "parent": "PLATFORMS", "length": 171.15, "rotation": 90, "x": 976.41, "y": 1259.89 },
+	{ "name": "platfrom 1", "parent": "PLATFORMS", "length": 415.26, "rotation": 90, "x": 44.89, "y": -277.68 },
+	{ "name": "platfrom 3", "parent": "PLATFORMS", "length": 224.46, "rotation": 90, "x": -942.75, "y": 628.59 },
+	{ "name": "platform 2", "parent": "PLATFORMS", "length": 216.06, "rotation": 90.74, "x": 965.18, "y": 659.45 }
+],
+"slots": [
+	{ "name": "platfrom 1", "bone": "platfrom 1", "attachment": "platfrom 1" },
+	{ "name": "Platforms 1 light", "bone": "platfrom 1", "attachment": "Platforms 1 light" },
+	{ "name": "platform 2", "bone": "platform 2", "attachment": "platform 2" },
+	{ "name": "platfrom 3", "bone": "platfrom 3", "attachment": "platfrom 3" },
+	{ "name": "platform 4", "bone": "platform 4", "attachment": "platform 4" },
+	{ "name": "platform 4 light", "bone": "platform 4", "attachment": "platform 4 light" },
+	{ "name": "platform 5", "bone": "platform 5 light", "attachment": "platform 5" },
+	{ "name": "platform 5 light", "bone": "platform 5 light", "attachment": "platform 5 light" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"platform 2": {
+				"platform 2": {
+					"type": "mesh",
+					"uvs": [ 1, 0.32386, 0.86341, 1, 0.84431, 1, 0.66396, 0.74995, 0.64487, 0.557, 0.51226, 0.53288, 0.40617, 1, 0.1399, 0.82632, 0.0476, 0, 1, 0 ],
+					"triangles": [ 5, 8, 9, 9, 4, 5, 0, 4, 9, 2, 3, 4, 7, 8, 5, 6, 7, 5, 0, 2, 4, 1, 2, 0 ],
+					"vertices": [ -13.18, -499.09, -197.26, -354.36, -197, -334.47, -125.8, -147.45, -72.49, -128.25, -64.06, 9.83, -191.07, 122.04, -139.71, 398.85, 88.76, 492.07, 75.87, -500.25 ],
+					"hull": 10,
+					"edges": [ 16, 18, 16, 14, 14, 12, 12, 10, 10, 8, 8, 6, 6, 4, 2, 4, 0, 18, 2, 0 ],
+					"width": 521,
+					"height": 138
+				}
+			},
+			"platform 4": {
+				"platform 4": {
+					"type": "mesh",
+					"uvs": [ 1, 0.23187, 0.89196, 0.68827, 0.74398, 0.55049, 0.66447, 1, 0.51648, 1, 0.49219, 0.64522, 0.08247, 0.84328, 0, 0.54619, 0, 0, 1, 0 ],
+					"triangles": [ 2, 8, 9, 7, 8, 6, 2, 9, 1, 2, 5, 8, 0, 1, 9, 5, 6, 8, 3, 4, 5, 2, 3, 5 ],
+					"vertices": [ 16.65, -484, -96.08, -379.96, -62.05, -237.45, -173.08, -160.88, -173.08, -18.37, -85.45, 5.03, -134.37, 399.58, -60.99, 479, 73.92, 479, 73.92, -484 ],
+					"hull": 10,
+					"edges": [ 16, 18, 14, 16, 14, 12, 12, 10, 10, 8, 6, 8, 6, 4, 4, 2, 0, 18, 2, 0 ],
+					"width": 482,
+					"height": 124
+				}
+			},
+			"platform 4 light": {
+				"platform 4 light": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ -173.35, -484.04, -173.35, 90.96, 73.65, 90.96, 73.65, -484.04 ],
+					"hull": 4,
+					"edges": [ 0, 2, 2, 4, 4, 6, 0, 6 ],
+					"width": 288,
+					"height": 124
+				}
+			},
+			"platform 5": {
+				"platform 5": {
+					"type": "mesh",
+					"uvs": [ 1, 0.08553, 0.77784, 0.61697, 0, 0.54464, 0, 0, 1, 0 ],
+					"triangles": [ 1, 3, 4, 1, 2, 3, 4, 0, 1 ],
+					"vertices": [ 45.24, -571.57, -152.98, -342.3, -126.01, 460.43, 77.15, 460.43, 77.15, -571.57 ],
+					"hull": 5,
+					"edges": [ 6, 8, 4, 6, 4, 2, 0, 8, 2, 0 ],
+					"width": 516,
+					"height": 187
+				}
+			},
+			"platform 5 light": {
+				"platform 5 light": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ -92.85, -47.03, -92.85, 428.97, 77.15, 428.97, 77.15, -47.03 ],
+					"hull": 4,
+					"edges": [ 0, 2, 2, 4, 4, 6, 0, 6 ],
+					"width": 238,
+					"height": 85
+				}
+			},
+			"Platforms 1 light": {
+				"Platforms 1 light": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ -433.16, -159.37, -433.16, 1142.63, 377.84, 1142.63, 377.84, -159.37 ],
+					"hull": 4,
+					"edges": [ 0, 2, 2, 4, 4, 6, 0, 6 ],
+					"width": 651,
+					"height": 406
+				}
+			},
+			"platfrom 1": {
+				"platfrom 1": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ -896.01, -1435.52, -896.01, 1494.48, 383.99, 1494.48, 383.99, -1435.52 ],
+					"hull": 4,
+					"edges": [ 0, 2, 2, 4, 4, 6, 0, 6 ],
+					"width": 1465,
+					"height": 640
+				}
+			},
+			"platfrom 3": {
+				"platfrom 3": {
+					"type": "mesh",
+					"uvs": [ 1, 0.53904, 0.55455, 0.85351, 0.47527, 0.43295, 0.30574, 0.74363, 0, 0.57692, 0, 0, 1, 0 ],
+					"triangles": [ 2, 5, 6, 1, 2, 6, 3, 4, 5, 2, 3, 5, 0, 1, 6 ],
+					"vertices": [ -75.88, -505.15, -173.36, -76.19, -42.99, 0.16, -139.3, 163.42, -87.62, 457.85, 91.22, 457.85, 91.22, -505.15 ],
+					"hull": 7,
+					"edges": [ 10, 12, 8, 10, 8, 6, 6, 4, 4, 2, 0, 12, 2, 0 ],
+					"width": 482,
+					"height": 155
+				}
+			}
+		}
+	}
+],
+"animations": {
+	"Platform_01": {
+		"slots": {
+			"platform 2": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platform 4": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platform 4 light": {
+				"rgba": [
+					{ "color": "ffffff46" },
+					{ "time": 0.9333, "color": "ffffffe9" },
+					{ "time": 2.2667, "color": "ffffff0e" },
+					{ "time": 2.6667, "color": "ffffff00" },
+					{ "time": 4, "color": "ffffffe9" },
+					{ "time": 5.3333, "color": "ffffff0e" },
+					{ "time": 5.5333, "color": "ffffffa1" },
+					{ "time": 5.6333, "color": "ffffff3e" },
+					{ "time": 5.9, "color": "ffffffc3" },
+					{ "time": 6.5333, "color": "ffffff00" },
+					{ "time": 7.2667, "color": "ffffff56" },
+					{ "time": 8.2667, "color": "ffffff00" },
+					{ "time": 8.6667, "color": "ffffff46" }
+				],
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platform 5": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platform 5 light": {
+				"rgba": [
+					{ "color": "ffffffa7" },
+					{ "time": 0.9333, "color": "ffffff0e" },
+					{ "time": 1.3333, "color": "ffffff00" },
+					{ "time": 2.6667, "color": "ffffffe9" },
+					{ "time": 4, "color": "ffffff0e" },
+					{ "time": 4.2, "color": "ffffffa1" },
+					{ "time": 4.3, "color": "ffffff3e" },
+					{ "time": 4.5667, "color": "ffffffc3" },
+					{ "time": 5.2, "color": "ffffff00" },
+					{ "time": 5.9333, "color": "ffffff56" },
+					{ "time": 6.9333, "color": "ffffff00" },
+					{ "time": 8.2667, "color": "ffffffe9" },
+					{ "time": 8.6667, "color": "ffffffa7" }
+				],
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"Platforms 1 light": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 1.3333, "color": "ffffffe9" },
+					{ "time": 2.6667, "color": "ffffff0e" },
+					{ "time": 2.8667, "color": "ffffffa1" },
+					{ "time": 2.9667, "color": "ffffff3e" },
+					{ "time": 3.2333, "color": "ffffffc3" },
+					{ "time": 3.8667, "color": "ffffff00" },
+					{ "time": 4.6, "color": "ffffff56" },
+					{ "time": 5.6, "color": "ffffff00" },
+					{ "time": 6.9333, "color": "ffffffe9" },
+					{ "time": 8.2667, "color": "ffffff0e" }
+				]
+			},
+			"platfrom 3": {
+				"attachment": [
+					{ "name": null }
+				]
+			}
+		},
+		"bones": {
+			"platfrom 1": {
+				"translate": [
+					{ "x": -47.91, "y": 686.35 }
+				]
+			}
+		}
+	},
+	"Platform_02": {
+		"slots": {
+			"platform 4": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platform 4 light": {
+				"rgba": [
+					{ "color": "ffffff46" },
+					{ "time": 0.9333, "color": "ffffffe9" },
+					{ "time": 2.2667, "color": "ffffff0e" },
+					{ "time": 2.6667, "color": "ffffff00" },
+					{ "time": 4, "color": "ffffffe9" },
+					{ "time": 5.3333, "color": "ffffff0e" },
+					{ "time": 5.5333, "color": "ffffffa1" },
+					{ "time": 5.6333, "color": "ffffff3e" },
+					{ "time": 5.9, "color": "ffffffc3" },
+					{ "time": 6.5333, "color": "ffffff00" },
+					{ "time": 7.2667, "color": "ffffff56" },
+					{ "time": 8.2667, "color": "ffffff00" },
+					{ "time": 8.6667, "color": "ffffff46" }
+				],
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platform 5": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platform 5 light": {
+				"rgba": [
+					{ "color": "ffffffa7" },
+					{ "time": 0.9333, "color": "ffffff0e" },
+					{ "time": 1.3333, "color": "ffffff00" },
+					{ "time": 2.6667, "color": "ffffffe9" },
+					{ "time": 4, "color": "ffffff0e" },
+					{ "time": 4.2, "color": "ffffffa1" },
+					{ "time": 4.3, "color": "ffffff3e" },
+					{ "time": 4.5667, "color": "ffffffc3" },
+					{ "time": 5.2, "color": "ffffff00" },
+					{ "time": 5.9333, "color": "ffffff56" },
+					{ "time": 6.9333, "color": "ffffff00" },
+					{ "time": 8.2667, "color": "ffffffe9" },
+					{ "time": 8.6667, "color": "ffffffa7" }
+				],
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"Platforms 1 light": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 1.3333, "color": "ffffffe9" },
+					{ "time": 2.6667, "color": "ffffff0e" },
+					{ "time": 2.8667, "color": "ffffffa1" },
+					{ "time": 2.9667, "color": "ffffff3e" },
+					{ "time": 3.2333, "color": "ffffffc3" },
+					{ "time": 3.8667, "color": "ffffff00" },
+					{ "time": 4.6, "color": "ffffff56" },
+					{ "time": 5.6, "color": "ffffff00" },
+					{ "time": 6.9333, "color": "ffffffe9" },
+					{ "time": 8.2667, "color": "ffffff0e" }
+				],
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platfrom 1": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platfrom 3": {
+				"attachment": [
+					{ "name": null }
+				]
+			}
+		},
+		"bones": {
+			"platform 2": {
+				"translate": [
+					{ "x": -968.21, "y": -251.63 }
+				]
+			}
+		}
+	},
+	"Platform_03": {
+		"slots": {
+			"platform 2": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platform 4": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platform 4 light": {
+				"rgba": [
+					{ "color": "ffffff46" },
+					{ "time": 0.9333, "color": "ffffffe9" },
+					{ "time": 2.2667, "color": "ffffff0e" },
+					{ "time": 2.6667, "color": "ffffff00" },
+					{ "time": 4, "color": "ffffffe9" },
+					{ "time": 5.3333, "color": "ffffff0e" },
+					{ "time": 5.5333, "color": "ffffffa1" },
+					{ "time": 5.6333, "color": "ffffff3e" },
+					{ "time": 5.9, "color": "ffffffc3" },
+					{ "time": 6.5333, "color": "ffffff00" },
+					{ "time": 7.2667, "color": "ffffff56" },
+					{ "time": 8.2667, "color": "ffffff00" },
+					{ "time": 8.6667, "color": "ffffff46" }
+				],
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platform 5": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platform 5 light": {
+				"rgba": [
+					{ "color": "ffffffa7" },
+					{ "time": 0.9333, "color": "ffffff0e" },
+					{ "time": 1.3333, "color": "ffffff00" },
+					{ "time": 2.6667, "color": "ffffffe9" },
+					{ "time": 4, "color": "ffffff0e" },
+					{ "time": 4.2, "color": "ffffffa1" },
+					{ "time": 4.3, "color": "ffffff3e" },
+					{ "time": 4.5667, "color": "ffffffc3" },
+					{ "time": 5.2, "color": "ffffff00" },
+					{ "time": 5.9333, "color": "ffffff56" },
+					{ "time": 6.9333, "color": "ffffff00" },
+					{ "time": 8.2667, "color": "ffffffe9" },
+					{ "time": 8.6667, "color": "ffffffa7" }
+				],
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"Platforms 1 light": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 1.3333, "color": "ffffffe9" },
+					{ "time": 2.6667, "color": "ffffff0e" },
+					{ "time": 2.8667, "color": "ffffffa1" },
+					{ "time": 2.9667, "color": "ffffff3e" },
+					{ "time": 3.2333, "color": "ffffffc3" },
+					{ "time": 3.8667, "color": "ffffff00" },
+					{ "time": 4.6, "color": "ffffff56" },
+					{ "time": 5.6, "color": "ffffff00" },
+					{ "time": 6.9333, "color": "ffffffe9" },
+					{ "time": 8.2667, "color": "ffffff0e" }
+				],
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platfrom 1": {
+				"attachment": [
+					{ "name": null }
+				]
+			}
+		},
+		"bones": {
+			"platfrom 3": {
+				"translate": [
+					{ "x": 939.73, "y": -232.75 }
+				]
+			}
+		}
+	},
+	"Platform_04": {
+		"slots": {
+			"platform 2": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platform 4 light": {
+				"rgba": [
+					{ "color": "ffffff46" },
+					{ "time": 0.9333, "color": "ffffffe9" },
+					{ "time": 2.2667, "color": "ffffff0e" },
+					{ "time": 2.6667, "color": "ffffff00" },
+					{ "time": 4, "color": "ffffffe9" },
+					{ "time": 5.3333, "color": "ffffff0e" },
+					{ "time": 5.5333, "color": "ffffffa1" },
+					{ "time": 5.6333, "color": "ffffff3e" },
+					{ "time": 5.9, "color": "ffffffc3" },
+					{ "time": 6.5333, "color": "ffffff00" },
+					{ "time": 7.2667, "color": "ffffff56" },
+					{ "time": 8.2667, "color": "ffffff00" },
+					{ "time": 8.6667, "color": "ffffff46" }
+				]
+			},
+			"platform 5": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platform 5 light": {
+				"rgba": [
+					{ "color": "ffffffa7" },
+					{ "time": 0.9333, "color": "ffffff0e" },
+					{ "time": 1.3333, "color": "ffffff00" },
+					{ "time": 2.6667, "color": "ffffffe9" },
+					{ "time": 4, "color": "ffffff0e" },
+					{ "time": 4.2, "color": "ffffffa1" },
+					{ "time": 4.3, "color": "ffffff3e" },
+					{ "time": 4.5667, "color": "ffffffc3" },
+					{ "time": 5.2, "color": "ffffff00" },
+					{ "time": 5.9333, "color": "ffffff56" },
+					{ "time": 6.9333, "color": "ffffff00" },
+					{ "time": 8.2667, "color": "ffffffe9" },
+					{ "time": 8.6667, "color": "ffffffa7" }
+				],
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"Platforms 1 light": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 1.3333, "color": "ffffffe9" },
+					{ "time": 2.6667, "color": "ffffff0e" },
+					{ "time": 2.8667, "color": "ffffffa1" },
+					{ "time": 2.9667, "color": "ffffff3e" },
+					{ "time": 3.2333, "color": "ffffffc3" },
+					{ "time": 3.8667, "color": "ffffff00" },
+					{ "time": 4.6, "color": "ffffff56" },
+					{ "time": 5.6, "color": "ffffff00" },
+					{ "time": 6.9333, "color": "ffffffe9" },
+					{ "time": 8.2667, "color": "ffffff0e" }
+				],
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platfrom 1": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platfrom 3": {
+				"attachment": [
+					{ "name": null }
+				]
+			}
+		},
+		"bones": {
+			"platform 4": {
+				"translate": [
+					{ "x": -967.45, "y": -839.24 }
+				]
+			}
+		}
+	},
+	"Platform_05": {
+		"slots": {
+			"platform 2": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platform 4": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platform 4 light": {
+				"rgba": [
+					{ "color": "ffffff46" },
+					{ "time": 0.9333, "color": "ffffffe9" },
+					{ "time": 2.2667, "color": "ffffff0e" },
+					{ "time": 2.6667, "color": "ffffff00" },
+					{ "time": 4, "color": "ffffffe9" },
+					{ "time": 5.3333, "color": "ffffff0e" },
+					{ "time": 5.5333, "color": "ffffffa1" },
+					{ "time": 5.6333, "color": "ffffff3e" },
+					{ "time": 5.9, "color": "ffffffc3" },
+					{ "time": 6.5333, "color": "ffffff00" },
+					{ "time": 7.2667, "color": "ffffff56" },
+					{ "time": 8.2667, "color": "ffffff00" },
+					{ "time": 8.6667, "color": "ffffff46" }
+				],
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platform 5 light": {
+				"rgba": [
+					{ "color": "ffffffa7" },
+					{ "time": 0.9333, "color": "ffffff0e" },
+					{ "time": 1.3333, "color": "ffffff00" },
+					{ "time": 2.6667, "color": "ffffffe9" },
+					{ "time": 4, "color": "ffffff0e" },
+					{ "time": 4.2, "color": "ffffffa1" },
+					{ "time": 4.3, "color": "ffffff3e" },
+					{ "time": 4.5667, "color": "ffffffc3" },
+					{ "time": 5.2, "color": "ffffff00" },
+					{ "time": 5.9333, "color": "ffffff56" },
+					{ "time": 6.9333, "color": "ffffff00" },
+					{ "time": 8.2667, "color": "ffffffe9" },
+					{ "time": 8.6667, "color": "ffffffa7" }
+				]
+			},
+			"Platforms 1 light": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 1.3333, "color": "ffffffe9" },
+					{ "time": 2.6667, "color": "ffffff0e" },
+					{ "time": 2.8667, "color": "ffffffa1" },
+					{ "time": 2.9667, "color": "ffffff3e" },
+					{ "time": 3.2333, "color": "ffffffc3" },
+					{ "time": 3.8667, "color": "ffffff00" },
+					{ "time": 4.6, "color": "ffffff56" },
+					{ "time": 5.6, "color": "ffffff00" },
+					{ "time": 6.9333, "color": "ffffffe9" },
+					{ "time": 8.2667, "color": "ffffff0e" }
+				],
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platfrom 1": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"platfrom 3": {
+				"attachment": [
+					{ "name": null }
+				]
+			}
+		},
+		"bones": {
+			"platform 5 light": {
+				"translate": [
+					{ "x": 932.74, "y": -840.85 }
+				]
+			}
+		}
+	}
+}
+}

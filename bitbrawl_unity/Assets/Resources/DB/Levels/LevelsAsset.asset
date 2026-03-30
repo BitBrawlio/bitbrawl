@@ -1,0 +1,476 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e283434eee0c72446909b321447514ef, type: 3}
+  m_Name: LevelsAsset
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Levels/LevelsAsset
+      Guid:
+        Value: 3106866718903125688
+    Levels:
+    - Name: PirateWorld
+      Map:
+        Id:
+          Value: 2823682537938570789
+      MapBounds:
+        Center:
+          X:
+            RawValue: 1310
+          Y:
+            RawValue: -9830
+        Extents:
+          X:
+            RawValue: 1278607
+          Y:
+            RawValue: 705822
+      MaxOrthoSize:
+        RawValue: 655360
+      SpawnDatas:
+      - Position:
+          X:
+            RawValue: -273066
+          Y:
+            RawValue: 39976
+        IsFaceRight: 1
+      - Position:
+          X:
+            RawValue: 273066
+          Y:
+            RawValue: 39976
+        IsFaceRight: 0
+      - Position:
+          X:
+            RawValue: -518389
+          Y:
+            RawValue: 39976
+        IsFaceRight: 1
+      - Position:
+          X:
+            RawValue: 518389
+          Y:
+            RawValue: 39976
+        IsFaceRight: 0
+      TwoVsTwoSpawnData:
+        TeamA:
+        - Position:
+            X:
+              RawValue: -273066
+            Y:
+              RawValue: 39976
+          IsFaceRight: 1
+        - Position:
+            X:
+              RawValue: -518389
+            Y:
+              RawValue: 39976
+          IsFaceRight: 1
+        TeamB:
+        - Position:
+            X:
+              RawValue: 273066
+            Y:
+              RawValue: 39976
+          IsFaceRight: 0
+        - Position:
+            X:
+              RawValue: 518389
+            Y:
+              RawValue: 39976
+          IsFaceRight: 0
+      Sfx:
+        Music:
+          Id:
+            Value: 544381823148961593
+        Ambience:
+          Id:
+            Value: 0
+    - Name: CyberCity
+      Map:
+        Id:
+          Value: 1569074755500972845
+      MapBounds:
+        Center:
+          X:
+            RawValue: 35693
+          Y:
+            RawValue: 46270
+        Extents:
+          X:
+            RawValue: 1673815
+          Y:
+            RawValue: 941502
+      MaxOrthoSize:
+        RawValue: 917504
+      SpawnDatas:
+      - Position:
+          X:
+            RawValue: -317849
+          Y:
+            RawValue: -55705
+        IsFaceRight: 1
+      - Position:
+          X:
+            RawValue: 317849
+          Y:
+            RawValue: -55705
+        IsFaceRight: 0
+      - Position:
+          X:
+            RawValue: -748421
+          Y:
+            RawValue: -55705
+        IsFaceRight: 1
+      - Position:
+          X:
+            RawValue: 748421
+          Y:
+            RawValue: -55705
+        IsFaceRight: 0
+      TwoVsTwoSpawnData:
+        TeamA:
+        - Position:
+            X:
+              RawValue: -317848
+            Y:
+              RawValue: -55704
+          IsFaceRight: 1
+        - Position:
+            X:
+              RawValue: -748421
+            Y:
+              RawValue: -55704
+          IsFaceRight: 1
+        TeamB:
+        - Position:
+            X:
+              RawValue: 317848
+            Y:
+              RawValue: -55704
+          IsFaceRight: 0
+        - Position:
+            X:
+              RawValue: 748421
+            Y:
+              RawValue: -55704
+          IsFaceRight: 0
+      Sfx:
+        Music:
+          Id:
+            Value: 3283859714419776166
+        Ambience:
+          Id:
+            Value: 0
+    - Name: Stadium
+      Map:
+        Id:
+          Value: 1681806328943245487
+      MapBounds:
+        Center:
+          X:
+            RawValue: 35693
+          Y:
+            RawValue: 46270
+        Extents:
+          X:
+            RawValue: 1673815
+          Y:
+            RawValue: 941502
+      MaxOrthoSize:
+        RawValue: 917504
+      SpawnDatas:
+      - Position:
+          X:
+            RawValue: -327680
+          Y:
+            RawValue: 14417
+        IsFaceRight: 1
+      - Position:
+          X:
+            RawValue: 327680
+          Y:
+            RawValue: 14417
+        IsFaceRight: 0
+      - Position:
+          X:
+            RawValue: -524288
+          Y:
+            RawValue: 14417
+        IsFaceRight: 1
+      - Position:
+          X:
+            RawValue: 524288
+          Y:
+            RawValue: 14417
+        IsFaceRight: 0
+      TwoVsTwoSpawnData:
+        TeamA:
+        - Position:
+            X:
+              RawValue: -327680
+            Y:
+              RawValue: 14417
+          IsFaceRight: 1
+        - Position:
+            X:
+              RawValue: -524288
+            Y:
+              RawValue: 14417
+          IsFaceRight: 1
+        TeamB:
+        - Position:
+            X:
+              RawValue: 327680
+            Y:
+              RawValue: 0
+          IsFaceRight: 0
+        - Position:
+            X:
+              RawValue: 524288
+            Y:
+              RawValue: 0
+          IsFaceRight: 0
+      Sfx:
+        Music:
+          Id:
+            Value: 2303235993219542701
+        Ambience:
+          Id:
+            Value: 0
+    - Name: Sakura
+      Map:
+        Id:
+          Value: 1301925579394429261
+      MapBounds:
+        Center:
+          X:
+            RawValue: 35693
+          Y:
+            RawValue: 46270
+        Extents:
+          X:
+            RawValue: 1673815
+          Y:
+            RawValue: 941502
+      MaxOrthoSize:
+        RawValue: 917504
+      SpawnDatas:
+      - Position:
+          X:
+            RawValue: -327680
+          Y:
+            RawValue: -203816
+        IsFaceRight: 1
+      - Position:
+          X:
+            RawValue: 327680
+          Y:
+            RawValue: -203816
+        IsFaceRight: 0
+      - Position:
+          X:
+            RawValue: -684851
+          Y:
+            RawValue: -203816
+        IsFaceRight: 1
+      - Position:
+          X:
+            RawValue: 684851
+          Y:
+            RawValue: -203816
+        IsFaceRight: 0
+      TwoVsTwoSpawnData:
+        TeamA:
+        - Position:
+            X:
+              RawValue: -327680
+            Y:
+              RawValue: -203816
+          IsFaceRight: 1
+        - Position:
+            X:
+              RawValue: -684851
+            Y:
+              RawValue: -203816
+          IsFaceRight: 1
+        TeamB:
+        - Position:
+            X:
+              RawValue: 327680
+            Y:
+              RawValue: -203816
+          IsFaceRight: 0
+        - Position:
+            X:
+              RawValue: 684851
+            Y:
+              RawValue: -203816
+          IsFaceRight: 0
+      Sfx:
+        Music:
+          Id:
+            Value: 2336962284392738892
+        Ambience:
+          Id:
+            Value: 0
+    - Name: Space
+      Map:
+        Id:
+          Value: 3657418787204228246
+      MapBounds:
+        Center:
+          X:
+            RawValue: 35693
+          Y:
+            RawValue: 46270
+        Extents:
+          X:
+            RawValue: 1673815
+          Y:
+            RawValue: 941502
+      MaxOrthoSize:
+        RawValue: 917504
+      SpawnDatas:
+      - Position:
+          X:
+            RawValue: -327680
+          Y:
+            RawValue: 142868
+        IsFaceRight: 1
+      - Position:
+          X:
+            RawValue: 327680
+          Y:
+            RawValue: 142868
+        IsFaceRight: 0
+      - Position:
+          X:
+            RawValue: -680919
+          Y:
+            RawValue: 142868
+        IsFaceRight: 1
+      - Position:
+          X:
+            RawValue: 599654
+          Y:
+            RawValue: 142868
+        IsFaceRight: 0
+      TwoVsTwoSpawnData:
+        TeamA:
+        - Position:
+            X:
+              RawValue: -327680
+            Y:
+              RawValue: 142868
+          IsFaceRight: 1
+        - Position:
+            X:
+              RawValue: -680919
+            Y:
+              RawValue: 142868
+          IsFaceRight: 1
+        TeamB:
+        - Position:
+            X:
+              RawValue: 327680
+            Y:
+              RawValue: 142868
+          IsFaceRight: 0
+        - Position:
+            X:
+              RawValue: 599654
+            Y:
+              RawValue: 142868
+          IsFaceRight: 0
+      Sfx:
+        Music:
+          Id:
+            Value: 318464514799084795
+        Ambience:
+          Id:
+            Value: 0
+    - Name: Kingdom On Fire
+      Map:
+        Id:
+          Value: 4409483013298184268
+      MapBounds:
+        Center:
+          X:
+            RawValue: 35693
+          Y:
+            RawValue: 46270
+        Extents:
+          X:
+            RawValue: 1673815
+          Y:
+            RawValue: 941502
+      MaxOrthoSize:
+        RawValue: 917504
+      SpawnDatas:
+      - Position:
+          X:
+            RawValue: -214302
+          Y:
+            RawValue: 129761
+        IsFaceRight: 1
+      - Position:
+          X:
+            RawValue: 214302
+          Y:
+            RawValue: 129761
+        IsFaceRight: 0
+      - Position:
+          X:
+            RawValue: -411566
+          Y:
+            RawValue: 129761
+        IsFaceRight: 1
+      - Position:
+          X:
+            RawValue: 411566
+          Y:
+            RawValue: 129761
+        IsFaceRight: 0
+      TwoVsTwoSpawnData:
+        TeamA:
+        - Position:
+            X:
+              RawValue: -214302
+            Y:
+              RawValue: 129761
+          IsFaceRight: 1
+        - Position:
+            X:
+              RawValue: -411566
+            Y:
+              RawValue: 129761
+          IsFaceRight: 1
+        TeamB:
+        - Position:
+            X:
+              RawValue: 214302
+            Y:
+              RawValue: 129761
+          IsFaceRight: 0
+        - Position:
+            X:
+              RawValue: 411566
+            Y:
+              RawValue: 129761
+          IsFaceRight: 0
+      Sfx:
+        Music:
+          Id:
+            Value: 2035666150588035243
+        Ambience:
+          Id:
+            Value: 0

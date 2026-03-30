@@ -1,0 +1,9 @@
+﻿synced event OnCharacterDead 
+{
+       entity_ref DeadEntity;
+}
+
+synced event OnCharacterRespawn
+{
+       entity_ref RevivedEntity;
+}

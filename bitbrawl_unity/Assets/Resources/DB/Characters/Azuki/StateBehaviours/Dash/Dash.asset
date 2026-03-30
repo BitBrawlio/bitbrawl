@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: Dash
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Azuki/StateBehaviours/Dash/Dash
+      Guid:
+        Value: 2701169478977394925
+    Behaviours:
+    - Id:
+        Value: 2464909221463699326
+    - Id:
+        Value: 3822891380549404683
+  animatorState: {fileID: 3260355842151854123, guid: 7e65b652cd78bb14690244ebf3ae3a42,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: 4155d6a80d2e8854098e03fed4bb8060, type: 2}
+  - {fileID: 11400000, guid: f95df0511e4730745aab964d21a4b67f, type: 2}
+  nameList:
+  - Dash_PrefabSpawnDirectionTriggerAsset
+  - Dash_AudioPlayTriggerAsset

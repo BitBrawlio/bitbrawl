@@ -1,0 +1,18 @@
+input
+{
+	InputFlag Flag;
+}
+
+enum InputFlag
+{
+	NONE = 0,
+	Left = 1,
+	Right = 2,
+	Down = 4,
+	Up = 8,
+	Jump = 16,
+	Dash = 32,
+	LightAttack = 64,
+	HeavyAttack = 128,
+	SpecialAttack = 256,
+}

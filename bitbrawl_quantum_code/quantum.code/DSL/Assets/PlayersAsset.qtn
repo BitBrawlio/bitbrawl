@@ -1,0 +1,15 @@
+﻿asset PlayerData;
+asset CharactersContainer;
+
+asset SpecialAttackData;
+
+asset import GenericSpecialAttackData;
+asset import GhoulSpecialAttackData;
+asset import CyberpunkSpecialAttackData;
+asset import NeduniaSpecialAttackData;
+
+asset RegularAttackData;
+asset AttackAction;
+asset ActionGroup;
+
+asset KnockbackDataContainer;

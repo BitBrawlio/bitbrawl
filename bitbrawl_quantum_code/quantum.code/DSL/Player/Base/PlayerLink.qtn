@@ -1,0 +1,14 @@
+component PlayerLink
+{
+    player_ref Player;
+    int TeamIndex;
+}
+
+
+component IsLocalPlayer
+{
+}
+
+component IsInitialized
+{
+}

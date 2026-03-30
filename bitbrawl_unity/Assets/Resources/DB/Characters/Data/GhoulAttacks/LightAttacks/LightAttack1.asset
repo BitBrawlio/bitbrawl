@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e2b1e06b87fcd04c84d536678639b92, type: 3}
+  m_Name: LightAttack1
+  m_EditorClassIdentifier: 
+  _hitboxAsset: {fileID: 4900000, guid: 225fbf314a05f7448bbe22acba5f28fc, type: 3}
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/GhoulAttacks/LightAttacks/LightAttack1
+      Guid:
+        Value: 1258845045427201196
+    StateName: LightAttack1
+    Duration:
+      RawValue: 10944
+    ActionType: 0
+    AttackOrderNumber: 0
+    AdditionalTimeToContinueCombo:
+      RawValue: 163840
+    NormalizedTimeToRecovery:
+      RawValue: 58982
+    NormalizedTimeToRegisterNextAttackInCombo:
+      RawValue: 78643
+    HitEffects:
+      Damage: 7
+      StunDuration:
+        RawValue: 52428
+    Knockback:
+      Enabled: 0
+      KnockbackDirection:
+        X:
+          RawValue: 0
+        Y:
+          RawValue: 0
+      KnockbackBase:
+        RawValue: 0
+      KnockbackScale:
+        RawValue: 0
+    Hitboxes:
+      Hitboxes:
+      - FromTime:
+          RawValue: 51039
+        ToTime:
+          RawValue: 64633
+        Data:
+          Center:
+            X:
+              RawValue: 150621
+            Y:
+              RawValue: 102190
+          Size:
+            X:
+              RawValue: 330956
+            Y:
+              RawValue: 140247
+    Modifiers:
+    - Type: 2
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    - Type: 7
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    RecoveryDisableModifiers:
+    - Type: 4
+      Duration:
+        RawValue: 10943
+    ConditionEnums: 03000000
+    AttackVelocity:
+      X:
+        Curve:
+          Samples: []
+          PreWrapMode: 0
+          PostWrapMode: 0
+          StartTime:
+            RawValue: 0
+          EndTime:
+            RawValue: 65536
+          Resolution: 32
+          OriginalPreWrapMode: 0
+          OriginalPostWrapMode: 0
+          Keys: []
+        Multiplier:
+          RawValue: 0
+      Y:
+        Curve:
+          Samples: []
+          PreWrapMode: 0
+          PostWrapMode: 0
+          StartTime:
+            RawValue: 0
+          EndTime:
+            RawValue: 65536
+          Resolution: 32
+          OriginalPreWrapMode: 0
+          OriginalPostWrapMode: 0
+          Keys: []
+        Multiplier:
+          RawValue: 0

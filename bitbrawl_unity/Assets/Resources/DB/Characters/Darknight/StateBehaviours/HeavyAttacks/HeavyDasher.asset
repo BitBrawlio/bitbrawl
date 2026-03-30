@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: HeavyDasher
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Darknight/StateBehaviours/HeavyAttacks/HeavyDasher
+      Guid:
+        Value: 1103546039788860982
+    Behaviours:
+    - Id:
+        Value: 4200176285213396473
+  animatorState: {fileID: 9118684688914904841, guid: 8c470e6679733de4e8040054fe332a76,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: a7741d35bf714794db865f902439545f, type: 2}
+  nameList:
+  - HeavyDasher_AttackSoundTriggerAsset

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: AerialDown
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Ghoul/StateBehaviours/AirAttacks/AerialDown
+      Guid:
+        Value: 2885167286415138325
+    Behaviours:
+    - Id:
+        Value: 690216438291146843
+    - Id:
+        Value: 2234308983233826323
+  animatorState: {fileID: -2544538547381028407, guid: 95aebfb77c13fdb4da27303a5fda41b0,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: 49aea71cfbf89bc4283299c0b4dd4dad, type: 2}
+  - {fileID: 11400000, guid: b45ce99066a060147ae0eb947fbd1151, type: 2}
+  nameList:
+  - AerialDown_AttackFXTriggerAsset
+  - AerialDown_AttackSoundTriggerAsset

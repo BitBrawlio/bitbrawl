@@ -1,0 +1,32 @@
+component NeduniaHook
+{
+    entity_ref Caster;
+    bool IsFaceRight;
+    FP RaySpeed;
+    FP HandSpeed;
+    FP RayDistance;
+    FP HandMoveDistance;
+    FP RaycastRadius;
+    FP StunDuration;
+    FP RayLifetimeDuration;
+    FP MinimumGraplingDistance;
+    int ObstaclesLayer;
+    FP EndOffset;
+    
+    bool IsReverse;
+    FPVector2 StartPosition;
+    entity_ref TargetEntity;
+    
+    AssetRefSoundClip StartSFX;
+    AssetRefSoundClip HitSFX;
+    AssetRefSoundClip EndSFX;
+    
+}
+
+component NeduniaHookRay
+{
+    entity_ref HookEntity;
+    FP RayDistance;
+}
+
+signal OnNeduniaHookEnd(entity_ref hookEntity, entity_ref casterEntity);

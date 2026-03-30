@@ -1,0 +1,14 @@
+component CyberpunkBall
+{
+    entity_ref Caster;
+    FPVector2 Direction;
+    FP Speed;
+    FP LifeTime;
+    int Damage;
+    FP KnockbackForce;
+    FP StunDuration;
+    int ObstacleMask;
+    AssetRefPrefabContainer ExplosionFX;
+    AssetRefEntityPrototype StunPrototypeFX;
+    AssetRefSoundClip ExplosionSFX;
+}

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1b3b4b945939a54ea0b23d3396115fb, type: 3}
+  m_Name: Ghule_SkeletonData
+  m_EditorClassIdentifier: 
+  atlasAssets:
+  - {fileID: 11400000, guid: db0be0d4d7f6b9d49a93dfce52e7f1fd, type: 2}
+  scale: 0.0014
+  skeletonJSON: {fileID: 4900000, guid: 71788e288099a6c4292f3deffc8c7310, type: 3}
+  isUpgradingBlendModeMaterials: 0
+  blendModeMaterials:
+    requiresBlendModeMaterials: 1
+    applyAdditiveMaterial: 1
+    additiveMaterials:
+    - pageName: Ghule.png
+      material: {fileID: 2100000, guid: 9159444eef684174b8ffecce285c3a9e, type: 2}
+    - pageName: Ghule_2.png
+      material: {fileID: 2100000, guid: 8191b42cbf66a1741b13d25b7b76353d, type: 2}
+    - pageName: Ghule_3.png
+      material: {fileID: 2100000, guid: 67d26e36bcc340e41992fd2d455ba71f, type: 2}
+    - pageName: Ghule_6.png
+      material: {fileID: 2100000, guid: 42d396e5f929e3c45a40dc15ebd62e64, type: 2}
+    - pageName: Ghule_5.png
+      material: {fileID: 2100000, guid: bace521ac2b3e7f4ebac53827a0033b0, type: 2}
+    - pageName: Ghule_7.png
+      material: {fileID: 2100000, guid: 38ca84b5d3438214fba980f57f934da1, type: 2}
+    - pageName: Ghule_4.png
+      material: {fileID: 2100000, guid: ddc1c606d394e70428896852b8dfc4ac, type: 2}
+    multiplyMaterials: []
+    screenMaterials: []
+  skeletonDataModifiers: []
+  fromAnimation: []
+  toAnimation: []
+  duration: []
+  defaultMix: 0
+  controller: {fileID: 9100000, guid: 95aebfb77c13fdb4da27303a5fda41b0, type: 2}

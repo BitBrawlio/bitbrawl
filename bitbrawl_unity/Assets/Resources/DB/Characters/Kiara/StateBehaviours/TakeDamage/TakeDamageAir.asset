@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: TakeDamageAir
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Kiara/StateBehaviours/TakeDamage/TakeDamageAir
+      Guid:
+        Value: 2377520403893643301
+    Behaviours:
+    - Id:
+        Value: 2590562026254113359
+    - Id:
+        Value: 299584081523888202
+  animatorState: {fileID: -3541123562876799494, guid: 7e65b652cd78bb14690244ebf3ae3a42,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: f5db94b34818f5245b9c2893578a85e3, type: 2}
+  - {fileID: 11400000, guid: 3c9ccfeaeb866d042afa76aeda9d6ede, type: 2}
+  nameList:
+  - TakeDamageAir_AudioPlayTriggerAsset
+  - TakeDamageAir_AudioPlayTriggerAsset 1

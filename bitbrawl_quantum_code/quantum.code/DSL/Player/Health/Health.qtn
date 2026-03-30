@@ -1,0 +1,47 @@
+signal OnPlayerDead(entity_ref entity);
+
+signal OnPlayerLostLive(entity_ref entity);
+
+signal OnTakeDamage(int damage, entity_ref source, entity_ref target, TakeDamageAttackType attackType);
+
+signal OnTookDamage(int damage, entity_ref source, entity_ref target);
+
+signal OnNeedToRespawn(entity_ref entity);
+
+event TakeDamage
+{
+    entity_ref Entity;
+    int Damage;
+    TakeDamageAttackType attackType;
+}
+
+enum TakeDamageAttackType
+{
+	Light = 0,
+	Heavy = 1
+}
+
+synced event OnPlayerDead
+{
+    entity_ref Entity;
+}
+
+component Health
+{
+    int Current;
+}
+
+component IsDead
+{
+}
+
+component Lives
+{
+    int Current;
+}
+
+component DeathPercentage
+{
+    FP Value;
+}
+

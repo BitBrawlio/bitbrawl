@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Textures/Characters/Cyberpunk.meta
+guid: 8667b1f6391540a448bee0bb9c88761b
+========
+guid: 6dc853e6be71e674d9a4526c4615f448
+>>>>>>>> maxim/bit-60-entitas-photon:Assets/Scripts/ECS/Systems/Player/Attack.meta
+folderAsset: yes
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

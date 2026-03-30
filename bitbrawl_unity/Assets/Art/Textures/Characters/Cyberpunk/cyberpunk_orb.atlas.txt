@@ -1,0 +1,13 @@
+cyberpunk_orb.png
+size:1024,256
+filter:Linear,Linear
+pma:true
+scale:0.7
+fxGrp/orb_1/txOrb_1
+bounds:2,2,246,245
+fxGrp/orb_1/txOrb_2
+bounds:250,2,246,245
+fxGrp/orb_1/txOrb_3
+bounds:498,2,246,245
+fxGrp/orb_1/txOrb_4
+bounds:746,2,246,245

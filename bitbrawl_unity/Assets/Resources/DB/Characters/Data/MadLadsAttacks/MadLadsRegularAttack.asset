@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae194978b81d6c942a6bba591ab2af17, type: 3}
+  m_Name: MadLadsRegularAttack
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/MadLadsAttacks/MadLadsRegularAttack
+      Guid:
+        Value: 139244243683586366
+    Bundles:
+    - Name: Light-> Light-> Light
+      Containers:
+      - Actions:
+        - Id:
+            Value: 4509461834498216926
+      - Actions:
+        - Id:
+            Value: 1330391431425380020
+      - Actions:
+        - Id:
+            Value: 254177082882932344
+    - Name: Light->Heavy
+      Containers:
+      - Actions:
+        - Id:
+            Value: 4509461834498216926
+      - Actions:
+        - Id:
+            Value: 2990169772474621739
+        - Id:
+            Value: 3971111297853566302
+        - Id:
+            Value: 1366363352046467765
+    - Name: Light-> Light-> Heavy
+      Containers:
+      - Actions:
+        - Id:
+            Value: 4509461834498216926
+      - Actions:
+        - Id:
+            Value: 1330391431425380020
+      - Actions:
+        - Id:
+            Value: 2990169772474621739
+        - Id:
+            Value: 3971111297853566302
+        - Id:
+            Value: 1366363352046467765
+    - Name: Light -> Light -> Light -> Heavy
+      Containers:
+      - Actions:
+        - Id:
+            Value: 4509461834498216926
+      - Actions:
+        - Id:
+            Value: 1330391431425380020
+      - Actions:
+        - Id:
+            Value: 254177082882932344
+      - Actions:
+        - Id:
+            Value: 2990169772474621739
+        - Id:
+            Value: 3971111297853566302
+        - Id:
+            Value: 1366363352046467765
+    - Name: HeavyGroup
+      Containers:
+      - Actions:
+        - Id:
+            Value: 2990169772474621739
+        - Id:
+            Value: 3971111297853566302
+        - Id:
+            Value: 1366363352046467765
+    - Name: AirGroup
+      Containers:
+      - Actions:
+        - Id:
+            Value: 2275880702270387136
+        - Id:
+            Value: 281555018870728024
+        - Id:
+            Value: 230937145855549408

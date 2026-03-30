@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: WallJump
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Dynasty/StateBehaviours/WallJump/WallJump
+      Guid:
+        Value: 2092275336387511389
+    Behaviours:
+    - Id:
+        Value: 2433712557968799525
+    - Id:
+        Value: 218085112080036137
+  animatorState: {fileID: 3474564592037455696, guid: 6bab56ccebf5a224caf84f044b1c99f2,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: e7be27ae636270142afefe5f50f30ef8, type: 2}
+  - {fileID: 11400000, guid: 8c9f5bf4ef589364a9aabc149ae1340b, type: 2}
+  nameList:
+  - WallJump_AudioPlayTriggerAsset
+  - WallJump_PrefabSpawnDirectionTriggerAsset

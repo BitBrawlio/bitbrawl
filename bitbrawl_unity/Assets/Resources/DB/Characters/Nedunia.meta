@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:bitbrawl_unity/Assets/Resources/DB/Characters/Nedunia.meta
+guid: f536ca58179b89641903fa74b60bf24c
+folderAsset: yes
+DefaultImporter:
+========
+guid: 27010fe5ee9cfe844b2db5a216d30e1f
+AssemblyDefinitionReferenceImporter:
+>>>>>>>> master:bitbrawl_unity/Assets/Scripts/Core/Quantum/CustomAnimator/PhotonQuantumReference.asmref.meta
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,130 @@
+signal OnAllPlayersReady();
+
+signal OnPlayerSpawn(player_ref player, int selectedCharacterIndex, int teamIndex, int playerIndex, entity_ref prevEntity, bool isBot);
+
+signal OnRoomPlayerJoined(player_ref player, int selectedIndex, int teamIndex);
+
+signal OnRoomPlayerFailedJoin(player_ref player);
+
+signal OnRoomPlayerLeft(entity_ref entity, player_ref player, bool isBot);
+
+signal OnCharacterSelectTimerExpired();
+
+signal OnRoomTimerExpired();
+
+signal OnAllPlayersReadyTimerExpired();
+
+signal OnMapChangeRequest();
+
+signal CreatePlayerEntity(player_ref player);
+
+component RoomCharacterSelect
+{
+    int SelectedIndex;
+    int TeamIndex;
+    bool IsReady;
+}
+
+component ReadyPlayer
+{
+}
+
+component WaitingBotToLeave
+{
+    player_ref waitingPlayer;
+}
+
+singleton component CharacterSelectTimer
+{
+    FP Value;
+}
+
+singleton component RoomTimer
+{
+    FP Timer;
+}
+
+singleton component AllPlayersReadyTimer
+{
+    FP Timer;
+}
+
+event MapChanged
+{
+   AssetRefMap PrevMap;
+   AssetRefMap NewMap;
+   int LevelIndex;
+}
+
+event RoomStart
+{
+}
+
+event RoomPlayerJoined
+{
+    player_ref Player;
+    int SelectedIndex;
+}
+
+event RoomPlayerLeft
+{
+    player_ref Player;
+    bool isBot;
+}
+
+event RoomAllPlayersReady
+{
+}
+
+event RoomTimerStarted
+{
+    FP Time;
+}
+
+event RoomTimerExpired
+{
+}
+
+event CharacterSelectTimerExpired
+{
+}
+
+event RoomTimerInterrupted
+{
+    InterruptReason Reason;
+}
+
+event AllPlayersReadyTimerStarted
+{
+    FP Time;
+}
+
+event AllPlayersReadyTimerExpired
+{
+}
+
+event AllPlayersReadyTimerInterrupted
+{
+    InterruptReason Reason;
+}
+
+enum InterruptReason
+{
+    PlayerLeft,
+    InternalError
+}
+
+component RoomSpectator
+{
+
+}
+
+event RoomSpectatorJoined
+{
+    player_ref Player;
+}
+
+enum FailedJoinReason
+{
+    RoomFull
+}

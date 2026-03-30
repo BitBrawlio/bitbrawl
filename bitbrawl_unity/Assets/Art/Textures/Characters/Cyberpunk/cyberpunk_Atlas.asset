@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: cyberpunk_Atlas
+  m_EditorClassIdentifier: 
+  atlasFile: {fileID: 4900000, guid: 729a3bfa2da29b948b7d1a96deff215a, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 348e0c19b603c334a9301ab214650bdd, type: 2}
+  - {fileID: 2100000, guid: c3c24d60dc536034e9aa5067ae828669, type: 2}
+  - {fileID: 2100000, guid: a5fadbd0c8c51174ca0824438d43bf2b, type: 2}
+  - {fileID: 2100000, guid: f54a31ef4c71987429a881f60b4de1e8, type: 2}

@@ -1,0 +1,126 @@
+component InputBlocked
+{
+}
+
+component FlipBlocked 
+{
+}
+
+
+component JumpBlocked 
+{
+}
+
+component MoveBlocked 
+{
+}
+
+component DashBlocked 
+{
+}
+
+component GrabbingBlocked
+{
+}
+
+component LightAtkBlocked 
+{
+}
+
+component RightAtkBlocked 
+{
+}
+
+component GravityBlocked
+{
+}
+
+component SpecialAtkBlocked 
+{
+}
+
+component TakingDamageBlocked
+{
+}
+
+component KnockbackReceiveBlocked
+{
+}
+
+[System.FlagsAttribute()]
+enum StateActionFlag
+{
+    NONE = 0,
+    Flip = 1,
+    Jump = 2,
+    Movement = 4,
+    Dash = 8,
+    Grab = 16,
+    Gravity = 32,
+    LightAtk = 64,
+    RightAtk = 128,
+    SpecialAtk = 256,
+    TakingDamage = 512,
+    Knockback = 1024
+}
+
+component KnockbackInputBlockDuration
+{
+    FP Duration;
+}
+
+component StateBlockDuration
+{
+    bool BlockAfterDuration;
+    FP RemainsTime;
+}
+
+component PlayerStatus
+{
+    int Input;
+    int Flip;
+    int Jump;
+    int Move;
+    int Dash;
+    int Grab;
+    int Gravity;
+    int LightAtk;
+    int RightAtk;
+    int SpecialAtk;
+    int TakingDamage;
+    int Knockback;
+}
+
+struct ModifierDuration
+{
+    StateActionFlag Modifier;
+    FP Duration;
+}
+
+component ModifiersPool
+{
+    [AllocateOnComponentAdded, FreeOnComponentRemoved]
+    list<ModifierDuration> Modifiers;
+}
+
+signal OnSetAllModifiers(entity_ref entity, bool value);
+
+signal OnSetAllModifiersExcept(entity_ref entity, StateActionFlag exceptFlag, bool value);
+
+signal OnSetModifiers(entity_ref entity, StateActionFlag flag, bool value);
+
+signal OnApplyModifiersDuration(entity_ref entity, StateActionFlag flag, FP duration);
+
+signal OnPlayerMaskChangeRequest(entity_ref entity, int targetMask);
+
+signal OnPlayerMaskChanged(entity_ref entity, int targetMask);
+
+event OnPlayerselfRunStart
+{
+    entity_ref Entity;
+}
+
+event OnPlayerselfRunEnd
+{
+    entity_ref Entity;
+}

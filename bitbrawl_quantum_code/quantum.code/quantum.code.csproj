@@ -1,0 +1,497 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FBF32099-B197-4AB9-8E5A-B44D9D3750BD}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Quantum</RootNamespace>
+    <AssemblyName>quantum.code</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>portable</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\..\bitbrawl_unity\Assets\Photon\Quantum\Assemblies\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;QUANTUM_PROFILER_ENABLED</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
+    <LangVersion>9</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AllowedReferenceRelatedFileExtensions>.pdb</AllowedReferenceRelatedFileExtensions>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>portable</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\..\bitbrawl_unity\Assets\Photon\Quantum\Assemblies\</OutputPath>
+    <DefineConstants>
+    </DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AllowedReferenceRelatedFileExtensions>.pdb</AllowedReferenceRelatedFileExtensions>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'ReleaseProfiler|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>portable</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\..\bitbrawl_unity\Assets\Photon\Quantum\Assemblies\</OutputPath>
+    <DefineConstants>QUANTUM_PROFILER_ENABLED</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AllowedReferenceRelatedFileExtensions>.pdb</AllowedReferenceRelatedFileExtensions>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="PhotonDeterministic, Version=2.1.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath Condition="'$(Configuration)' == 'Release'">..\..\assemblies\release\PhotonDeterministic.dll</HintPath>
+      <HintPath Condition="'$(Configuration)' == 'Debug'">..\..\assemblies\debug\PhotonDeterministic.dll</HintPath>
+    </Reference>
+    <Reference Include="quantum.core, Version=2.1.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath Condition="'$(Configuration)' == 'Release'">..\..\assemblies\release\quantum.core.dll</HintPath>
+      <HintPath Condition="'$(Configuration)' == 'ReleaseProfiler'">..\..\assemblies\release-profiler\quantum.core.dll</HintPath>
+      <HintPath Condition="'$(Configuration)' == 'Debug'">..\..\assemblies\debug\quantum.core.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BotSDK\AI\BT\BehaviourTree.Manager.cs" />
+    <Compile Include="BotSDK\AI\BT\BehaviourTree.Manager.Threadsafe.cs" />
+    <Compile Include="BotSDK\AI\BT\BTAgent\BTAgent.User.cs" />
+    <Compile Include="BotSDK\AI\BT\BTAgent\BTAgent.User.Data.cs" />
+    <Compile Include="BotSDK\AI\BT\Composite\BTSelector.cs" />
+    <Compile Include="BotSDK\AI\BT\Composite\BTSequence.cs" />
+    <Compile Include="BotSDK\AI\BT\Core\BTComposite.cs" />
+    <Compile Include="BotSDK\AI\BT\Core\BTDataIndex.User.cs" />
+    <Compile Include="BotSDK\AI\BT\Core\BTDecorator.cs" />
+    <Compile Include="BotSDK\AI\BT\Core\BTLeaf.cs" />
+    <Compile Include="BotSDK\AI\BT\Core\BTNode.cs" />
+    <Compile Include="BotSDK\AI\BT\Core\BTParams.cs" />
+    <Compile Include="BotSDK\AI\BT\Core\BTRoot.cs" />
+    <Compile Include="BotSDK\AI\BT\Core\BTService.cs" />
+    <Compile Include="BotSDK\AI\BT\Core\Types\BTAbort.cs" />
+    <Compile Include="BotSDK\AI\BT\Core\Types\BTNodeType.cs" />
+    <Compile Include="BotSDK\AI\BT\Core\Types\BTStatus.cs" />
+    <Compile Include="BotSDK\AI\BT\Decorator\BTBlackboardCompare.cs" />
+    <Compile Include="BotSDK\AI\BT\Decorator\BTCooldown.cs" />
+    <Compile Include="BotSDK\AI\BT\Decorator\BTForceResult.cs" />
+    <Compile Include="BotSDK\AI\BT\Decorator\BTLoop.cs" />
+    <Compile Include="BotSDK\AI\BT\Leaf\DebugLeaf.cs" />
+    <Compile Include="BotSDK\AI\BT\Leaf\WaitLeaf.cs" />
+    <Compile Include="BotSDK\AI\BT\Service\DebugService.cs" />
+    <Compile Include="BotSDK\AI\Common\AIAction.cs" />
+    <Compile Include="BotSDK\AI\Common\AIContext\AIContext.cs" />
+    <Compile Include="BotSDK\AI\Common\AIFunction\AIFunction.cs" />
+    <Compile Include="BotSDK\AI\Common\AIFunction\AIFunctionAssetRef.cs" />
+    <Compile Include="BotSDK\AI\Common\AIFunction\AIFunctionBool.cs" />
+    <Compile Include="BotSDK\AI\Common\AIFunction\AIFunctionByte.cs" />
+    <Compile Include="BotSDK\AI\Common\AIFunction\AIFunctionEntityRef.cs" />
+    <Compile Include="BotSDK\AI\Common\AIFunction\AIFunctionFP.cs" />
+    <Compile Include="BotSDK\AI\Common\AIFunction\AIFunctionFPVector2.cs" />
+    <Compile Include="BotSDK\AI\Common\AIFunction\AIFunctionFPVector3.cs" />
+    <Compile Include="BotSDK\AI\Common\AIFunction\AIFunctionInt.cs" />
+    <Compile Include="BotSDK\AI\Common\AIFunction\AIFunctionLists.cs" />
+    <Compile Include="BotSDK\AI\Common\AIFunction\AIFunctionString.cs" />
+    <Compile Include="BotSDK\AI\Common\AIFunction\Operators\AIFunctionAND.cs" />
+    <Compile Include="BotSDK\AI\Common\AIFunction\Operators\AIFunctionNOT.cs" />
+    <Compile Include="BotSDK\AI\Common\AIFunction\Operators\AIFunctionOR.cs" />
+    <Compile Include="BotSDK\AI\Common\BotSDKAttributes.cs" />
+    <Compile Include="BotSDK\AI\Common\Params\AIConfig.cs" />
+    <Compile Include="BotSDK\AI\Common\Params\AIParam.cs" />
+    <Compile Include="BotSDK\AI\Common\Params\AIParam.Types.cs" />
+    <Compile Include="BotSDK\AI\Common\Params\AIParamExtensions.cs" />
+    <Compile Include="BotSDK\AI\Common\ResponseCurve.cs" />
+    <Compile Include="BotSDK\AI\Debugger\BotSDKDebugInfo.cs" />
+    <Compile Include="BotSDK\AI\Debugger\IBotDebug.cs" />
+    <Compile Include="BotSDK\AI\GOAP\GOAP.User.cs" />
+    <Compile Include="BotSDK\AI\GOAP\GOAPAction.cs" />
+    <Compile Include="BotSDK\AI\GOAP\GOAPAStar.cs" />
+    <Compile Include="BotSDK\AI\GOAP\GOAPBackValidation.cs" />
+    <Compile Include="BotSDK\AI\GOAP\GOAPDefaultAction.cs" />
+    <Compile Include="BotSDK\AI\GOAP\GOAPDefaultGoal.cs" />
+    <Compile Include="BotSDK\AI\GOAP\GOAPDefaultHeuristic.cs" />
+    <Compile Include="BotSDK\AI\GOAP\GOAPGoal.cs" />
+    <Compile Include="BotSDK\AI\GOAP\GOAPHeap.cs" />
+    <Compile Include="BotSDK\AI\GOAP\GOAPHeuristic.cs" />
+    <Compile Include="BotSDK\AI\GOAP\GOAPManager.cs" />
+    <Compile Include="BotSDK\AI\GOAP\GOAPRoot.cs" />
+    <Compile Include="BotSDK\AI\GOAP\GOAPState.cs" />
+    <Compile Include="BotSDK\AI\HFSM\HFSM.Decision.cs" />
+    <Compile Include="BotSDK\AI\HFSM\HFSM.LogicalDecisions.cs" />
+    <Compile Include="BotSDK\AI\HFSM\HFSM.Manager.cs" />
+    <Compile Include="BotSDK\AI\HFSM\HFSM.Manager.Threadsafe.cs" />
+    <Compile Include="BotSDK\AI\HFSM\HFSM.Root.cs" />
+    <Compile Include="BotSDK\AI\HFSM\HFSM.State.cs" />
+    <Compile Include="BotSDK\AI\HFSM\HFSM.Transition.cs" />
+    <Compile Include="BotSDK\AI\HFSM\HFSM.TransitionSet.cs" />
+    <Compile Include="BotSDK\AI\HFSM\HFSMAgent.User.cs" />
+    <Compile Include="BotSDK\AI\UT\Consideration.cs" />
+    <Compile Include="BotSDK\AI\UT\IConsiderationProvider.cs" />
+    <Compile Include="BotSDK\AI\UT\UTAgent.User.cs" />
+    <Compile Include="BotSDK\AI\UT\UtilityReasoner.User.cs" />
+    <Compile Include="BotSDK\AI\UT\UTManager.cs" />
+    <Compile Include="BotSDK\AI\UT\UTManager.Threadsafe.cs" />
+    <Compile Include="BotSDK\AI\UT\UTMomentumData.User.cs" />
+    <Compile Include="BotSDK\AI\UT\UTRoot.cs" />
+    <Compile Include="BotSDK\Blackboard\AIBlackboard.cs" />
+    <Compile Include="BotSDK\Blackboard\AIBlackboardComponent\AIBlackboardComponent.cs" />
+    <Compile Include="BotSDK\Blackboard\AIBlackboardComponent\AIBlackboardComponent.Data.cs" />
+    <Compile Include="BotSDK\Blackboard\AIBlackboardEntry.cs" />
+    <Compile Include="BotSDK\Blackboard\AIBlackboardInitializer.cs" />
+    <Compile Include="BotSDK\Blackboard\AIBlackboardValueKey.cs" />
+    <Compile Include="BotSDK\Blackboard\AIBlackboardValueType.cs" />
+    <Compile Include="BotSDK\Blackboard\BlackboardEntry.cs" />
+    <Compile Include="BotSDK\Blackboard\BlackboardValue.cs" />
+    <Compile Include="BotSDK\Core\BotSDK.Frame.User.cs" />
+    <Compile Include="BotSDK\Core\BotSDKCompilerCallbacks.cs" />
+    <Compile Include="BotSDK\Core\BotSDKDebuggerSystem.cs" />
+    <Compile Include="BotSDK\Core\BotSDKSystem.cs" />
+    <Compile Include="BotSDK\Core\BotSDKTimerSystem.cs" />
+    <Compile Include="BotSDK\Core\EBotSDKType.cs" />
+    <Compile Include="BotSDK\Core\EditorEvents\EditorEvents.BT.cs" />
+    <Compile Include="BotSDK\Core\EditorEvents\EditorEvents.HFSM.cs" />
+    <Compile Include="BotSDK\Core\EditorEvents\EditorEvents.UT.cs" />
+    <Compile Include="BotSDK\Samples\Decisions\TimerDecision.cs" />
+    <Compile Include="BotSDK\Samples\Decisions\TrueDecision.cs" />
+    <Compile Include="BotSDK\Utilities\Pool.cs" />
+    <Compile Include="BotSDK\Utilities\StopwatchBlock.cs" />
+    <Compile Include="CommandSetup.User.cs" />
+    <Compile Include="Commands\Game\PlayerInputBlockCommand.cs" />
+    <Compile Include="Commands\Game\RematchCancelRequestCommand.cs" />
+    <Compile Include="Commands\Game\RematchRequestCommand.cs" />
+    <Compile Include="Commands\Room\ManageBotCommand.cs" />
+    <Compile Include="Commands\Room\SelectCharacterUpdateCommand.cs" />
+    <Compile Include="Commands\State\GameStateCommand.cs" />
+    <Compile Include="Core\Bot\Actions\Approach.cs" />
+    <Compile Include="Core\Bot\Actions\Attack.cs" />
+    <Compile Include="Core\Bot\Actions\ChooseEnemy.cs" />
+    <Compile Include="Core\Bot\Actions\Engage.cs" />
+    <Compile Include="Core\Bot\Actions\Generic\BlackboardSetReturnPosition.cs" />
+    <Compile Include="Core\Bot\Actions\Generic\BlackboardUpdateTimer.cs" />
+    <Compile Include="Core\Bot\Actions\Generic\BlackboardSetRandomFP.cs" />
+    <Compile Include="Core\Bot\Actions\Generic\TriggerEventName.cs" />
+    <Compile Include="Core\Bot\Actions\Main.cs" />
+    <Compile Include="Core\Bot\Actions\RandomAction.cs" />
+    <Compile Include="Core\Bot\Actions\Return.cs" />
+    <Compile Include="Core\Bot\AIConstants.cs" />
+    <Compile Include="Core\Bot\Decisions\BlackboardCheckFP.cs" />
+    <Compile Include="Core\Bot\Decisions\CheckBoolean.cs" />
+    <Compile Include="Core\Bot\Decisions\DiceRoll.cs" />
+    <Compile Include="Core\Bot\Decisions\HasAliveTarget.cs" />
+    <Compile Include="Core\Bot\Decisions\HasValidTarget.cs" />
+    <Compile Include="Core\Bot\Decisions\IsInAttackRange.cs" />
+    <Compile Include="Core\Bot\Decisions\IsAlive.cs" />
+    <Compile Include="Core\Bot\Decisions\IsInComboAttack.cs" />
+    <Compile Include="Core\Bot\Decisions\IsOnStage.cs" />
+    <Compile Include="Core\Bot\Functions\GetRandomFP.cs" />
+    <Compile Include="Core\Bot\HFSMHelper.cs" />
+    <Compile Include="Core\CodeGen.cs" />
+    <Compile Include="CommandSetup.Legacy.cs" />
+    <Compile Include="Core\Core.cs" />
+    <Compile Include="Core\CustomAnimator\Behaviours\CustomAnimatorBehaviour.cs" />
+    <Compile Include="Core\CustomAnimator\Behaviours\PlayerAnimatorBehaviour.cs" />
+    <Compile Include="Core\CustomAnimator\Behaviours\PrefabSpawnAnimatorTriggerBehaviour.cs" />
+    <Compile Include="Core\CustomAnimator\Behaviours\SFXAnimatorTriggerBehaviour.cs" />
+    <Compile Include="Core\CustomAnimator\Behaviours\Triggers\AttackSoundTrigger.cs" />
+    <Compile Include="Core\CustomAnimator\Behaviours\Triggers\AudioPlayTrigger.cs" />
+    <Compile Include="Core\CustomAnimator\Behaviours\Triggers\AudioStopTrigger.cs" />
+    <Compile Include="Core\CustomAnimator\Behaviours\Triggers\PrefabSpawnDirectionTrigger.cs" />
+    <Compile Include="Core\CustomAnimator\Behaviours\Triggers\PrefabSpawnParentedDirectionTrigger.cs" />
+    <Compile Include="Core\CustomAnimator\Behaviours\Triggers\PrefabSpawnParentedTrigger.cs" />
+    <Compile Include="Core\CustomAnimator\Behaviours\Triggers\PrefabSpawnTrigger.cs" />
+    <Compile Include="Core\CustomAnimator\Behaviours\Triggers\AttackFXTrigger.cs" />
+    <Compile Include="Core\CustomAnimator\PlayerAnimParams.cs" />
+    <Compile Include="Core\CustomAnimator\CustomAnimator.Extended.cs" />
+    <Compile Include="Core\CustomAnimator\State\AnimatorDefinitions\CustomAnimator.User.cs" />
+    <Compile Include="Core\CustomAnimator\State\CustomAnimatorCondition.cs" />
+    <Compile Include="Core\CustomAnimator\State\CustomAnimatorData.cs" />
+    <Compile Include="Core\CustomAnimator\State\CustomAnimatorFrame.cs" />
+    <Compile Include="Core\CustomAnimator\State\CustomAnimatorGraph.cs" />
+    <Compile Include="Core\CustomAnimator\State\CustomAnimatorGraph.Serialization.cs" />
+    <Compile Include="Core\CustomAnimator\State\CustomAnimatorLayer.cs" />
+    <Compile Include="Core\CustomAnimator\State\CustomAnimatorMotion.cs" />
+    <Compile Include="Core\CustomAnimator\State\CustomAnimatorRuntimeBlendData.cs" />
+    <Compile Include="Core\CustomAnimator\State\CustomAnimatorState.cs" />
+    <Compile Include="Core\CustomAnimator\State\CustomAnimatorTransition.cs" />
+    <Compile Include="Core\CustomAnimator\State\CustomAnimatorUpdater.cs" />
+    <Compile Include="Core\CustomAnimator\State\CustomAnimatorVariables.cs" />
+    <Compile Include="Core\CustomAnimator\State\PlayerAnimatorState.cs" />
+    <Compile Include="Core\CustomAnimator\Systems\CustomAnimatorResetTriggersSystem.cs" />
+    <Compile Include="Core\CustomAnimator\Systems\CustomAnimatorStateSystem.cs" />
+    <Compile Include="Core\CustomAnimator\Systems\CustomAnimatorSystem.cs" />
+    <Compile Include="Core\FrameExtensions.cs" />
+    <Compile Include="Core\GameplayUtilities.cs" />
+    <Compile Include="Core\Logger\Logger.cs" />
+    <Compile Include="Core\ExtensionMethods.cs" />
+    <Compile Include="Core\MathExtensions.cs" />
+    <Compile Include="Core\Patterns\ICommand.cs" />
+    <Compile Include="Core\QTNExtension\ActionConditions\AirActionCondition.cs" />
+    <Compile Include="Core\QTNExtension\ActionConditions\BackInputDirectionCondition.cs" />
+    <Compile Include="Core\QTNExtension\ActionConditions\ConditionManager.cs" />
+    <Compile Include="Core\QTNExtension\ActionConditions\DownInputActionCondition.cs" />
+    <Compile Include="Core\QTNExtension\ActionConditions\GroundActionCondition.cs" />
+    <Compile Include="Core\QTNExtension\ActionConditions\SideInputDirectionCondition.cs" />
+    <Compile Include="Core\QTNExtension\ActionConditions\UpInputDirectionCondition.cs" />
+    <Compile Include="Core\QTNExtension\ActionConditions\ZeroInputDirectionCondition.cs" />
+    <Compile Include="Core\QTNExtension\ActionContainer.cs" />
+    <Compile Include="Core\QTNExtension\ActionGroup.cs" />
+    <Compile Include="Core\QTNExtension\AttackAction.cs" />
+    <Compile Include="Core\QTNExtension\AttackBundle.cs" />
+    <Compile Include="Core\QTNExtension\AttackData.cs" />
+    <Compile Include="Core\Patterns\Singleton.cs" />
+    <Compile Include="Core\QTNExtension\AttackKnockback.cs" />
+    <Compile Include="Core\QTNExtension\AttackModifiers\BlockRegularAttacksModifier.cs" />
+    <Compile Include="Core\QTNExtension\AttackModifiers\BlocksAllAttackModificator.cs" />
+    <Compile Include="Core\QTNExtension\AttackModifiers\BlockDashModificator.cs" />
+    <Compile Include="Core\QTNExtension\AttackModifiers\BlockFlipModificator.cs" />
+    <Compile Include="Core\QTNExtension\AttackModifiers\BlockJumpModificator.cs" />
+    <Compile Include="Core\QTNExtension\AttackModifiers\BlockMoveModifier.cs" />
+    <Compile Include="Core\QTNExtension\AttackModifiers\BlockSpecialAttackModifier.cs" />
+    <Compile Include="Core\QTNExtension\AttackModifiers\InputBlockModificator.cs" />
+    <Compile Include="Core\QTNExtension\AttackModifiers\ModificatorManager.cs" />
+    <Compile Include="Core\QTNExtension\AttackModifiers\NoGravityModificator.cs" />
+    <Compile Include="Core\QTNExtension\CharacterData.cs" />
+    <Compile Include="Core\QTNExtension\GameModeData.cs" />
+    <Compile Include="Core\QTNExtension\GeneralData.cs" />
+    <Compile Include="Core\QTNExtension\KnockbackDataContainer.cs" />
+    <Compile Include="Core\QTNExtension\PrefabContainer.cs" />
+    <Compile Include="Core\QTNExtension\SoundClip.cs" />
+    <Compile Include="Core\QTNExtension\SpecialAttack\CyberpunkSpecialAttackData.cs" />
+    <Compile Include="Core\QTNExtension\SpecialAttack\GenericSpecialAttackData.cs" />
+    <Compile Include="Core\QTNExtension\SpecialAttack\GhoulSpecialAttackData.cs" />
+    <Compile Include="Core\QTNExtension\SpecialAttack\NeduniaSpecialAttackData.cs" />
+    <Compile Include="Core\QTNExtension\SpecialAttack\SpecialAttackData.cs" />
+    <Compile Include="Core\StateActionFlagExtenstions.cs" />
+    <Compile Include="Core\StateMachine\GameStateMachine.cs" />
+    <Compile Include="Core\StateMachine\States\BaseStateSystem.cs" />
+    <Compile Include="Core\QTNExtension\AttackHitEffects.cs" />
+    <Compile Include="Core\QTNExtension\AttackModifierData.cs" />
+    <Compile Include="Core\QTNExtension\AttackVelocityContainer.cs" />
+    <Compile Include="Core\QTNExtension\BaseActionCondition.cs" />
+    <Compile Include="Core\QTNExtension\BaseModifier.cs" />
+    <Compile Include="Core\QTNExtension\DashData.cs" />
+    <Compile Include="Core\QTNExtension\HealthData.cs" />
+    <Compile Include="Core\QTNExtension\HitboxesData.cs" />
+    <Compile Include="Core\QTNExtension\InvulnerabilityData.cs" />
+    <Compile Include="Core\QTNExtension\JumpData.cs" />
+    <Compile Include="Core\QTNExtension\LevelsData.cs" />
+    <Compile Include="Core\QTNExtension\MoveData.cs" />
+    <Compile Include="Core\QTNExtension\PrefabData.cs" />
+    <Compile Include="Core\QTNExtension\RegularAttackData.cs" />
+    <Compile Include="Core\QTNExtension\RespawnData.cs" />
+    <Compile Include="Core\QTNExtension\TakeDamageData.cs" />
+    <Compile Include="Core\QTNExtension\TimeIntervalData.cs" />
+    <Compile Include="Core\QTNExtension\VelocityAttackData.cs" />
+    <Compile Include="Core\QTNExtension\WallSlidingData.cs" />
+    <None Include="DSL\Player\Rotation.qtn" />
+    <None Include="DSL\Player\TeamInfo.qtn" />
+    <None Include="DSL\Game\GameplayEvent.qtn" />
+    <None Include="DSL\Player\SpawnMark.qtn" />
+    <Compile Include="Frame.User.cs" />
+    <Compile Include="FrameContext.User.cs" />
+    <Compile Include="Systems\Gameplay\CharacterSelectTimerSystem.cs" />
+    <Compile Include="Systems\Gameplay\SpawnMarkSystem.cs" />
+    <Compile Include="Systems\Player\Descent\PlatformColliderSystem.cs" />
+    <Compile Include="Systems\Player\HitStop\HitStopSystem.cs" />
+    <Compile Include="Systems\Player\Knockback\KnockbackExitSystem.cs" />
+    <Compile Include="Systems\Player\Knockback\KnockbackRotationSystem.cs" />
+    <Compile Include="Systems\Player\Knockback\KnockbackVelocitySystem.cs" />
+    <Compile Include="QTNAssetsExtension\GameModeAsset.cs" />
+    <Compile Include="QTNAssetsExtension\CharactersAsset.cs" />
+    <Compile Include="QTNAssetsExtension\LevelsAsset.cs" />
+    <Compile Include="QTNAssetsExtension\PlayerDataAsset.cs" />
+    <Compile Include="RuntimeConfig.User.cs" />
+    <Compile Include="RuntimePlayer.User.cs" />
+    <Compile Include="SimulationConfig.User.cs" />
+    <Compile Include="SystemSetup.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Systems\Core\CommandsExecutorSystem.cs" />
+    <Compile Include="Systems\Core\PrefabSpawnerSystem.cs" />
+    <Compile Include="Systems\Entry\EntryPointSystem.cs" />
+    <Compile Include="Systems\Gameplay\DeadZone\DeadZoneSystem.cs" />
+    <Compile Include="Systems\Gameplay\DeadZone\DeathMarkTimerSystem.cs" />
+    <Compile Include="Systems\Gameplay\GameEndTimerSystem.cs" />
+    <Compile Include="Systems\Gameplay\GamePrepareTimerSystem.cs" />
+    <Compile Include="Systems\Gameplay\GameRoundTimerSystem.cs" />
+    <Compile Include="Systems\MatchFSM\States\EndGameStateSystem.cs" />
+    <Compile Include="Systems\MatchFSM\States\GameStateSystem.cs" />
+    <Compile Include="Systems\MatchFSM\States\RoomStateSystem.cs" />
+    <Compile Include="Systems\Player\Animation\PlayerAnimationSystem.cs" />
+    <Compile Include="Systems\Player\Attack\AttackComboDurationSystem.cs" />
+    <Compile Include="Systems\Player\Attack\AttackDurationSystem.cs" />
+    <Compile Include="Systems\Player\Attack\AttackEnterSystem.cs" />
+    <Compile Include="Systems\Player\Attack\AttackExitSystem.cs" />
+    <Compile Include="Systems\Player\Attack\AttackHitboxCheckerSystem.cs" />
+    <Compile Include="Systems\Player\Attack\AttackInterruptSystem.cs" />
+    <Compile Include="Systems\Player\Attack\AttackPerformedSystem.cs" />
+    <Compile Include="Systems\Player\Attack\AttackCheckRecoverySystem.cs" />
+    <Compile Include="Systems\Player\Attack\AttackRecoverySystem.cs" />
+    <Compile Include="Systems\Player\Attack\AttackNextAttackSystem.cs" />
+    <Compile Include="Systems\Player\Attack\AttackVelocityChangerSystem.cs" />
+    <Compile Include="Systems\Player\Collision\CollisionGetterQuerySystem.cs" />
+    <Compile Include="Systems\Player\Collision\CollisionRegisterQuerySystem.cs" />
+    <Compile Include="Systems\Player\Dash\DashCooldownSystem.cs" />
+    <Compile Include="Systems\Player\Dash\DashEnterSystem.cs" />
+    <Compile Include="Systems\Player\Dash\DashExecutorSystem.cs" />
+    <Compile Include="Systems\Player\Dash\DashExitSystem.cs" />
+    <Compile Include="Systems\Player\Dash\DashWallPerformedSystem.cs" />
+    <Compile Include="Systems\Player\Dash\DashPerformedSystem.cs" />
+    <Compile Include="Systems\Player\Descent\DescentPerformedSystem.cs" />
+    <Compile Include="Systems\Player\Flip\FlipSystem.cs" />
+    <Compile Include="Systems\Player\Grab\GrabbingPerformedSystem.cs" />
+    <Compile Include="Systems\Player\Grab\GrabbingCheckerSystem.cs" />
+    <Compile Include="Systems\Player\Grab\GrabbingExecutorSystem.cs" />
+    <Compile Include="Systems\Player\Grab\GrabbingInterruptSystem.cs" />
+    <Compile Include="Systems\Player\Health\LiveLostSystem.cs" />
+    <Compile Include="Systems\Player\Health\TakeDamageSystem.cs" />
+    <Compile Include="Systems\Player\Jump\JumpAirPerformedSystem.cs" />
+    <Compile Include="Systems\Player\Jump\JumpCooldownSystem.cs" />
+    <Compile Include="Systems\Player\Jump\JumpGroundPerformedSystem.cs" />
+    <Compile Include="Systems\Player\Jump\JumpLandingSystem.cs" />
+    <Compile Include="Systems\Player\Jump\JumpWallPerformedSystem.cs" />
+    <Compile Include="Systems\Player\Knockback\KnockbackExecutionSystem.cs" />
+    <Compile Include="Systems\Player\Knockback\KnockbackFlipSystem.cs" />
+    <Compile Include="Systems\Player\Knockback\KnockbackVerifyExecutionSystem.cs" />
+    <Compile Include="Systems\Player\Locomotion\CollisionMovementGetterQuerySystem.cs" />
+    <Compile Include="Systems\Player\Locomotion\MovementSystem.cs" />
+    <Compile Include="Systems\Player\PlayerInputSystem.cs" />
+    <Compile Include="Systems\Player\PlayerRespawnSystem.cs" />
+    <Compile Include="Systems\Player\SpecialAttack\Execute\SpecialCyberpunkExecuteSystem.cs" />
+    <Compile Include="Systems\Player\SpecialAttack\Execute\GenericSpecialExecuteSystem.cs" />
+    <Compile Include="Systems\Player\SpecialAttack\Execute\SpecialGhoulExecuteSystem.cs" />
+    <Compile Include="Systems\Player\SpecialAttack\Execute\SpecialNeduniaExecuteSystem.cs" />
+    <Compile Include="Systems\Player\SpecialAttack\Generic\SpecialWaveSpawnerSystem.cs" />
+    <Compile Include="Systems\Player\SpecialAttack\Generic\SpecialWaveSystem.cs" />
+    <Compile Include="Systems\Player\SpecialAttack\Custom\CyberpunkBallSystem.cs" />
+    <Compile Include="Systems\Player\SpecialAttack\Custom\CyberpunkStunFXSystem.cs" />
+    <Compile Include="Systems\Player\SpecialAttack\Custom\GhoulBarrelSystem.cs" />
+    <Compile Include="Systems\Player\SpecialAttack\Custom\NeduniaHookSystem.cs" />
+    <Compile Include="Systems\Player\SpecialAttack\SpecialAtkCastInterruptSystem.cs" />
+    <Compile Include="Systems\Player\SpecialAttack\SpecialAtkCastSystem.cs" />
+    <Compile Include="Systems\Player\SpecialAttack\SpecialAtkCooldownSystem.cs" />
+    <Compile Include="Systems\Player\SpecialAttack\SpecialAtkDurationSystem.cs" />
+    <Compile Include="Systems\Player\SpecialAttack\SpecialAtkExitSystem.cs" />
+    <Compile Include="Systems\Player\SpecialAttack\SpecialAtkPerformSystem.cs" />
+    <Compile Include="Systems\Player\State\InvulnerabilitySystem.cs" />
+    <Compile Include="Systems\Player\State\Layer\DashLayer.cs" />
+    <Compile Include="Systems\Player\State\Layer\FlipLayer.cs" />
+    <Compile Include="Systems\Player\State\Layer\GrabbingLayer.cs" />
+    <Compile Include="Systems\Player\State\Layer\GravityLayer.cs" />
+    <Compile Include="Systems\Player\State\Layer\JumpLayer.cs" />
+    <Compile Include="Systems\Player\State\Layer\KnockbackLayer.cs" />
+    <Compile Include="Systems\Player\State\Layer\LightAtkLayer.cs" />
+    <Compile Include="Systems\Player\State\Layer\MovementLayer.cs" />
+    <Compile Include="Systems\Player\State\Layer\RightAtkLayer.cs" />
+    <Compile Include="Systems\Player\State\Layer\SpecialAtkLayer.cs" />
+    <Compile Include="Systems\Player\State\Layer\BaseStateLayerHandler.cs" />
+    <Compile Include="Systems\Player\State\Layer\TakingDamageLayer.cs" />
+    <Compile Include="Systems\Player\State\PlayerMaskHandlerSystem.cs" />
+    <Compile Include="Systems\Player\State\PlayerModifiersSystem.cs" />
+    <Compile Include="Systems\Player\State\StunSystem.cs" />
+    <Compile Include="Systems\Player\Stats\DamageStatsSystem.cs" />
+    <Compile Include="Systems\PrefabSpawn\PrefabDespawnParentedSystem.cs" />
+    <Compile Include="Systems\PrefabSpawn\PrefabDespawnSystem.cs" />
+    <Compile Include="Systems\Room\AllPlayersReadyTimer.cs" />
+    <Compile Include="Systems\Room\MapCreationSystem.cs" />
+    <Compile Include="Systems\Room\RoomPlayerConnectingSystem.cs" />
+    <Compile Include="Systems\Room\PlayerSpawnerSystem.cs" />
+    <Compile Include="Systems\Room\RoomTimerSystem.cs" />
+    <Compile Include="Systems\PrefabSpawn\PrefabLifetimeSystem.cs" />
+    <Compile Include="Systems\PrefabSpawn\PrefabDelaySpawnTimerSystem.cs" />
+    <Compile Include="Systems\PrefabSpawn\PrefabSpawnSystem.cs" />
+    <Compile Include="Systems\PrefabSpawn\PrefabStartDelaySpawnTimerSystem.cs" />
+    <Compile Include="Systems\SFX\SFXDelayPlaySystem.cs" />
+    <Compile Include="Systems\SFX\SFXPerformPlaySystem.cs" />
+    <Compile Include="Systems\SFX\SFXPlayAudioSystem.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="db.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="BotSDK\AI\BT\bt.qtn" />
+    <Content Include="BotSDK\AI\Common\AIAction.qtn" />
+    <Content Include="BotSDK\AI\Common\AIFunction\AIFunction.qtn" />
+    <Content Include="BotSDK\AI\Common\Params\AIConfig.qtn" />
+    <Content Include="BotSDK\AI\GOAP\GOAP.qtn" />
+    <Content Include="BotSDK\AI\GOAP\GOAPState.qtn" />
+    <Content Include="BotSDK\AI\HFSM\HFSM.qtn" />
+    <Content Include="BotSDK\AI\UT\UT.qtn" />
+    <Content Include="BotSDK\Blackboard\Blackboard.qtn" />
+    <Content Include="BotSDK\Core\BotSDK.qtn" />
+    <Content Include="Core\CustomAnimator\State\AnimatorDefinitions\CustomAnimator.qtn" />
+    <Content Include="DSL\Assets\AnimatorsAsset.qtn" />
+    <Content Include="DSL\Assets\LevelsAsset.qtn" />
+    <Content Include="DSL\Assets\PlayersAsset.qtn" />
+    <Content Include="DSL\Assets\PrefabAsset.qtn" />
+    <Content Include="DSL\Assets\SoundClip.qtn" />
+    <Content Include="DSL\EndGame\EndGame.qtn" />
+    <Content Include="DSL\Game\DescentCollision.qtn" />
+    <Content Include="DSL\Game\GameState.qtn" />
+    <Content Include="DSL\Game\HitStop.qtn" />
+    <Content Include="DSL\Global.qtn" />
+    <Content Include="DSL\Logger\Logger.qtn" />
+    <Content Include="DSL\Player\Animations\Animation.qtn" />
+    <Content Include="DSL\Player\Attack\Attack.qtn" />
+    <Content Include="DSL\Player\Base\InputDirection.qtn" />
+    <Content Include="DSL\Player\Base\SelectedCharacter.qtn" />
+    <Content Include="DSL\Player\Base\GravityScale.qtn" />
+    <Content Include="DSL\Player\Base\Input.qtn" />
+    <Content Include="DSL\Player\Base\PlayerData.qtn" />
+    <Content Include="DSL\Player\Base\PlayerLink.qtn" />
+    <Content Include="DSL\Player\Base\SpawnPosition.qtn" />
+    <Content Include="DSL\Player\Collision\Collision.qtn" />
+    <Content Include="DSL\Player\Dash\Dash.qtn" />
+    <Content Include="DSL\Player\Descent\Descent.qtn" />
+    <Content Include="DSL\Player\DeathMark\DeathMark.qtn" />
+    <Content Include="DSL\Player\Flip\Flip.qtn" />
+    <Content Include="DSL\Player\Grabbing\Grabbing.qtn" />
+    <Content Include="DSL\Player\Health\Health.qtn" />
+    <Content Include="DSL\Player\Jump\Jump.qtn" />
+    <Content Include="DSL\Player\SpecialAttack\CyberpunkBall.qtn" />
+    <Content Include="DSL\Player\SpecialAttack\CyberpunkStunFX.qtn" />
+    <Content Include="DSL\Player\SpecialAttack\SpecialWave.qtn" />
+    <Content Include="DSL\Player\SpecialAttack\GhoulBarrel.qtn" />
+    <Content Include="DSL\Player\Knockback\Knockback.qtn" />
+    <Content Include="DSL\Player\SpecialAttack\NeduniaHook.qtn" />
+    <Content Include="DSL\Player\SpecialAttack\SpecialAttack.qtn" />
+    <Content Include="DSL\Player\SpecialAttack\SpecialWaveSpawner.qtn" />
+    <Content Include="DSL\Player\State\Invulnerable.qtn" />
+    <Content Include="DSL\Player\State\State.qtn" />
+    <Content Include="DSL\Player\State\Stun.qtn" />
+    <Content Include="DSL\Player\Stats\Stats.qtn" />
+    <Content Include="DSL\Room\Room.qtn" />
+    <Content Include="DSL\StateMachine\StateMachine.qtn" />
+    <Content Include="DSL\PrefabSpawner\PrefabSpawner.qtn" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="DSL\Player\Bot.qtn" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="BotSDK\AI\HFSM\HFSMManager\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PostBuildEvent Condition="'$(OS)' == 'Windows_NT'">"$(ProjectDir)..\..\tools\codegen_unity\quantum.codegen.unity.host.exe" "$(TargetDir)\quantum.code.dll" "$(ProjectDir)..\..\quantum_unity\Assets"</PostBuildEvent>
+    <PreBuildEvent Condition="'$(OS)' == 'Windows_NT'">"$(ProjectDir)..\..\tools\codegen\quantum.codegen.host.exe" "$(ProjectPath)"</PreBuildEvent>
+    <PostBuildEvent Condition="'$(OS)' != 'Windows_NT'">mono "$(ProjectDir)..\..\tools\codegen_unity\quantum.codegen.unity.host.exe" "$(TargetDir)\quantum.code.dll" "$(ProjectDir)..\..\quantum_unity\Assets"</PostBuildEvent>
+    <PreBuildEvent Condition="'$(OS)' != 'Windows_NT'">mono "$(ProjectDir)..\..\tools\codegen\quantum.codegen.host.exe" "$(ProjectPath)"</PreBuildEvent>
+    <PostBuildEvent>"$(ProjectDir)..\..\tools\codegen_unity\quantum.codegen.unity.host.exe" "$(TargetDir)\quantum.code.dll" "$(ProjectDir)..\..\bitbrawl_unity\Assets"</PostBuildEvent>
+  </PropertyGroup>
+</Project>

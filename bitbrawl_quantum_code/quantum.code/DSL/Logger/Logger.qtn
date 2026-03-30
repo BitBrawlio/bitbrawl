@@ -1,0 +1,12 @@
+﻿event Log
+{
+  QString<256> Description;
+  LogType Type;
+}
+
+enum LogType
+{
+	Log = 0,
+	Warning = 1,
+	Error = 2
+}

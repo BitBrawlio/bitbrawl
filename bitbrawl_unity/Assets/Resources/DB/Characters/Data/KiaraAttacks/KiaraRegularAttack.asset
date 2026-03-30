@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae194978b81d6c942a6bba591ab2af17, type: 3}
+  m_Name: KiaraRegularAttack
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/KiaraAttacks/KiaraRegularAttack
+      Guid:
+        Value: 1770256321051006881
+    Bundles:
+    - Name: Light-> Light-> Light
+      Containers:
+      - Actions:
+        - Id:
+            Value: 1803937730197220043
+      - Actions:
+        - Id:
+            Value: 4269794224628169321
+      - Actions:
+        - Id:
+            Value: 4272476946972014915
+    - Name: Light->Heavy
+      Containers:
+      - Actions:
+        - Id:
+            Value: 1625899396934085260
+      - Actions:
+        - Id:
+            Value: 2749526021767483421
+        - Id:
+            Value: 4379894608574822304
+        - Id:
+            Value: 3502639475345038192
+    - Name: Light-> Light-> Heavy
+      Containers:
+      - Actions:
+        - Id:
+            Value: 1803937730197220043
+      - Actions:
+        - Id:
+            Value: 4269794224628169321
+      - Actions:
+        - Id:
+            Value: 2749526021767483421
+        - Id:
+            Value: 4379894608574822304
+        - Id:
+            Value: 3502639475345038192
+    - Name: Light -> Light -> Light -> Heavy
+      Containers:
+      - Actions:
+        - Id:
+            Value: 1803937730197220043
+      - Actions:
+        - Id:
+            Value: 4269794224628169321
+      - Actions:
+        - Id:
+            Value: 4272476946972014915
+      - Actions:
+        - Id:
+            Value: 2749526021767483421
+        - Id:
+            Value: 4379894608574822304
+        - Id:
+            Value: 3502639475345038192
+    - Name: HeavyGroup
+      Containers:
+      - Actions:
+        - Id:
+            Value: 2749526021767483421
+        - Id:
+            Value: 4379894608574822304
+        - Id:
+            Value: 3502639475345038192
+    - Name: AirGroup
+      Containers:
+      - Actions:
+        - Id:
+            Value: 368190403361666080
+        - Id:
+            Value: 1968140351146334907
+        - Id:
+            Value: 104166796027524369

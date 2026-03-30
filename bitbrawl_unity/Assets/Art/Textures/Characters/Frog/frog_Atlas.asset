@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: frog_Atlas
+  m_EditorClassIdentifier: 
+  atlasFile: {fileID: 4900000, guid: fa82b1e0cc4f7734692351433c363858, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 1a242924e05c52d43a1ef734ad4e7ae1, type: 2}
+  - {fileID: 2100000, guid: 215f0139fb34c2946b4a058929bd93ac, type: 2}
+  - {fileID: 2100000, guid: bdba0530e3f9fc64c84df4d15ee6a7b0, type: 2}
+  - {fileID: 2100000, guid: 7d4e1406fd67c4f5cbe02c0093282e44, type: 2}
+  - {fileID: 2100000, guid: 7ddc08184bbd546aaa2e9e49908986e3, type: 2}
+  - {fileID: 2100000, guid: 8d6772963bee14bcc8b305bb9871607e, type: 2}
+  - {fileID: 2100000, guid: 4d523fab2db47418083b376641914136, type: 2}

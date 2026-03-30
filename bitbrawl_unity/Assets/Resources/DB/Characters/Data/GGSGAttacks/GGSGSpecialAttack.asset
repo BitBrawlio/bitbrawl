@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 977d662b7120a401a8a49684df555fbf, type: 3}
+  m_Name: GGSGSpecialAttack
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/GGSGAttacks/GGSGSpecialAttack
+      Guid:
+        Value: 1521590826945425732
+    Prefab:
+      Id:
+        Value: 2672877985536796196
+    PrefabOffset:
+      X:
+        RawValue: 215612
+      Y:
+        RawValue: -82575
+    PrefabRotation:
+      RawValue: 0
+    CastTime:
+      RawValue: 58982
+    CooldownTime:
+      RawValue: 655360
+    Duration:
+      RawValue: 103546
+    Waves:
+    - Damage: 42
+      KnockbackForce: 150
+      KnockbackEnabled: 0
+      KnockbackDirection:
+        X:
+          RawValue: 0
+        Y:
+          RawValue: 0
+      KnockbackBase:
+        RawValue: 0
+      KnockbackScale:
+        RawValue: 0
+    Lifetime:
+      RawValue: 9830
+    WaveDistanceOffset:
+      RawValue: 0
+    WaveSpawnDelayOffset:
+      RawValue: 6553
+    Sfx:
+      Cast:
+        Id:
+          Value: 0
+      Wave:
+        Id:
+          Value: 2631751254759379482

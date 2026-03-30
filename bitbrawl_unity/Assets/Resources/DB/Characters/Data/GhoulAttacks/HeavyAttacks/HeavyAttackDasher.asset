@@ -1,0 +1,305 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e2b1e06b87fcd04c84d536678639b92, type: 3}
+  m_Name: HeavyAttackDasher
+  m_EditorClassIdentifier: 
+  _hitboxAsset: {fileID: 4900000, guid: 968757758e2deb4429da0c5e183243fd, type: 3}
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Data/GhoulAttacks/HeavyAttacks/HeavyAttackDasher
+      Guid:
+        Value: 321011864512665504
+    StateName: HeavyDasher
+    Duration:
+      RawValue: 54591
+    ActionType: 1
+    AttackOrderNumber: 0
+    AdditionalCooldownOnMiss:
+      RawValue: 13107
+    AdditionalTimeToContinueCombo:
+      RawValue: 13107
+    NormalizedTimeToRegisterNextAttackInCombo:
+      RawValue: 52428
+    NormalizedTimeToRecovery:
+      RawValue: 16384
+    HitEffects:
+      Damage: 12
+      StunDuration:
+        RawValue: 0
+    Knockback:
+      Enabled: 1
+      KnockbackDirection:
+        X:
+          RawValue: 32768
+        Y:
+          RawValue: 26214
+      KnockbackBase:
+        RawValue: 4587520
+      KnockbackScale:
+        RawValue: 124518
+    Hitboxes:
+      Hitboxes:
+      - FromTime:
+          RawValue: 26277
+        ToTime:
+          RawValue: 29285
+        Data:
+          Center:
+            X:
+              RawValue: 158461
+            Y:
+              RawValue: 101130
+          Size:
+            X:
+              RawValue: 193124
+            Y:
+              RawValue: 203029
+    Modifiers:
+    - Type: 2
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    - Type: 5
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    - Type: 4
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    - Type: 3
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    - Type: 7
+      TimeIntervals:
+      - FromTime:
+          RawValue: 0
+        ToTime:
+          RawValue: 65536
+    RecoveryDisableModifiers: []
+    ConditionEnums: 0300000006000000
+    AttackVelocity:
+      X:
+        Curve:
+          Samples:
+          - RawValue: 0
+          - RawValue: 239
+          - RawValue: 414
+          - RawValue: 538
+          - RawValue: 620
+          - RawValue: 673
+          - RawValue: 785
+          - RawValue: 38858
+          - RawValue: 65253
+          - RawValue: 65549
+          - RawValue: 65748
+          - RawValue: 65861
+          - RawValue: 65901
+          - RawValue: 65880
+          - RawValue: 65810
+          - RawValue: 65703
+          - RawValue: 65573
+          - RawValue: 65430
+          - RawValue: 65289
+          - RawValue: 65160
+          - RawValue: 65056
+          - RawValue: 64989
+          - RawValue: 64972
+          - RawValue: 65018
+          - RawValue: 64488
+          - RawValue: 61041
+          - RawValue: 55008
+          - RawValue: 47016
+          - RawValue: 37691
+          - RawValue: 27658
+          - RawValue: 17542
+          - RawValue: 7970
+          - RawValue: -433
+          PreWrapMode: 0
+          PostWrapMode: 0
+          StartTime:
+            RawValue: 0
+          EndTime:
+            RawValue: 64691
+          Resolution: 32
+          OriginalPreWrapMode: 8
+          OriginalPostWrapMode: 8
+          Keys:
+          - Time:
+              RawValue: 0
+            Value:
+              RawValue: 0
+            InTangent:
+              RawValue: 8893
+            OutTangent:
+              RawValue: 8893
+            TangentMode: 0
+            TangentModeLeft: 0
+            TangentModeRight: 0
+          - Time:
+              RawValue: 12053
+            Value:
+              RawValue: 705
+            InTangent:
+              RawValue: 901
+            OutTangent:
+              RawValue: 901
+            TangentMode: 0
+            TangentModeLeft: 0
+            TangentModeRight: 0
+          - Time:
+              RawValue: 15783
+            Value:
+              RawValue: 65183
+            InTangent:
+              RawValue: 12030
+            OutTangent:
+              RawValue: 12030
+            TangentMode: 0
+            TangentModeLeft: 0
+            TangentModeRight: 0
+          - Time:
+              RawValue: 47294
+            Value:
+              RawValue: 65055
+            InTangent:
+              RawValue: 3587
+            OutTangent:
+              RawValue: 3587
+            TangentMode: 0
+            TangentModeLeft: 0
+            TangentModeRight: 0
+          - Time:
+              RawValue: 64691
+            Value:
+              RawValue: -433
+            InTangent:
+              RawValue: -246717
+            OutTangent:
+              RawValue: -246717
+            TangentMode: 0
+            TangentModeLeft: 1
+            TangentModeRight: 1
+        Multiplier:
+          RawValue: 524288
+      Y:
+        Curve:
+          Samples:
+          - RawValue: 0
+          - RawValue: 5557
+          - RawValue: 11931
+          - RawValue: 18430
+          - RawValue: 24365
+          - RawValue: 29048
+          - RawValue: 31788
+          - RawValue: 30742
+          - RawValue: 19056
+          - RawValue: 581
+          - RawValue: -18795
+          - RawValue: -33184
+          - RawValue: -40748
+          - RawValue: -46860
+          - RawValue: -51811
+          - RawValue: -55716
+          - RawValue: -58689
+          - RawValue: -60843
+          - RawValue: -62294
+          - RawValue: -63156
+          - RawValue: -63542
+          - RawValue: -63566
+          - RawValue: -63344
+          - RawValue: -62989
+          - RawValue: -62616
+          - RawValue: -62338
+          - RawValue: -62269
+          - RawValue: -62301
+          - RawValue: -62322
+          - RawValue: -62357
+          - RawValue: -62400
+          - RawValue: -62443
+          - RawValue: -62480
+          PreWrapMode: 0
+          PostWrapMode: 0
+          StartTime:
+            RawValue: 0
+          EndTime:
+            RawValue: 64744
+          Resolution: 32
+          OriginalPreWrapMode: 8
+          OriginalPostWrapMode: 8
+          Keys:
+          - Time:
+              RawValue: 0
+            Value:
+              RawValue: 0
+            InTangent:
+              RawValue: 159384
+            OutTangent:
+              RawValue: 159384
+            TangentMode: 0
+            TangentModeLeft: 1
+            TangentModeRight: 1
+          - Time:
+              RawValue: 13247
+            Value:
+              RawValue: 32217
+            InTangent:
+              RawValue: -166
+            OutTangent:
+              RawValue: 350
+            TangentMode: 0
+            TangentModeLeft: 0
+            TangentModeRight: 0
+          - Time:
+              RawValue: 22632
+            Value:
+              RawValue: -34839
+            InTangent:
+              RawValue: -252831
+            OutTangent:
+              RawValue: -252831
+            TangentMode: 0
+            TangentModeLeft: 0
+            TangentModeRight: 0
+          - Time:
+              RawValue: 53121
+            Value:
+              RawValue: -62300
+            InTangent:
+              RawValue: -5226
+            OutTangent:
+              RawValue: 230
+            TangentMode: 0
+            TangentModeLeft: 0
+            TangentModeRight: 0
+          - Time:
+              RawValue: 64744
+            Value:
+              RawValue: -62480
+            InTangent:
+              RawValue: -1018
+            OutTangent:
+              RawValue: -1018
+            TangentMode: 0
+            TangentModeLeft: 1
+            TangentModeRight: 1
+        Multiplier:
+          RawValue: 0

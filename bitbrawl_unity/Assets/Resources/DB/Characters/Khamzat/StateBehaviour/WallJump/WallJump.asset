@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65355345465f96f499181a9d18b8b9b3, type: 3}
+  m_Name: WallJump
+  m_EditorClassIdentifier: 
+  Settings:
+    Identifier:
+      Path: Resources/DB/Characters/Khamzat/StateBehaviour/WallJump/WallJump
+      Guid:
+        Value: 2093880358166544122
+    Behaviours:
+    - Id:
+        Value: 4200827689136899512
+    - Id:
+        Value: 2397332577360027784
+  animatorState: {fileID: 3474564592037455696, guid: ce6ec2e46589128419dd66d118dc9429,
+    type: 2}
+  stateBehaviours:
+  - {fileID: 11400000, guid: 4717d6b9b82e2fe4e9881d6865c9af59, type: 2}
+  - {fileID: 11400000, guid: 20884b5efac494841800d5093c238bd1, type: 2}
+  nameList:
+  - WallJump_AudioPlayTriggerAsset
+  - WallJump_PrefabSpawnTriggerAsset
